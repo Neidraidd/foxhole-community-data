@@ -70,3 +70,9 @@ that category for the exact string - e.g. `"Vehicles"`, `"Shippables"`,
   representation for a true raw/world-spawned resource, not a bug.
 - Don't bulk-rewrite many files' formatting/key order in a data PR -
   open a separate PR for that if it's genuinely needed.
+- Don't hand-set `mpfEligible` - it's sourced from the wiki's own Cargo
+  data via `scripts/fetch-mpf-eligibility.js`, not something to guess at
+  per item. See the README's [Production Sites](./README.md#production-sites-factory-vs-mpf)
+  section for what it means and how the MPF discount is actually computed
+  (it's a fixed formula, not per-item data, so there's nothing to fill in
+  beyond the boolean).

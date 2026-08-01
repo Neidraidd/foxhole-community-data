@@ -51,10 +51,36 @@ Each file in `items/` is named `<codeName>.json` and looks like this:
 | `ingredients` | `[{codeName, quantity}]` - what it costs to produce ONE CRATE of this item (not one unit). `quantity` refers to real in-game units of that ingredient, not crates of it. `null` when unknown. |
 | `source` | Where this recipe came from - `game-data` (Foxhole's own data files, the most authoritative), `wiki` (scraped from a real foxhole.wiki.gg production-cost table), `inferred` (a world-spawned item with no real recipe, see `isRawResource`), or `missing` (nobody's filled this in yet). |
 | `wikiTitle` / `wikiConfidence` | Only set when `source: "wiki"` - which wiki page this came from, and whether the title match was `exact` or a fuzzy `search` fallback worth double-checking. |
+| `mpfEligible` | Only present (`true`) on items that can also be built at a Mass Production Factory - see [Production Sites](#production-sites-factory-vs-mpf) below. Absent (not `false`) everywhere else. |
 | `needsContribution` / `notes` | Only present on items still missing real data - see below. |
 
 See [`schema.json`](./schema.json) for the formal JSON Schema (PRs are
 validated against it automatically).
+
+## Production Sites: Factory vs. MPF
+
+`ingredients`/`quantityPerCrate` are always the **Factory** rate. Foxhole
+has a second production site, the Mass Production Factory (MPF), which
+most Small/Heavy Weapons, Utility, Uniforms, Heavy Ammunition, and
+Medical items can also be built at, for a bulk discount that grows with
+order size (minimum order: 3 crates). `mpfEligible: true` marks which
+items support this - there's no separate curve/number to fill in, since
+the discount is a fixed formula applied to the item's existing
+`ingredients`, not per-item data:
+
+```
+multiplier by crate index (1-indexed): 0.9, 0.8, 0.7, 0.6, 0.5, 0.5, 0.5, ...
+total(N crates) = sum of floor(multiplier × factoryAmount) for crate 1..min(N,5)
+                   + floor(0.5 × factoryAmount) × max(0, N - 5)
+```
+
+Verified against the game's own wiki (foxhole.wiki.gg's Production
+tables are template-generated from this exact formula, not hand-authored
+per item, so it's identical for every MPF-eligible item - no per-item
+scraping or curve data needed). `mpfEligible` itself is sourced from the
+wiki's Cargo data (`IsMPFable`) via `scripts/fetch-mpf-eligibility.js` -
+don't hand-set it in a PR; if an item's MPF-eligibility looks wrong,
+that's a wiki data question, re-run the fetch script instead.
 
 ## Contributing
 

@@ -12,5 +12,6 @@
   ],
   "source": "wiki",
   "wikiTitle": "Maintenance Supplies",
-  "wikiConfidence": "exact"
+  "wikiConfidence": "exact",
+  "mpfEligible": true
 }
