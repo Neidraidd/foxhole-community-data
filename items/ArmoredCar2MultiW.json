@@ -2,12 +2,19 @@
   "codeName": "ArmoredCar2MultiW",
   "displayName": "O’Brien v.200 Squire",
   "category": "Vehicles",
-  "quantityPerCrate": null,
-  "isRawResource": null,
-  "ingredients": null,
-  "source": "missing",
-  "wikiTitle": null,
-  "wikiConfidence": null,
-  "needsContribution": true,
-  "notes": "No recipe data yet - see CONTRIBUTING.md. Check https://foxhole.wiki.gg for this item's real production cost."
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 35
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "O'Brien V.200 Squire",
+  "wikiConfidence": "search"
 }

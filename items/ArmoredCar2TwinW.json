@@ -2,12 +2,16 @@
   "codeName": "ArmoredCar2TwinW",
   "displayName": "O’Brien V.190 Knave",
   "category": "Vehicles",
-  "quantityPerCrate": null,
-  "isRawResource": null,
-  "ingredients": null,
-  "source": "missing",
-  "wikiTitle": null,
-  "wikiConfidence": null,
-  "needsContribution": true,
-  "notes": "No recipe data yet - see CONTRIBUTING.md. Check https://foxhole.wiki.gg for this item's real production cost."
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 40
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "O'Brien V.190 Knave",
+  "wikiConfidence": "search",
+  "mpfEligible": true
 }

@@ -2,12 +2,16 @@
   "codeName": "RelicAPC",
   "displayName": "Heavy Infantry Carrier",
   "category": "Vehicles",
-  "quantityPerCrate": null,
-  "isRawResource": null,
-  "ingredients": null,
-  "source": "missing",
-  "wikiTitle": null,
-  "wikiConfidence": null,
-  "needsContribution": true,
-  "notes": "No recipe data yet - see CONTRIBUTING.md. Check https://foxhole.wiki.gg for this item's real production cost."
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 200
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Heavy Infantry Carrier",
+  "wikiConfidence": "exact",
+  "notes": "Not built at a Garage like a normal vehicle - originally only discoverable/grabbed at a rare Relic Vault. This 200 Refined Materials cost is specifically the husk-reconstruction price after one is destroyed, not an initial build cost - see the wiki's Production section for the full nuance before wiring this into any production-routing logic."
 }

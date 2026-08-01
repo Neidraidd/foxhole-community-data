@@ -2,12 +2,16 @@
   "codeName": "LightTankC",
   "displayName": "H-5 \"Hatchet\"",
   "category": "Vehicles",
-  "quantityPerCrate": null,
-  "isRawResource": null,
-  "ingredients": null,
-  "source": "missing",
-  "wikiTitle": null,
-  "wikiConfidence": null,
-  "needsContribution": true,
-  "notes": "No recipe data yet - see CONTRIBUTING.md. Check https://foxhole.wiki.gg for this item's real production cost."
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 115
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "H-5 “Hatchet”",
+  "wikiConfidence": "search",
+  "mpfEligible": true
 }

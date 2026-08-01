@@ -52,7 +52,8 @@ Each file in `items/` is named `<codeName>.json` and looks like this:
 | `source` | Where this recipe came from - `game-data` (Foxhole's own data files, the most authoritative), `wiki` (scraped from a real foxhole.wiki.gg production-cost table), `inferred` (a world-spawned item with no real recipe, see `isRawResource`), or `missing` (nobody's filled this in yet). |
 | `wikiTitle` / `wikiConfidence` | Only set when `source: "wiki"` - which wiki page this came from, and whether the title match was `exact` or a fuzzy `search` fallback worth double-checking. |
 | `mpfEligible` | Only present (`true`) on items that can also be built at a Mass Production Factory - see [Production Sites](#production-sites-factory-vs-mpf) below. Absent (not `false`) everywhere else. |
-| `needsContribution` / `notes` | Only present on items still missing real data - see below. |
+| `needsContribution` | Only present (`true`) on items still missing real data - see below. |
+| `notes` | Normally paired with `needsContribution: true`, explaining what's missing. Occasionally present on an otherwise-resolved item too, to flag a real nuance worth knowing before using the data as-is (e.g. `RelicAPC`'s cost is a husk-reconstruction price, not an initial build cost). |
 
 See [`schema.json`](./schema.json) for the formal JSON Schema (PRs are
 validated against it automatically).

@@ -2,12 +2,15 @@
   "codeName": "Bicycle",
   "displayName": "Blumfield LK205",
   "category": "Vehicles",
-  "quantityPerCrate": null,
-  "isRawResource": null,
-  "ingredients": null,
-  "source": "missing",
-  "wikiTitle": null,
-  "wikiConfidence": null,
-  "needsContribution": true,
-  "notes": "No recipe data yet - see CONTRIBUTING.md. Check https://foxhole.wiki.gg for this item's real production cost."
+  "quantityPerCrate": 1,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "Bicycle",
+      "quantity": 1
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Blumfield LK205",
+  "wikiConfidence": "exact"
 }
