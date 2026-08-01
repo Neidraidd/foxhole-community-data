@@ -1,0 +1,20 @@
+{
+  "codeName": "ArmoredCarFlameW",
+  "displayName": "O’Brien V.130 Wild Jack",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "O'Brien V.130 Wild Jack",
+  "wikiConfidence": "exact"
+}

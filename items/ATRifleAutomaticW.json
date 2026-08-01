@@ -1,0 +1,16 @@
+{
+  "codeName": "ATRifleAutomaticW",
+  "displayName": "Booker Greyhound Model 910",
+  "category": "Heavy Weapons",
+  "quantityPerCrate": 3,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 150
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

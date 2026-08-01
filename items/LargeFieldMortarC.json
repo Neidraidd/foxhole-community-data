@@ -1,0 +1,28 @@
+{
+  "codeName": "LargeFieldMortarC",
+  "displayName": "40-250 “Alekto” Heavy Cannon",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FieldMortarC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "40-250 “Alekto” Heavy Cannon",
+  "wikiConfidence": "exact"
+}

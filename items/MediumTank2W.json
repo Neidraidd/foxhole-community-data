@@ -1,0 +1,16 @@
+{
+  "codeName": "MediumTank2W",
+  "displayName": "Gallagher Brigand Mk. I",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 150
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Gallagher Brigand Mk. I",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "RifleHeavyW",
+  "displayName": "The Hangman 757",
+  "category": "Small Weapons",
+  "quantityPerCrate": 20,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 125
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

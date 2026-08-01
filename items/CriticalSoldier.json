@@ -1,0 +1,16 @@
+{
+  "codeName": "CriticalSoldier",
+  "displayName": "Critically Wounded Soldier",
+  "category": "Medical",
+  "quantityPerCrate": 50,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 50
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

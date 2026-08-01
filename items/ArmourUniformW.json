@@ -1,0 +1,16 @@
+{
+  "codeName": "ArmourUniformW",
+  "displayName": "Gunner’s Breastplate",
+  "category": "Uniforms",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 150
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

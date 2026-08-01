@@ -1,0 +1,16 @@
+{
+  "codeName": "Aluminum",
+  "displayName": "Aluminum",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "Aluminum",
+      "quantity": 1
+    }
+  ],
+  "source": "inferred",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

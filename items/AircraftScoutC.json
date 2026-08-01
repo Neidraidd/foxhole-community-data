@@ -1,0 +1,16 @@
+{
+  "codeName": "AircraftScoutC",
+  "displayName": "A51 Venti “Daedalus”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 100
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "A51 Venti “Daedalus”",
+  "wikiConfidence": "exact"
+}

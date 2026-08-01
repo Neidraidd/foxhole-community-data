@@ -1,0 +1,28 @@
+{
+  "codeName": "AircraftParatrooperC",
+  "displayName": "V-5b Pegasus",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 5
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials9",
+      "quantity": 6
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "V-5b Pegasus",
+  "wikiConfidence": "exact"
+}

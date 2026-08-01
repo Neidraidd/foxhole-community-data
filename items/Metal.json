@@ -1,0 +1,16 @@
+{
+  "codeName": "Metal",
+  "displayName": "Salvage",
+  "category": "Resources",
+  "quantityPerCrate": 100,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "Metal",
+      "quantity": 45
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

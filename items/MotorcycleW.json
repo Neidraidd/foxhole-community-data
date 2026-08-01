@@ -1,0 +1,16 @@
+{
+  "codeName": "MotorcycleW",
+  "displayName": "Kivela Power Wheel 80-1",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 85
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Kivela Power Wheel 80-1",
+  "wikiConfidence": "exact"
+}

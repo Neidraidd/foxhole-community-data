@@ -1,0 +1,16 @@
+{
+  "codeName": "HeavyExplosive",
+  "displayName": "Heavy Explosive Powder",
+  "category": "Resources",
+  "quantityPerCrate": 30,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "HeavyExplosive",
+      "quantity": 400
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

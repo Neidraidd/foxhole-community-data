@@ -1,0 +1,28 @@
+{
+  "codeName": "BattleTankDefensiveW",
+  "displayName": "Flood Juggernaut Mk. VII",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 40
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 65
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 30
+    },
+    {
+      "codeName": "FacilityMaterials8",
+      "quantity": 45
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Flood Juggernaut Mk. VII",
+  "wikiConfidence": "exact"
+}

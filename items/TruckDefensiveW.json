@@ -1,0 +1,20 @@
+{
+  "codeName": "TruckDefensiveW",
+  "displayName": "Dunne Leatherback 2a",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "TruckW",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Dunne Leatherback 2a",
+  "wikiConfidence": "exact"
+}

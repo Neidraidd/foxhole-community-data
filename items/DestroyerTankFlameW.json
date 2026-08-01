@@ -1,0 +1,28 @@
+{
+  "codeName": "DestroyerTankFlameW",
+  "displayName": "Noble Firebrand Mk. XVII",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "DestroyerTankW",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Noble Firebrand Mk. XVII",
+  "wikiConfidence": "exact"
+}

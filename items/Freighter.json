@@ -1,0 +1,16 @@
+{
+  "codeName": "Freighter",
+  "displayName": "BMS - Ironship",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 500
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "BMS - Ironship",
+  "wikiConfidence": "exact"
+}

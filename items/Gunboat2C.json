@@ -1,0 +1,16 @@
+{
+  "codeName": "Gunboat2C",
+  "displayName": "Type B - “Lucian”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 100
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Type B - “Lucian”",
+  "wikiConfidence": "exact"
+}

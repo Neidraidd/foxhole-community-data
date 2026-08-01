@@ -1,0 +1,20 @@
+{
+  "codeName": "ArmoredCarATW",
+  "displayName": "O’Brien V.113 Gravekeeper",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "O'Brien V.113 Gravekeeper",
+  "wikiConfidence": "exact"
+}

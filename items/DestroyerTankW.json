@@ -1,0 +1,16 @@
+{
+  "codeName": "DestroyerTankW",
+  "displayName": "Noble Widow MK. XIV",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 160
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Noble Widow MK. XIV",
+  "wikiConfidence": "exact"
+}

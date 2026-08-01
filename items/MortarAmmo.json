@@ -1,0 +1,20 @@
+{
+  "codeName": "MortarAmmo",
+  "displayName": "Mortar Shell",
+  "category": "Heavy Weapons",
+  "quantityPerCrate": 15,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 60
+    },
+    {
+      "codeName": "Explosive",
+      "quantity": 70
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

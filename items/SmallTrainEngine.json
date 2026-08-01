@@ -1,0 +1,24 @@
+{
+  "codeName": "SmallTrainEngine",
+  "displayName": "BMS Mineseeker",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 125
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 20
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "BMS Mineseeker",
+  "wikiConfidence": "exact"
+}

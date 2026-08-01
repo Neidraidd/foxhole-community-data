@@ -1,0 +1,16 @@
+{
+  "codeName": "ConstructionEquipment",
+  "displayName": "Construction Equipment",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 50
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Construction Equipment",
+  "wikiConfidence": "exact"
+}

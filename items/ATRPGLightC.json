@@ -1,0 +1,20 @@
+{
+  "codeName": "ATRPGLightC",
+  "displayName": "Ignifist 30",
+  "category": "Heavy Weapons",
+  "quantityPerCrate": 10,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 85
+    },
+    {
+      "codeName": "Explosive",
+      "quantity": 70
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "LightBoatInfantryC",
+  "displayName": "K-81e “Sombre”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 200
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "K-81e “Sombre”",
+  "wikiConfidence": "exact"
+}

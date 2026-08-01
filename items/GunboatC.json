@@ -1,0 +1,16 @@
+{
+  "codeName": "GunboatC",
+  "displayName": "Type C - “Charon”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 140
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Type C - “Charon”",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,32 @@
+{
+  "codeName": "MediumTankLargeC",
+  "displayName": "85V-g \"Talos\"",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "MediumTankC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 15
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "85V-g “Talos”",
+  "wikiConfidence": "exact"
+}

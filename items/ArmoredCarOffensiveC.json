@@ -1,0 +1,24 @@
+{
+  "codeName": "ArmoredCarOffensiveC",
+  "displayName": "T5 “Percutio”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "ArmoredCarC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "T5 “Percutio”",
+  "wikiConfidence": "exact"
+}

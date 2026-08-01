@@ -1,0 +1,20 @@
+{
+  "codeName": "GrenadeC",
+  "displayName": "Bomastone Grenade",
+  "category": "Small Weapons",
+  "quantityPerCrate": 25,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 100
+    },
+    {
+      "codeName": "Explosive",
+      "quantity": 40
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

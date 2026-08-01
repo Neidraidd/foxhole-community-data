@@ -1,0 +1,24 @@
+{
+  "codeName": "TanketteFlameC",
+  "displayName": "T14 “Vesta” Tankette",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "TanketteC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "T14 “Vesta” Tankette",
+  "wikiConfidence": "exact"
+}

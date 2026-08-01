@@ -1,0 +1,16 @@
+{
+  "codeName": "WindsockT",
+  "displayName": "Wind Sock",
+  "category": "Utility",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 150
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

@@ -1,0 +1,20 @@
+{
+  "codeName": "AircraftPartSmallEngineC",
+  "displayName": "Colonial Aircraft Engine (Small)",
+  "category": "Aircraft Parts",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 95
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 25
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Colonial Aircraft Engine (Small)",
+  "wikiConfidence": "exact"
+}

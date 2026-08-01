@@ -1,0 +1,16 @@
+{
+  "codeName": "ArmoredCarW",
+  "displayName": "O’Brien V.110",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 25
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "O'Brien V.110",
+  "wikiConfidence": "exact"
+}

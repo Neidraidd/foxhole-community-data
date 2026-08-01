@@ -1,0 +1,16 @@
+{
+  "codeName": "RelicLightTank",
+  "displayName": "Storm Tank",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "RelicMaterials",
+      "quantity": 120
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Storm Tank",
+  "wikiConfidence": "exact"
+}

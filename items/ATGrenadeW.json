@@ -1,0 +1,20 @@
+{
+  "codeName": "ATGrenadeW",
+  "displayName": "BF5 White Ash Flask Grenade",
+  "category": "Heavy Weapons",
+  "quantityPerCrate": 10,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 100
+    },
+    {
+      "codeName": "Explosive",
+      "quantity": 80
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

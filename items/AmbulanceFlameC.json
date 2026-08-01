@@ -1,0 +1,24 @@
+{
+  "codeName": "AmbulanceFlameC",
+  "displayName": "R-12b - “Salva” Flame Truck",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "AmbulanceC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 15
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 5
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "R-12b - “Salva” Flame Truck",
+  "wikiConfidence": "exact"
+}

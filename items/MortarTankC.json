@@ -1,0 +1,24 @@
+{
+  "codeName": "MortarTankC",
+  "displayName": "HC-7 \"Ballista\"",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "LightTank2InfantryC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 15
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "HC-7 “Ballista”",
+  "wikiConfidence": "exact"
+}

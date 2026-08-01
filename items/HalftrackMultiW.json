@@ -1,0 +1,28 @@
+{
+  "codeName": "HalftrackMultiW",
+  "displayName": "Niska-Rycker Mk. IX Skycaller",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "HalfTrackW",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 8
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Niska-Rycker Mk. IX Skycaller",
+  "wikiConfidence": "exact"
+}

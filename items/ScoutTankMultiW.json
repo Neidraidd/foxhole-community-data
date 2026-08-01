@@ -1,0 +1,28 @@
+{
+  "codeName": "ScoutTankMultiW",
+  "displayName": "King Jester Mk. I-1",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "ScoutTankW",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 5
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 15
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 3
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "King Jester Mk. I-1",
+  "wikiConfidence": "exact"
+}

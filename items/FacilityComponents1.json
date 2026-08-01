@@ -1,0 +1,16 @@
+{
+  "codeName": "FacilityComponents1",
+  "displayName": "Damaged Components",
+  "category": "Resources",
+  "quantityPerCrate": 100,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityOil1",
+      "quantity": 3
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Damaged Components",
+  "wikiConfidence": "exact"
+}

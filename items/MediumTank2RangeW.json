@@ -1,0 +1,28 @@
+{
+  "codeName": "MediumTank2RangeW",
+  "displayName": "Gallagher Outlaw Mk. II",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "MediumTank2W",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Gallagher Outlaw Mk. II",
+  "wikiConfidence": "exact"
+}

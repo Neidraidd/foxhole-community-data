@@ -1,0 +1,16 @@
+{
+  "codeName": "Explosive",
+  "displayName": "Explosive Powder",
+  "category": "Resources",
+  "quantityPerCrate": 40,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "Explosive",
+      "quantity": 200
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

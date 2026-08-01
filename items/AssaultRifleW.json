@@ -1,0 +1,16 @@
+{
+  "codeName": "AssaultRifleW",
+  "displayName": "Aalto Storm Rifle 24",
+  "category": "Small Weapons",
+  "quantityPerCrate": 20,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 15
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

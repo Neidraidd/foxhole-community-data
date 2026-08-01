@@ -1,0 +1,36 @@
+{
+  "codeName": "ShipPart1",
+  "displayName": "Naval Hull Segments",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 60
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 2
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 2
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials9",
+      "quantity": 4
+    },
+    {
+      "codeName": "FacilityMaterials11",
+      "quantity": 4
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Naval Hull Segments",
+  "wikiConfidence": "exact"
+}

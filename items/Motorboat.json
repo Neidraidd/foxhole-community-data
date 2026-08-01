@@ -1,0 +1,16 @@
+{
+  "codeName": "Motorboat",
+  "displayName": "BMS - Grouper",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 60
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "BMS - Grouper",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "Wreckage",
+  "displayName": "Wreckage",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "Wreckage",
+      "quantity": 1
+    }
+  ],
+  "source": "inferred",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

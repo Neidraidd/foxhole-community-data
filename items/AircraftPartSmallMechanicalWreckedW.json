@@ -1,0 +1,16 @@
+{
+  "codeName": "AircraftPartSmallMechanicalWreckedW",
+  "displayName": "Damaged Warden Aircraft Mechanical Parts (Small)",
+  "category": "Aircraft Parts",
+  "quantityPerCrate": 1,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "AircraftPartSmallMechanicalWreckedW",
+      "quantity": 1
+    }
+  ],
+  "source": "inferred",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

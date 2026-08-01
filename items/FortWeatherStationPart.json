@@ -1,0 +1,24 @@
+{
+  "codeName": "FortWeatherStationPart",
+  "displayName": "Weather Station Parts",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 150
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 150
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 150
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Weather Station Parts",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "FieldATC",
+  "displayName": "AA-2 \"Battering Ram\"",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 20
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "AA-2 Battering Ram",
+  "wikiConfidence": "exact"
+}

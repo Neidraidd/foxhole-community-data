@@ -1,0 +1,16 @@
+{
+  "codeName": "Sulfur",
+  "displayName": "Sulfur",
+  "category": "Resources",
+  "quantityPerCrate": 100,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "Sulfur",
+      "quantity": 105
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

@@ -1,0 +1,20 @@
+{
+  "codeName": "ATLaunchedGrenadeW",
+  "displayName": "B2 Varsi Anti-Tank Grenade",
+  "category": "Heavy Weapons",
+  "quantityPerCrate": 20,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 95
+    },
+    {
+      "codeName": "Explosive",
+      "quantity": 125
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "Gunboat2W",
+  "displayName": "81f-f Ronan Blackguard",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 100
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "81f-f Ronan Blackguard",
+  "wikiConfidence": "exact"
+}

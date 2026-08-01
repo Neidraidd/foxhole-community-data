@@ -1,0 +1,32 @@
+{
+  "codeName": "SuperTankC",
+  "displayName": "O-75b \"Ares\"",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 275
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 105
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 95
+    },
+    {
+      "codeName": "FacilityMaterials8",
+      "quantity": 105
+    },
+    {
+      "codeName": "FacilityMaterials9",
+      "quantity": 3
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "O-75b “Ares”",
+  "wikiConfidence": "exact"
+}

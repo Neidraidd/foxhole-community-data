@@ -1,0 +1,24 @@
+{
+  "codeName": "LightTankFlameC",
+  "displayName": "H-19 “Vulcan”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 8
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 5
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "H-19 “Vulcan”",
+  "wikiConfidence": "exact"
+}

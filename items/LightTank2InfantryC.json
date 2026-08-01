@@ -1,0 +1,16 @@
+{
+  "codeName": "LightTank2InfantryC",
+  "displayName": "HC-2 “Scorpion”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 100
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "HC-2 “Scorpion”",
+  "wikiConfidence": "exact"
+}

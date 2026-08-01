@@ -1,0 +1,24 @@
+{
+  "codeName": "FortGarrisonStationPart",
+  "displayName": "Underground Fortress Parts",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 200
+    },
+    {
+      "codeName": "FacilityMaterials9",
+      "quantity": 5
+    },
+    {
+      "codeName": "FacilityMaterials11",
+      "quantity": 35
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Underground Fortress Parts",
+  "wikiConfidence": "exact"
+}

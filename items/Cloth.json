@@ -1,0 +1,16 @@
+{
+  "codeName": "Cloth",
+  "displayName": "Basic Materials",
+  "category": "Resources",
+  "quantityPerCrate": 100,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 100
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

@@ -1,0 +1,20 @@
+{
+  "codeName": "MiniTorpedoAmmo",
+  "displayName": "Quillback Torpedo",
+  "category": "Heavy Ammunition",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 125
+    },
+    {
+      "codeName": "Explosive",
+      "quantity": 75
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

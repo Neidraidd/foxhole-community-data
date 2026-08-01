@@ -1,0 +1,16 @@
+{
+  "codeName": "Wood",
+  "displayName": "Refined Materials",
+  "category": "Resources",
+  "quantityPerCrate": 20,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 400
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

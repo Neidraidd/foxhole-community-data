@@ -1,0 +1,16 @@
+{
+  "codeName": "ArmoredCarC",
+  "displayName": "T3 “Xiphos”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 25
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "T3 “Xiphos”",
+  "wikiConfidence": "exact"
+}

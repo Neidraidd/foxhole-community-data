@@ -1,0 +1,16 @@
+{
+  "codeName": "FirstAidKit",
+  "displayName": "First Aid Kit",
+  "category": "Medical",
+  "quantityPerCrate": 10,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 60
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

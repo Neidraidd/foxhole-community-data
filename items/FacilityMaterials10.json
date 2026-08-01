@@ -1,0 +1,20 @@
+{
+  "codeName": "FacilityMaterials10",
+  "displayName": "Unstable Substances",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FlameAmmo",
+      "quantity": 3
+    },
+    {
+      "codeName": "HeavyExplosive",
+      "quantity": 8
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Unstable Substances",
+  "wikiConfidence": "exact"
+}

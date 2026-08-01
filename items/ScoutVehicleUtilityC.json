@@ -1,0 +1,20 @@
+{
+  "codeName": "ScoutVehicleUtilityC",
+  "displayName": "UV-5c “Odyssey”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "ScoutVehicleMobilityC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 3
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "UV-5c “Odyssey”",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,32 @@
+{
+  "codeName": "MediumTank2IndirectW",
+  "displayName": "Gallagher Thornfall Mk. VI",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "MediumTank2W",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 60
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 15
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Gallagher Thornfall Mk. VI",
+  "wikiConfidence": "exact"
+}

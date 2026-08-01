@@ -1,0 +1,20 @@
+{
+  "codeName": "FacilityMaterials11",
+  "displayName": "Thermal Shielding",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 2
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 5
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Thermal Shielding",
+  "wikiConfidence": "exact"
+}

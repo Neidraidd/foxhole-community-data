@@ -1,0 +1,16 @@
+{
+  "codeName": "AircraftPartLargeEngineWreckedC",
+  "displayName": "Damaged Colonial Aircraft Engine (Large)",
+  "category": "Aircraft Parts",
+  "quantityPerCrate": 1,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "AircraftPartLargeEngineWreckedC",
+      "quantity": 1
+    }
+  ],
+  "source": "inferred",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

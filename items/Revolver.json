@@ -1,0 +1,16 @@
+{
+  "codeName": "Revolver",
+  "displayName": "Cometa T2-9",
+  "category": "Small Weapons",
+  "quantityPerCrate": 30,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 60
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

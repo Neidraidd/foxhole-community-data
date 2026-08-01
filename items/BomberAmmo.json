@@ -1,0 +1,16 @@
+{
+  "codeName": "BomberAmmo",
+  "displayName": "Mark II Raidbreaker",
+  "category": "Heavy Ammunition",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 200
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

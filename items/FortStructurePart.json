@@ -1,0 +1,24 @@
+{
+  "codeName": "FortStructurePart",
+  "displayName": "Structure Parts",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 50
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 40
+    },
+    {
+      "codeName": "FacilityMaterials11",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Structure Parts",
+  "wikiConfidence": "exact"
+}

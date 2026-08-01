@@ -1,0 +1,16 @@
+{
+  "codeName": "EmplacedATW",
+  "displayName": "Leary Shellbore 68mm",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 150
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Leary Shellbore 68mm",
+  "wikiConfidence": "exact"
+}

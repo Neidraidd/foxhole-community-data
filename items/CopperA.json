@@ -1,0 +1,16 @@
+{
+  "codeName": "CopperA",
+  "displayName": "Copper Alloy",
+  "category": "Resources",
+  "quantityPerCrate": 20,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Copper",
+      "quantity": 1
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Copper Alloy",
+  "wikiConfidence": "exact"
+}

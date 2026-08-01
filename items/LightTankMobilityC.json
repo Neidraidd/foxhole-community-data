@@ -1,0 +1,24 @@
+{
+  "codeName": "LightTankMobilityC",
+  "displayName": "H-8 “Kranesca”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 5
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 5
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "H-8 “Kranesca”",
+  "wikiConfidence": "exact"
+}

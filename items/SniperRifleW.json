@@ -1,0 +1,20 @@
+{
+  "codeName": "SniperRifleW",
+  "displayName": "Clancy-Raca M4",
+  "category": "Small Weapons",
+  "quantityPerCrate": 3,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 250
+    },
+    {
+      "codeName": "Wood",
+      "quantity": 25
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

@@ -1,0 +1,28 @@
+{
+  "codeName": "AircraftFighterC",
+  "displayName": "Toxot-902 “Blind Silver”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 40
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 50
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 50
+    },
+    {
+      "codeName": "FacilityMaterials9",
+      "quantity": 2
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Toxot-902 “Blind Silver”",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "HeavyTruckC",
+  "displayName": "AU-A150 Taurine Rigger",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 40
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "AU-A150 Taurine Rigger",
+  "wikiConfidence": "exact"
+}

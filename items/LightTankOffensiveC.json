@@ -1,0 +1,24 @@
+{
+  "codeName": "LightTankOffensiveC",
+  "displayName": "H-10 “Pelekys”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 8
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 5
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "H-10 “Pelekys”",
+  "wikiConfidence": "exact"
+}

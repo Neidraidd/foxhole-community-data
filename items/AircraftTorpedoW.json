@@ -1,0 +1,32 @@
+{
+  "codeName": "AircraftTorpedoW",
+  "displayName": "M925 Austringer Man-O-War",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 25
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 85
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 100
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials9",
+      "quantity": 4
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "M925 Austringer Man-O-War",
+  "wikiConfidence": "exact"
+}

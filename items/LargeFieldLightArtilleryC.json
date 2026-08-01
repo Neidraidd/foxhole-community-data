@@ -1,0 +1,16 @@
+{
+  "codeName": "LargeFieldLightArtilleryC",
+  "displayName": "120-68 “Koronides” Field Gun",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 50
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "120-68 “Koronides” Field Gun",
+  "wikiConfidence": "exact"
+}

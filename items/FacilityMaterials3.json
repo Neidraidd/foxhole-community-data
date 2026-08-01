@@ -1,0 +1,28 @@
+{
+  "codeName": "FacilityMaterials3",
+  "displayName": "Steel Construction Materials",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 3
+    },
+    {
+      "codeName": "FacilityCoal1",
+      "quantity": 200
+    },
+    {
+      "codeName": "Sulfur",
+      "quantity": 65
+    },
+    {
+      "codeName": "FacilityOil1",
+      "quantity": 35
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Steel Construction Materials",
+  "wikiConfidence": "exact"
+}

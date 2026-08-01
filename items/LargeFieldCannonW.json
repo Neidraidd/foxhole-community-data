@@ -1,0 +1,28 @@
+{
+  "codeName": "LargeFieldCannonW",
+  "displayName": "Balfour Stockade 75mm",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FieldCannonW",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 15
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Balfour Stockade 75mm",
+  "wikiConfidence": "exact"
+}

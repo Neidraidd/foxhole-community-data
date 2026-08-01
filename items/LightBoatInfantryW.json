@@ -1,0 +1,16 @@
+{
+  "codeName": "LightBoatInfantryW",
+  "displayName": "68A-4 Ronan Fathomer",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 250
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "68A-4 Ronan Fathomer",
+  "wikiConfidence": "exact"
+}

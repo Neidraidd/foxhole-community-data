@@ -1,0 +1,20 @@
+{
+  "codeName": "SatchelChargeT",
+  "displayName": "Havoc Charge Detonator",
+  "category": "Utility",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 75
+    },
+    {
+      "codeName": "HeavyExplosive",
+      "quantity": 20
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "EmplacedHeavyArtilleryW",
+  "displayName": "Huber Exalt 150mm",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 175
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Huber Exalt 150mm",
+  "wikiConfidence": "exact"
+}

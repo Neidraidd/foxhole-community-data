@@ -1,0 +1,16 @@
+{
+  "codeName": "AircraftPartLargeMechanicalWreckedW",
+  "displayName": "Damaged Warden Aircraft Mechanical Parts (Large)",
+  "category": "Aircraft Parts",
+  "quantityPerCrate": 1,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "AircraftPartLargeMechanicalWreckedW",
+      "quantity": 1
+    }
+  ],
+  "source": "inferred",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

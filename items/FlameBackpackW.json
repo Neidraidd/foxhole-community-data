@@ -1,0 +1,20 @@
+{
+  "codeName": "FlameBackpackW",
+  "displayName": "Willow's Bane Ammo",
+  "category": "Utility",
+  "quantityPerCrate": 10,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 135
+    },
+    {
+      "codeName": "HeavyExplosive",
+      "quantity": 20
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

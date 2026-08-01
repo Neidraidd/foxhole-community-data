@@ -1,0 +1,16 @@
+{
+  "codeName": "FieldCannonW",
+  "displayName": "Balfour Wolfhound 40mm",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 20
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Balfour Wolfhound 40mm",
+  "wikiConfidence": "exact"
+}

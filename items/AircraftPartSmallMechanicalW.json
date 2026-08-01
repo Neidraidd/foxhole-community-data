@@ -1,0 +1,20 @@
+{
+  "codeName": "AircraftPartSmallMechanicalW",
+  "displayName": "Warden Aircraft Mechanical Parts (Small)",
+  "category": "Aircraft Parts",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 35
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 25
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Warden Aircraft Mechanical Parts (Small)",
+  "wikiConfidence": "exact"
+}

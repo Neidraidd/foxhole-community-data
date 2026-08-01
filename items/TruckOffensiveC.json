@@ -1,0 +1,20 @@
+{
+  "codeName": "TruckOffensiveC",
+  "displayName": "R-9 “Speartip” Escort",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "TruckC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "R-9 “Speartip” Escort",
+  "wikiConfidence": "exact"
+}

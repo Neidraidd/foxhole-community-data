@@ -1,0 +1,28 @@
+{
+  "codeName": "BattleTankHeavyArtilleryW",
+  "displayName": "Flood Mk. IX Stain",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 150
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 65
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 40
+    },
+    {
+      "codeName": "FacilityMaterials8",
+      "quantity": 85
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Flood Mk. IX Stain",
+  "wikiConfidence": "exact"
+}

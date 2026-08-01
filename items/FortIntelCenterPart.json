@@ -1,0 +1,24 @@
+{
+  "codeName": "FortIntelCenterPart",
+  "displayName": "Intelligence Center Parts",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 50
+    },
+    {
+      "codeName": "FacilityMaterials9",
+      "quantity": 3
+    },
+    {
+      "codeName": "FacilityMaterials11",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Intelligence Center Parts",
+  "wikiConfidence": "exact"
+}

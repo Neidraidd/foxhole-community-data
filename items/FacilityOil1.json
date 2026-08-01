@@ -1,0 +1,20 @@
+{
+  "codeName": "FacilityOil1",
+  "displayName": "Heavy Oil",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Coal",
+      "quantity": 300
+    },
+    {
+      "codeName": "Water",
+      "quantity": 100
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Heavy Oil",
+  "wikiConfidence": "exact"
+}

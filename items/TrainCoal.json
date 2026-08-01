@@ -1,0 +1,24 @@
+{
+  "codeName": "TrainCoal",
+  "displayName": "BMS Rockhold",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 15
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 5
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "BMS Rockhold",
+  "wikiConfidence": "exact"
+}

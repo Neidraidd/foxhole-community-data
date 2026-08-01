@@ -1,0 +1,24 @@
+{
+  "codeName": "AmbulanceFlameW",
+  "displayName": "Dunne Dousing Engine 3r",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "AmbulanceW",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 15
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 5
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Dunne Dousing Engine 3r",
+  "wikiConfidence": "exact"
+}

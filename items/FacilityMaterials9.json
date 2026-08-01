@@ -1,0 +1,24 @@
+{
+  "codeName": "FacilityMaterials9",
+  "displayName": "Rare Alloys",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "RareMetal",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 5
+    },
+    {
+      "codeName": "FacilityCoal1",
+      "quantity": 60
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Rare Alloys",
+  "wikiConfidence": "exact"
+}

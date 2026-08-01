@@ -1,0 +1,16 @@
+{
+  "codeName": "ScoutVehicleW",
+  "displayName": "Drummond 100a",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Drummond 100a",
+  "wikiConfidence": "exact"
+}

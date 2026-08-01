@@ -1,0 +1,16 @@
+{
+  "codeName": "MGW",
+  "displayName": "Malone MK.2",
+  "category": "Small Weapons",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 25
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

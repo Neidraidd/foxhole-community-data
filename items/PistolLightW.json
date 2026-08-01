@@ -1,0 +1,16 @@
+{
+  "codeName": "PistolLightW",
+  "displayName": "Cascadier 873",
+  "category": "Small Weapons",
+  "quantityPerCrate": 40,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 60
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

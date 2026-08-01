@@ -1,0 +1,20 @@
+{
+  "codeName": "ConstructionUtility",
+  "displayName": "BMS - Fabricator",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Construction",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "BMS - Fabricator",
+  "wikiConfidence": "exact"
+}

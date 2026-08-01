@@ -1,0 +1,20 @@
+{
+  "codeName": "Concrete",
+  "displayName": "Concrete Materials",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Coal",
+      "quantity": 300
+    },
+    {
+      "codeName": "Water",
+      "quantity": 50
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Concrete Materials",
+  "wikiConfidence": "exact"
+}

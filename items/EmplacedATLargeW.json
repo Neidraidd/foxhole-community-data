@@ -1,0 +1,24 @@
+{
+  "codeName": "EmplacedATLargeW",
+  "displayName": "Huber Starbreaker 94.5mm",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 135
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Huber Starbreaker 94.5mm",
+  "wikiConfidence": "exact"
+}

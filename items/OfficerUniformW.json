@@ -1,0 +1,16 @@
+{
+  "codeName": "OfficerUniformW",
+  "displayName": "Officer’s Regalia",
+  "category": "Uniforms",
+  "quantityPerCrate": 3,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 100
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "HeavyTruckW",
+  "displayName": "Cnute Cliffwrest",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 40
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Cnute Cliffwrest",
+  "wikiConfidence": "exact"
+}

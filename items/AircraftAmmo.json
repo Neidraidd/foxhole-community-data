@@ -1,0 +1,16 @@
+{
+  "codeName": "AircraftAmmo",
+  "displayName": "20mm",
+  "category": "Heavy Ammunition",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 120
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

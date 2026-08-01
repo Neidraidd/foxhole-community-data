@@ -1,0 +1,28 @@
+{
+  "codeName": "LightTankArtilleryW",
+  "displayName": "Devitt-Caine Mk. IV MMR",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "LightTankW",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 3
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 3
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Devitt-Caine Mk. IV MMR",
+  "wikiConfidence": "exact"
+}

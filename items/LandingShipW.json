@@ -1,0 +1,16 @@
+{
+  "codeName": "LandingShipW",
+  "displayName": "MacConmara Shorerunner",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "MacConmara Shorerunner",
+  "wikiConfidence": "exact"
+}

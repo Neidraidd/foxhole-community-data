@@ -1,0 +1,20 @@
+{
+  "codeName": "FacilityMaterials6",
+  "displayName": "Assembly Materials III",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 3
+    },
+    {
+      "codeName": "Sulfur",
+      "quantity": 20
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Assembly Materials III",
+  "wikiConfidence": "exact"
+}

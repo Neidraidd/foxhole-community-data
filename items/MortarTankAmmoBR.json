@@ -1,0 +1,20 @@
+{
+  "codeName": "MortarTankAmmoBR",
+  "displayName": "250mm \"Fury\" Shell",
+  "category": "Heavy Ammunition",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 250
+    },
+    {
+      "codeName": "HeavyExplosive",
+      "quantity": 200
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

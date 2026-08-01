@@ -1,0 +1,16 @@
+{
+  "codeName": "LiquidContainer",
+  "displayName": "Liquid Container",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 100
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Liquid Container",
+  "wikiConfidence": "exact"
+}

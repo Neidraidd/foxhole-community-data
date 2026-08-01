@@ -1,0 +1,36 @@
+{
+  "codeName": "TrainLRArtillery",
+  "displayName": "Tempest Cannon RA-2",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 285
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 95
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 105
+    },
+    {
+      "codeName": "FacilityMaterials8",
+      "quantity": 105
+    },
+    {
+      "codeName": "FacilityMaterials9",
+      "quantity": 35
+    },
+    {
+      "codeName": "FacilityMaterials11",
+      "quantity": 45
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Tempest Cannon RA-2",
+  "wikiConfidence": "exact"
+}

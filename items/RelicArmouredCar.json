@@ -1,0 +1,16 @@
+{
+  "codeName": "RelicArmouredCar",
+  "displayName": "Armoured Fighting Tractor",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "RelicMaterials",
+      "quantity": 80
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Armoured Fighting Tractor",
+  "wikiConfidence": "exact"
+}

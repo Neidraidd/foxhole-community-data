@@ -1,0 +1,20 @@
+{
+  "codeName": "ATRPGTW",
+  "displayName": "Mounted Bonesaw MK.3",
+  "category": "Heavy Weapons",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 100
+    },
+    {
+      "codeName": "Wood",
+      "quantity": 5
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

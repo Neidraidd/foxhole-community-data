@@ -1,0 +1,20 @@
+{
+  "codeName": "FacilityMaterials7",
+  "displayName": "Assembly Materials IV",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityOil1",
+      "quantity": 66
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Assembly Materials IV",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "ScoutVehicleMobilityC",
+  "displayName": "UV-05a “Argonaut”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "UV-05a “Argonaut”",
+  "wikiConfidence": "exact"
+}

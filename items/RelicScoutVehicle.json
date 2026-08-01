@@ -1,0 +1,16 @@
+{
+  "codeName": "RelicScoutVehicle",
+  "displayName": "Staff Car",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "RelicMaterials",
+      "quantity": 60
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Staff Car",
+  "wikiConfidence": "exact"
+}

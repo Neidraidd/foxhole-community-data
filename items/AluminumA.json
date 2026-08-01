@@ -1,0 +1,16 @@
+{
+  "codeName": "AluminumA",
+  "displayName": "Aluminum Alloy",
+  "category": "Resources",
+  "quantityPerCrate": 20,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Aluminum",
+      "quantity": 1
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Aluminum Alloy",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "ArmourUniformC",
+  "displayName": "Velian Flak Vest",
+  "category": "Uniforms",
+  "quantityPerCrate": 10,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 200
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

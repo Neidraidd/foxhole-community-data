@@ -1,0 +1,16 @@
+{
+  "codeName": "RareMetal",
+  "displayName": "Rare Metal",
+  "category": "Resources",
+  "quantityPerCrate": 100,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "RareMetal",
+      "quantity": 100
+    }
+  ],
+  "source": "inferred",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

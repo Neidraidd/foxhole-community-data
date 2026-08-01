@@ -1,0 +1,16 @@
+{
+  "codeName": "Construction",
+  "displayName": "BMS - Universal Assembly Rig",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 100
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "BMS - Universal Assembly Rig",
+  "wikiConfidence": "exact"
+}

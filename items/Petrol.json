@@ -1,0 +1,16 @@
+{
+  "codeName": "Petrol",
+  "displayName": "Petrol",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Oil",
+      "quantity": 50
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Petrol",
+  "wikiConfidence": "exact"
+}

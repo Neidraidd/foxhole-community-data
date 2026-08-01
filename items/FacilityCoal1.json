@@ -1,0 +1,16 @@
+{
+  "codeName": "FacilityCoal1",
+  "displayName": "Coke",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Coal",
+      "quantity": 200
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Coke",
+  "wikiConfidence": "exact"
+}

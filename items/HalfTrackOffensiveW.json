@@ -1,0 +1,28 @@
+{
+  "codeName": "HalfTrackOffensiveW",
+  "displayName": "Niska Mk. II Blinder",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "HalfTrackW",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 5
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 3
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Niska Mk. II Blinder",
+  "wikiConfidence": "exact"
+}

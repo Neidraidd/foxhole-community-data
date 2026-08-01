@@ -1,0 +1,20 @@
+{
+  "codeName": "LargeShipAircraftC",
+  "displayName": "Poseidon",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "ShipPart1",
+      "quantity": 16
+    },
+    {
+      "codeName": "ShipPart2",
+      "quantity": 20
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Poseidon",
+  "wikiConfidence": "exact"
+}

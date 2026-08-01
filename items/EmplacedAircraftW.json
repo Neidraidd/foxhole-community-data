@@ -1,0 +1,16 @@
+{
+  "codeName": "EmplacedAircraftW",
+  "displayName": "Leary AA-70 Bolas",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 175
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Leary AA-70 Bolas",
+  "wikiConfidence": "exact"
+}

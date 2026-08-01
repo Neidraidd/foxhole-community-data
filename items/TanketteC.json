@@ -1,0 +1,16 @@
+{
+  "codeName": "TanketteC",
+  "displayName": "T12 “Actaeon” Tankette",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 35
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "T12 “Actaeon” Tankette",
+  "wikiConfidence": "exact"
+}

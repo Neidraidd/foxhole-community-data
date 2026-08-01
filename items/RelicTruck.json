@@ -1,0 +1,16 @@
+{
+  "codeName": "RelicTruck",
+  "displayName": "Repurposed Truck",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "RelicMaterials",
+      "quantity": 60
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Repurposed Truck",
+  "wikiConfidence": "exact"
+}

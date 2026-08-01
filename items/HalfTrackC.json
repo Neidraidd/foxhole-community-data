@@ -1,0 +1,16 @@
+{
+  "codeName": "HalfTrackC",
+  "displayName": "HH-a “Javelin”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 55
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "HH-a “Javelin”",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "LargeCrane",
+  "displayName": "BMS - Overseer Sky-Hauler",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 250
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "BMS - Overseer Sky-Hauler",
+  "wikiConfidence": "exact"
+}

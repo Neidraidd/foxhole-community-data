@@ -1,0 +1,16 @@
+{
+  "codeName": "FieldMortarC",
+  "displayName": "30-250 “Tisiphone” Field Cannon",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 35
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "30-250 “Tisiphone” Field Cannon",
+  "wikiConfidence": "exact"
+}

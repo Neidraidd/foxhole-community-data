@@ -1,0 +1,16 @@
+{
+  "codeName": "FieldMGC",
+  "displayName": "G40 “Sagittarii”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 20
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "G40 “Sagittarii”",
+  "wikiConfidence": "exact"
+}

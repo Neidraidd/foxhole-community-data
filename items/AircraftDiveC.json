@@ -1,0 +1,32 @@
+{
+  "codeName": "AircraftDiveC",
+  "displayName": "Mergo-4 “Myrmidon”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 40
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 85
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 175
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 50
+    },
+    {
+      "codeName": "FacilityMaterials9",
+      "quantity": 4
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Mergo-4 “Myrmidon”",
+  "wikiConfidence": "exact"
+}

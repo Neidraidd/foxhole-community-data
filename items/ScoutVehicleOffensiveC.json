@@ -1,0 +1,24 @@
+{
+  "codeName": "ScoutVehicleOffensiveC",
+  "displayName": "UV-24 “Icarus”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "ScoutVehicleMobilityC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 3
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "UV-24 “Icarus”",
+  "wikiConfidence": "exact"
+}

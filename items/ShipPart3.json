@@ -1,0 +1,20 @@
+{
+  "codeName": "ShipPart3",
+  "displayName": "Naval Turbine Components",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials8",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials9",
+      "quantity": 20
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Naval Turbine Components",
+  "wikiConfidence": "exact"
+}

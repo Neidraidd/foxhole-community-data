@@ -1,0 +1,20 @@
+{
+  "codeName": "AircraftPartLargeEngineC",
+  "displayName": "Colonial Aircraft Engine (Large)",
+  "category": "Aircraft Parts",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 15
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 25
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Colonial Aircraft Engine (Large)",
+  "wikiConfidence": "exact"
+}

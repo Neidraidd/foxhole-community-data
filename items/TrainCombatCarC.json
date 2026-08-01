@@ -1,0 +1,24 @@
+{
+  "codeName": "TrainCombatCarC",
+  "displayName": "Aegis Steelbreaker K5a",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 30
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 30
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 30
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Aegis Steelbreaker K5a",
+  "wikiConfidence": "exact"
+}

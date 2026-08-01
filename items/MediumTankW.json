@@ -1,0 +1,16 @@
+{
+  "codeName": "MediumTankW",
+  "displayName": "Silverhand - Mk. IV",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 160
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Silverhand - Mk. IV",
+  "wikiConfidence": "exact"
+}

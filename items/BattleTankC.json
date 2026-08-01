@@ -1,0 +1,28 @@
+{
+  "codeName": "BattleTankC",
+  "displayName": "Lance-36",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 50
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 30
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 60
+    },
+    {
+      "codeName": "FacilityMaterials8",
+      "quantity": 35
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Lance-36",
+  "wikiConfidence": "exact"
+}

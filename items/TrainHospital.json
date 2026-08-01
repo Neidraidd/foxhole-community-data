@@ -1,0 +1,32 @@
+{
+  "codeName": "TrainHospital",
+  "displayName": "BMS Bloodtender",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 60
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 45
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 55
+    },
+    {
+      "codeName": "FacilityMaterials8",
+      "quantity": 40
+    },
+    {
+      "codeName": "FacilityMaterials9",
+      "quantity": 2
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "BMS Bloodtender",
+  "wikiConfidence": "exact"
+}

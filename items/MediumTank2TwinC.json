@@ -1,0 +1,28 @@
+{
+  "codeName": "MediumTank2TwinC",
+  "displayName": "86K-c “Ranseur”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "MediumTank2C",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "86K-c “Ranseur”",
+  "wikiConfidence": "exact"
+}

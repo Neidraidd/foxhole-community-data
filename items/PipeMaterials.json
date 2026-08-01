@@ -1,0 +1,16 @@
+{
+  "codeName": "PipeMaterials",
+  "displayName": "Pipe",
+  "category": "Resources",
+  "quantityPerCrate": 2,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 3
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Pipe",
+  "wikiConfidence": "exact"
+}

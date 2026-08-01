@@ -1,0 +1,24 @@
+{
+  "codeName": "HalfTrackTwinW",
+  "displayName": "Niska Mk. III Scar Twin",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "HalfTrackW",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 5
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 5
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Niska Mk. III Scar Twin",
+  "wikiConfidence": "exact"
+}

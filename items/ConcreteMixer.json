@@ -1,0 +1,16 @@
+{
+  "codeName": "ConcreteMixer",
+  "displayName": "Concrete Mixer",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 75
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Concrete Mixer",
+  "wikiConfidence": "exact"
+}

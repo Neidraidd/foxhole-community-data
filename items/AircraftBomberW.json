@@ -1,0 +1,32 @@
+{
+  "codeName": "AircraftBomberW",
+  "displayName": "Tulka P4 Welkinrive",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 60
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 25
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 40
+    },
+    {
+      "codeName": "FacilityMaterials8",
+      "quantity": 65
+    },
+    {
+      "codeName": "FacilityMaterials9",
+      "quantity": 12
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Tulka P4 Welkinrive",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,20 @@
+{
+  "codeName": "LargeShipSubmarineW",
+  "displayName": "Nakki",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "ShipPart1",
+      "quantity": 15
+    },
+    {
+      "codeName": "ShipPart2",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Nakki",
+  "wikiConfidence": "exact"
+}

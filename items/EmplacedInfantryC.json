@@ -1,0 +1,16 @@
+{
+  "codeName": "EmplacedInfantryC",
+  "displayName": "DAE 1b-2 “Serra”",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 100
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "DAE 1b-2 “Serra”",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "Diesel",
+  "displayName": "Diesel",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Metal",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Diesel",
+  "wikiConfidence": "exact"
+}

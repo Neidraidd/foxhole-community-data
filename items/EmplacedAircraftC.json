@@ -1,0 +1,16 @@
+{
+  "codeName": "EmplacedAircraftC",
+  "displayName": "DAE 5b “Zeal”",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 175
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "DAE 5b “Zeal”",
+  "wikiConfidence": "exact"
+}

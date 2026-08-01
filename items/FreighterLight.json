@@ -1,0 +1,16 @@
+{
+  "codeName": "FreighterLight",
+  "displayName": "Das Krokodil by VAC",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 100
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Das Krokodil by VAC",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "FieldATW",
+  "displayName": "Collins Cannon 68mm",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 20
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Collins Cannon 68mm",
+  "wikiConfidence": "exact"
+}

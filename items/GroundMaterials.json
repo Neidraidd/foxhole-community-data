@@ -1,0 +1,16 @@
+{
+  "codeName": "GroundMaterials",
+  "displayName": "Gravel",
+  "category": "Resources",
+  "quantityPerCrate": 20,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Coal",
+      "quantity": 100
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Gravel",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "RifleLongW",
+  "displayName": "Clancy Cinder M3",
+  "category": "Small Weapons",
+  "quantityPerCrate": 15,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 130
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "AircraftPartLargeMechanicalWreckedC",
+  "displayName": "Damaged Colonial Aircraft Mechanical Parts (Large)",
+  "category": "Aircraft Parts",
+  "quantityPerCrate": 1,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "AircraftPartLargeMechanicalWreckedC",
+      "quantity": 1
+    }
+  ],
+  "source": "inferred",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

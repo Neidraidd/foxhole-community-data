@@ -1,0 +1,28 @@
+{
+  "codeName": "FacilityMaterials8",
+  "displayName": "Assembly Materials V",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 3
+    },
+    {
+      "codeName": "FacilityCoal1",
+      "quantity": 245
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Assembly Materials V",
+  "wikiConfidence": "exact"
+}

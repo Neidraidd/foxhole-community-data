@@ -1,0 +1,16 @@
+{
+  "codeName": "SMGW",
+  "displayName": "Fiddler Submachine Gun Model 868",
+  "category": "Small Weapons",
+  "quantityPerCrate": 20,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 120
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

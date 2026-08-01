@@ -1,0 +1,16 @@
+{
+  "codeName": "PistolW",
+  "displayName": "Ahti Model 2",
+  "category": "Small Weapons",
+  "quantityPerCrate": 20,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 60
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "ResourceContainer",
+  "displayName": "Resource Container",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 50
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Resource Container",
+  "wikiConfidence": "exact"
+}

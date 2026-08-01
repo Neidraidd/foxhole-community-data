@@ -1,0 +1,16 @@
+{
+  "codeName": "LightTankW",
+  "displayName": "Devitt Mk. III",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 120
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Devitt Mk. III",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,20 @@
+{
+  "codeName": "FlameTorchC",
+  "displayName": "“Molten Wind” v.II Flame Torch",
+  "category": "Heavy Weapons",
+  "quantityPerCrate": 10,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 185
+    },
+    {
+      "codeName": "Wood",
+      "quantity": 25
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

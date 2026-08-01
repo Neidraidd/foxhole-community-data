@@ -1,0 +1,20 @@
+{
+  "codeName": "InfantryMine",
+  "displayName": "Crow’s Foot Mine",
+  "category": "Utility",
+  "quantityPerCrate": 10,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 100
+    },
+    {
+      "codeName": "Explosive",
+      "quantity": 20
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

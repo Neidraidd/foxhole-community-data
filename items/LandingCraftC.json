@@ -1,0 +1,16 @@
+{
+  "codeName": "LandingCraftC",
+  "displayName": "AB-8 “Acheron”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 20
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "AB-8 “Acheron”",
+  "wikiConfidence": "exact"
+}

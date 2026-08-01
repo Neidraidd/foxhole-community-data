@@ -1,0 +1,20 @@
+{
+  "codeName": "FlameBackpackC",
+  "displayName": "“Molten Wind” v.II Ammo",
+  "category": "Utility",
+  "quantityPerCrate": 10,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 160
+    },
+    {
+      "codeName": "HeavyExplosive",
+      "quantity": 20
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

@@ -1,0 +1,20 @@
+{
+  "codeName": "RpgW",
+  "displayName": "Cutler Launcher 4",
+  "category": "Heavy Weapons",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 100
+    },
+    {
+      "codeName": "Wood",
+      "quantity": 35
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

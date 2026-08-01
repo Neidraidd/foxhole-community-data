@@ -1,0 +1,16 @@
+{
+  "codeName": "EmplacedInfantryW",
+  "displayName": "Leary Snare Trap 20",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 100
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Leary Snare Trap 20",
+  "wikiConfidence": "exact"
+}

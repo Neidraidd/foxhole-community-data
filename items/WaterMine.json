@@ -1,0 +1,16 @@
+{
+  "codeName": "WaterMine",
+  "displayName": "E680-S Rudder Lock",
+  "category": "Utility",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 40
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

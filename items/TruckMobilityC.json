@@ -1,0 +1,20 @@
+{
+  "codeName": "TruckMobilityC",
+  "displayName": "R-5b “Sisyphus” Hauler",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "TruckC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "R-5b “Sisyphus” Hauler",
+  "wikiConfidence": "exact"
+}

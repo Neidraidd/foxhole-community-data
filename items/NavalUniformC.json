@@ -1,0 +1,16 @@
+{
+  "codeName": "NavalUniformC",
+  "displayName": "Remex Garb",
+  "category": "Uniforms",
+  "quantityPerCrate": 15,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 100
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

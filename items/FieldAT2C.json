@@ -1,0 +1,24 @@
+{
+  "codeName": "FieldAT2C",
+  "displayName": "GA6 “Cestus”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FieldMGC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 30
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 20
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "GA6 “Cestus”",
+  "wikiConfidence": "exact"
+}

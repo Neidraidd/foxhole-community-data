@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Foxhole item record",
+  "description": "One item's catalog info + production recipe. See README.md for the full field-by-field explanation.",
+  "type": "object",
+  "required": ["codeName", "displayName", "category", "quantityPerCrate", "isRawResource", "ingredients", "source"],
+  "additionalProperties": false,
+  "properties": {
+    "codeName": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Must match the file name (minus .json)."
+    },
+    "displayName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Heavy Ammunition", "Heavy Weapons", "Small Weapons", "Medical",
+        "Uniforms", "Utility", "Resources", "Vehicles", "Aircraft Parts", "Shippables"
+      ]
+    },
+    "quantityPerCrate": {
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "isRawResource": {
+      "type": ["boolean", "null"]
+    },
+    "ingredients": {
+      "type": ["array", "null"],
+      "items": {
+        "type": "object",
+        "required": ["codeName", "quantity"],
+        "additionalProperties": false,
+        "properties": {
+          "codeName": { "type": "string", "minLength": 1 },
+          "quantity": { "type": "number", "exclusiveMinimum": 0 }
+        }
+      }
+    },
+    "source": {
+      "type": "string",
+      "enum": ["game-data", "wiki", "inferred", "missing"]
+    },
+    "wikiTitle": {
+      "type": ["string", "null"]
+    },
+    "wikiConfidence": {
+      "type": ["string", "null"],
+      "enum": ["exact", "search", null]
+    },
+    "needsContribution": {
+      "type": "boolean"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

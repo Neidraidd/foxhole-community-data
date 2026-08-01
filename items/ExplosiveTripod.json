@@ -1,0 +1,20 @@
+{
+  "codeName": "ExplosiveTripod",
+  "displayName": "Havoc Charge",
+  "category": "Utility",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 75
+    },
+    {
+      "codeName": "HeavyExplosive",
+      "quantity": 40
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

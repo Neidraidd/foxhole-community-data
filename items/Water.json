@@ -1,0 +1,16 @@
+{
+  "codeName": "Water",
+  "displayName": "Water",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "Water",
+      "quantity": 2
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

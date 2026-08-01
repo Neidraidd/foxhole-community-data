@@ -1,0 +1,20 @@
+{
+  "codeName": "ATRPGHeavyC",
+  "displayName": "Bane 45",
+  "category": "Heavy Weapons",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 150
+    },
+    {
+      "codeName": "Wood",
+      "quantity": 40
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

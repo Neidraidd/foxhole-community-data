@@ -1,0 +1,16 @@
+{
+  "codeName": "TrailerMaterial",
+  "displayName": "Rooster - Tumblebox",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 100
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Rooster - Tumblebox",
+  "wikiConfidence": "exact"
+}

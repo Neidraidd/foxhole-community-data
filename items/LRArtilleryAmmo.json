@@ -1,0 +1,20 @@
+{
+  "codeName": "LRArtilleryAmmo",
+  "displayName": "300mm",
+  "category": "Heavy Ammunition",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 135
+    },
+    {
+      "codeName": "HeavyExplosive",
+      "quantity": 45
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

@@ -1,0 +1,20 @@
+{
+  "codeName": "StickyBomb",
+  "displayName": "Anti-Tank Sticky Bomb",
+  "category": "Heavy Weapons",
+  "quantityPerCrate": 10,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 50
+    },
+    {
+      "codeName": "Explosive",
+      "quantity": 100
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "RelicMaterials",
+  "displayName": "Relic Materials",
+  "category": "Resources",
+  "quantityPerCrate": 20,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "RelicMaterials",
+      "quantity": 100
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

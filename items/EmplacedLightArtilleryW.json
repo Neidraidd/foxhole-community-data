@@ -1,0 +1,16 @@
+{
+  "codeName": "EmplacedLightArtilleryW",
+  "displayName": "Huber Lariat 120mm",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 35
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Huber Lariat 120mm",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,20 @@
+{
+  "codeName": "FacilityMaterials12",
+  "displayName": "Rare Materials",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "RareMetal",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 5
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Rare Materials",
+  "wikiConfidence": "exact"
+}

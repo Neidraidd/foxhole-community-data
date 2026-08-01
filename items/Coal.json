@@ -1,0 +1,16 @@
+{
+  "codeName": "Coal",
+  "displayName": "Coal",
+  "category": "Resources",
+  "quantityPerCrate": 100,
+  "isRawResource": true,
+  "ingredients": [
+    {
+      "codeName": "Coal",
+      "quantity": 100
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

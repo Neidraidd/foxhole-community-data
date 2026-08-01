@@ -1,0 +1,28 @@
+{
+  "codeName": "MediumTank2MultiW",
+  "displayName": "Gallagher Highwayman Mk. III",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "MediumTank2W",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 5
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 5
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Gallagher Highwayman Mk. III",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "Binoculars",
+  "displayName": "Binoculars",
+  "category": "Utility",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 75
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

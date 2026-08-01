@@ -1,0 +1,16 @@
+{
+  "codeName": "FieldMGW",
+  "displayName": "Swallowtail 988/127-2",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 20
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Swallowtail 988/127-2",
+  "wikiConfidence": "exact"
+}

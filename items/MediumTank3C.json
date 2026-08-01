@@ -1,0 +1,16 @@
+{
+  "codeName": "MediumTank3C",
+  "displayName": "90T-v “Nemesis”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 150
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "90T-v “Nemesis”",
+  "wikiConfidence": "exact"
+}

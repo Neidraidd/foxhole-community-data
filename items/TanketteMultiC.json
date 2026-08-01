@@ -1,0 +1,28 @@
+{
+  "codeName": "TanketteMultiC",
+  "displayName": "T13 “Deioneus” Rocket Battery",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "TanketteC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 15
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 3
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "T13 “Deioneus” Rocket Battery",
+  "wikiConfidence": "exact"
+}

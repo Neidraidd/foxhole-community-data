@@ -1,0 +1,24 @@
+{
+  "codeName": "HalfTrackDefensiveC",
+  "displayName": "HH-b “Hoplite”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "HalfTrackC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 3
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 3
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "HH-b “Hoplite”",
+  "wikiConfidence": "exact"
+}

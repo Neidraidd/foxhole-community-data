@@ -1,0 +1,28 @@
+{
+  "codeName": "LightTankDefensiveW",
+  "displayName": "Devitt Ironhide Mk. IV",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "LightTankW",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 8
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 5
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Devitt Ironhide Mk. IV",
+  "wikiConfidence": "exact"
+}

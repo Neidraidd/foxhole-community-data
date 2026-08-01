@@ -1,0 +1,24 @@
+{
+  "codeName": "TrainCombatCarW",
+  "displayName": "O’Brien Warsmith v.215",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 30
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 30
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 30
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "O'Brien Warsmith v.215",
+  "wikiConfidence": "exact"
+}

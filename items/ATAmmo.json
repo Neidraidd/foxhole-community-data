@@ -1,0 +1,20 @@
+{
+  "codeName": "ATAmmo",
+  "displayName": "68mm",
+  "category": "Heavy Ammunition",
+  "quantityPerCrate": 20,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 120
+    },
+    {
+      "codeName": "Explosive",
+      "quantity": 240
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

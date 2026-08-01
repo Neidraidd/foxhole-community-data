@@ -1,0 +1,16 @@
+{
+  "codeName": "MaterialPlatform",
+  "displayName": "Material Pallet",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 25
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Material Pallet",
+  "wikiConfidence": "exact"
+}

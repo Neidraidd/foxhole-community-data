@@ -1,0 +1,20 @@
+{
+  "codeName": "FacilityMaterials4",
+  "displayName": "Assembly Materials I",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Metal",
+      "quantity": 15
+    },
+    {
+      "codeName": "FacilityCoal1",
+      "quantity": 75
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Assembly Materials I",
+  "wikiConfidence": "exact"
+}

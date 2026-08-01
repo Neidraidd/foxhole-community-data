@@ -1,0 +1,20 @@
+{
+  "codeName": "FacilityMaterials5",
+  "displayName": "Assembly Materials II",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Metal",
+      "quantity": 15
+    },
+    {
+      "codeName": "Petrol",
+      "quantity": 50
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Assembly Materials II",
+  "wikiConfidence": "exact"
+}

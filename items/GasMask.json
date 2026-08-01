@@ -1,0 +1,16 @@
+{
+  "codeName": "GasMask",
+  "displayName": "Gas Mask",
+  "category": "Utility",
+  "quantityPerCrate": 20,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 160
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

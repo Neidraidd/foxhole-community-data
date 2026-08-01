@@ -1,0 +1,16 @@
+{
+  "codeName": "MediumBoatW",
+  "displayName": "Rinnspeir Ornitier-Class Gunship",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 450
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Rinnspeir Ornitier-Class Gunship",
+  "wikiConfidence": "exact"
+}

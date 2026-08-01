@@ -1,0 +1,16 @@
+{
+  "codeName": "MaintenanceSupplies",
+  "displayName": "Maintenance Supplies",
+  "category": "Resources",
+  "quantityPerCrate": 100,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 250
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Maintenance Supplies",
+  "wikiConfidence": "exact"
+}

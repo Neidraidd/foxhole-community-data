@@ -1,0 +1,24 @@
+{
+  "codeName": "FieldATDamageW",
+  "displayName": "Balfour Rampart 68mm",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FieldATW",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 5
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 5
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Balfour Rampart 68mm",
+  "wikiConfidence": "exact"
+}

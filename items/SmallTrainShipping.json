@@ -1,0 +1,24 @@
+{
+  "codeName": "SmallTrainShipping",
+  "displayName": "BMS Stowheel",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 35
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 5
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "BMS Stowheel",
+  "wikiConfidence": "exact"
+}

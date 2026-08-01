@@ -1,0 +1,16 @@
+{
+  "codeName": "EmplacedHeavyArtilleryC",
+  "displayName": "50-500 “Thunderbolt” Cannon",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 195
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "50-500 “Thunderbolt” Cannon",
+  "wikiConfidence": "exact"
+}

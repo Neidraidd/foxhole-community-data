@@ -1,0 +1,24 @@
+{
+  "codeName": "LargeFieldATC",
+  "displayName": "945g “Stygian Bolt”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 15
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "945g “Stygian Bolt”",
+  "wikiConfidence": "exact"
+}

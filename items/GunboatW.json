@@ -1,0 +1,16 @@
+{
+  "codeName": "GunboatW",
+  "displayName": "74b-1 Ronan Gunship",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 140
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "74b-1 Ronan Gunship",
+  "wikiConfidence": "exact"
+}

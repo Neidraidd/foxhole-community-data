@@ -1,0 +1,24 @@
+{
+  "codeName": "ArmoredCarTwinC",
+  "displayName": "T8 “Gemini”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "ArmoredCarC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "T8 “Gemini”",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,24 @@
+{
+  "codeName": "LandingCraftOffensiveC",
+  "displayName": "AB-11 “Doru”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "LandingCraftC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 5
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 3
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "AB-11 “Doru”",
+  "wikiConfidence": "exact"
+}

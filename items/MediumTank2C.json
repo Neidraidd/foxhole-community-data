@@ -1,0 +1,16 @@
+{
+  "codeName": "MediumTank2C",
+  "displayName": "86K-a “Bardiche”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 165
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "86K-a “Bardiche”",
+  "wikiConfidence": "exact"
+}

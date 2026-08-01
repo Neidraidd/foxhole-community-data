@@ -1,0 +1,20 @@
+{
+  "codeName": "FlameTorchW",
+  "displayName": "Willow’s Bane Model 845",
+  "category": "Heavy Weapons",
+  "quantityPerCrate": 10,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 165
+    },
+    {
+      "codeName": "Wood",
+      "quantity": 30
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

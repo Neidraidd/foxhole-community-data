@@ -1,0 +1,16 @@
+{
+  "codeName": "FlatbedTruck",
+  "displayName": "BMS - Packmule Flatbed",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 30
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "BMS - Packmule Flatbed",
+  "wikiConfidence": "exact"
+}

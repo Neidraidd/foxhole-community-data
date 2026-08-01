@@ -1,0 +1,16 @@
+{
+  "codeName": "ScoutTankW",
+  "displayName": "King Spire Mk. I",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 70
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "King Spire Mk. I",
+  "wikiConfidence": "exact"
+}

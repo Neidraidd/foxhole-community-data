@@ -1,0 +1,28 @@
+{
+  "codeName": "MediumTankATW",
+  "displayName": "Silverhand Lordscar - Mk. X",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "MediumTankW",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials3",
+      "quantity": 15
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 25
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 25
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Silverhand Lordscar - Mk. X",
+  "wikiConfidence": "exact"
+}

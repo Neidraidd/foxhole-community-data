@@ -1,0 +1,16 @@
+{
+  "codeName": "FacilityMaterials1",
+  "displayName": "Construction Materials",
+  "category": "Resources",
+  "quantityPerCrate": 20,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Metal",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Construction Materials",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "MotorcycleC",
+  "displayName": "03MM “Caster”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 85
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "03MM “Caster”",
+  "wikiConfidence": "exact"
+}

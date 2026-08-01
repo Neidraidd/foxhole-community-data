@@ -1,0 +1,24 @@
+{
+  "codeName": "ScoutTankOffensiveW",
+  "displayName": "King Gallant Mk. II",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "ScoutTankW",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 5
+    },
+    {
+      "codeName": "FacilityMaterials6",
+      "quantity": 5
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "King Gallant Mk. II",
+  "wikiConfidence": "exact"
+}

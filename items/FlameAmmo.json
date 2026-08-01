@@ -1,0 +1,20 @@
+{
+  "codeName": "FlameAmmo",
+  "displayName": "Flame Ammo",
+  "category": "Heavy Ammunition",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 60
+    },
+    {
+      "codeName": "Explosive",
+      "quantity": 45
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

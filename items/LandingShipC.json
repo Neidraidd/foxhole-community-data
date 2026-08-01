@@ -1,0 +1,16 @@
+{
+  "codeName": "LandingShipC",
+  "displayName": "Interceptor PA-12",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Interceptor PA-12",
+  "wikiConfidence": "exact"
+}

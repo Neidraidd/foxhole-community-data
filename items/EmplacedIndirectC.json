@@ -1,0 +1,16 @@
+{
+  "codeName": "EmplacedIndirectC",
+  "displayName": "DAE 1o-3 “Polybolos”",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 125
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "DAE 1o-3 “Polybolos”",
+  "wikiConfidence": "exact"
+}

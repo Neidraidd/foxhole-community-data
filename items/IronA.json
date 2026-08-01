@@ -1,0 +1,16 @@
+{
+  "codeName": "IronA",
+  "displayName": "Iron Alloy",
+  "category": "Resources",
+  "quantityPerCrate": 20,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Iron",
+      "quantity": 1
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Iron Alloy",
+  "wikiConfidence": "exact"
+}

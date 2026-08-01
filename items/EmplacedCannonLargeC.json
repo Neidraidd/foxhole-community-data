@@ -1,0 +1,24 @@
+{
+  "codeName": "EmplacedCannonLargeC",
+  "displayName": "DAE 2a-1 “Ruptura”",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 135
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "DAE 2a-1 “Ruptura”",
+  "wikiConfidence": "exact"
+}

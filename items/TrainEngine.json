@@ -1,0 +1,24 @@
+{
+  "codeName": "TrainEngine",
+  "displayName": "BMS Black Bolt",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 200
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 60
+    },
+    {
+      "codeName": "FacilityMaterials7",
+      "quantity": 50
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "BMS Black Bolt",
+  "wikiConfidence": "exact"
+}

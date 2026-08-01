@@ -1,0 +1,20 @@
+{
+  "codeName": "ATRPGHeavyW",
+  "displayName": "Carnyx Anti-Tank Rocket Launcher",
+  "category": "Heavy Weapons",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 125
+    },
+    {
+      "codeName": "Wood",
+      "quantity": 15
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

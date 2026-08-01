@@ -1,0 +1,16 @@
+{
+  "codeName": "Crane",
+  "displayName": "BMS - Class 2 Mobile Auto-Crane",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 125
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "BMS - Class 2 Mobile Auto-Crane",
+  "wikiConfidence": "exact"
+}

@@ -1,0 +1,20 @@
+{
+  "codeName": "FacilityMaterials2",
+  "displayName": "Processed Construction Materials",
+  "category": "Resources",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 3
+    },
+    {
+      "codeName": "Components",
+      "quantity": 20
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Processed Construction Materials",
+  "wikiConfidence": "exact"
+}

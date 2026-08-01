@@ -1,0 +1,16 @@
+{
+  "codeName": "RifleShortW",
+  "displayName": "No.2B Hawthorne",
+  "category": "Small Weapons",
+  "quantityPerCrate": 15,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Cloth",
+      "quantity": 70
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

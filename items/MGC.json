@@ -1,0 +1,16 @@
+{
+  "codeName": "MGC",
+  "displayName": "KRN886-127 Gast Machine Gun",
+  "category": "Small Weapons",
+  "quantityPerCrate": 5,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 25
+    }
+  ],
+  "source": "game-data",
+  "wikiTitle": null,
+  "wikiConfidence": null
+}

@@ -1,0 +1,16 @@
+{
+  "codeName": "RelicMediumTank",
+  "displayName": "PL-1 “Phalanx”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "RelicMaterials",
+      "quantity": 600
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Relic Assault Tank",
+  "wikiConfidence": "exact"
+}

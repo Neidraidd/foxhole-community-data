@@ -1,0 +1,24 @@
+{
+  "codeName": "TanketteOffensiveC",
+  "displayName": "T20 “Ixion” Tankette",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "TanketteC",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 10
+    },
+    {
+      "codeName": "FacilityMaterials4",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "T20 “Ixion” Tankette",
+  "wikiConfidence": "exact"
+}

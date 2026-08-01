@@ -1,0 +1,16 @@
+{
+  "codeName": "MediumTankC",
+  "displayName": "85K-b “Falchion”",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "Wood",
+      "quantity": 135
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "85K-b “Falchion”",
+  "wikiConfidence": "exact"
+}

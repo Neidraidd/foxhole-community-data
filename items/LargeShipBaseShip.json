@@ -1,0 +1,20 @@
+{
+  "codeName": "LargeShipBaseShip",
+  "displayName": "BMS - Longhook",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "ShipPart1",
+      "quantity": 8
+    },
+    {
+      "codeName": "ShipPart2",
+      "quantity": 15
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "BMS - Longhook",
+  "wikiConfidence": "exact"
+}

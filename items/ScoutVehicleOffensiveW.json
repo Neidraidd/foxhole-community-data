@@ -1,0 +1,24 @@
+{
+  "codeName": "ScoutVehicleOffensiveW",
+  "displayName": "Drummond Spitfire 100d",
+  "category": "Vehicles",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "ScoutVehicleW",
+      "quantity": 1
+    },
+    {
+      "codeName": "FacilityMaterials1",
+      "quantity": 3
+    },
+    {
+      "codeName": "FacilityMaterials5",
+      "quantity": 10
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Drummond Spitfire 100d",
+  "wikiConfidence": "exact"
+}

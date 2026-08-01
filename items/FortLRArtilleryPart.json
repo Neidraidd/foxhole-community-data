@@ -1,0 +1,24 @@
+{
+  "codeName": "FortLRArtilleryPart",
+  "displayName": "Storm Cannon Parts",
+  "category": "Shippables",
+  "quantityPerCrate": 1,
+  "isRawResource": false,
+  "ingredients": [
+    {
+      "codeName": "FacilityMaterials2",
+      "quantity": 300
+    },
+    {
+      "codeName": "FacilityMaterials9",
+      "quantity": 20
+    },
+    {
+      "codeName": "FacilityMaterials11",
+      "quantity": 45
+    }
+  ],
+  "source": "wiki",
+  "wikiTitle": "Storm Cannon Parts",
+  "wikiConfidence": "exact"
+}
