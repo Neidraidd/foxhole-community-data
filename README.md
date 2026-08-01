@@ -52,6 +52,7 @@ Each file in `items/` is named `<codeName>.json` and looks like this:
 | `source` | Where this recipe came from - `game-data` (Foxhole's own data files, the most authoritative), `wiki` (scraped from a real foxhole.wiki.gg production-cost table), `inferred` (a world-spawned item with no real recipe, see `isRawResource`), or `missing` (nobody's filled this in yet). |
 | `wikiTitle` / `wikiConfidence` | Only set when `source: "wiki"` - which wiki page this came from, and whether the title match was `exact` or a fuzzy `search` fallback worth double-checking. |
 | `mpfEligible` | Only present (`true`) on items that can also be built at a Mass Production Factory - see [Production Sites](#production-sites-factory-vs-mpf) below. Absent (not `false`) everywhere else. |
+| `productionSite` | `Vehicles`/`Aircraft Parts` items only - which real structure builds this (`Garage`, `Small Assembly Station`, `Large Assembly Station`, `Shipyard`, `Dry Dock`, or `Aircraft Maintenance Factory`; these categories never build at a plain Factory). Absent on other categories, and on a handful of Vehicles too niche to have gotten dedicated tracking yet. |
 | `needsContribution` | Only present (`true`) on items still missing real data - see below. |
 | `notes` | Normally paired with `needsContribution: true`, explaining what's missing. Occasionally present on an otherwise-resolved item too, to flag a real nuance worth knowing before using the data as-is (e.g. `RelicAPC`'s cost is a husk-reconstruction price, not an initial build cost). |
 
@@ -82,6 +83,21 @@ scraping or curve data needed). `mpfEligible` itself is sourced from the
 wiki's Cargo data (`IsMPFable`) via `scripts/fetch-mpf-eligibility.js` -
 don't hand-set it in a PR; if an item's MPF-eligibility looks wrong,
 that's a wiki data question, re-run the fetch script instead.
+
+## Production Sites: Vehicles and Aircraft Parts
+
+Unlike weapons/uniforms/etc., Vehicles and Aircraft Parts never build at
+a plain Factory - each real item is built at one specific structure
+(`productionSite`): a ground vehicle at a `Garage`, most BMS-style
+logistics vehicles at a `Small Assembly Station`, heavier ones at a
+`Large Assembly Station`, real ships at a `Shipyard` or `Dry Dock`, and
+Aircraft Parts at an `Aircraft Maintenance Factory`. Sourced from the
+same Cargo data as `mpfEligible`, via
+`scripts/fetch-vehicle-production-sites.js` - don't hand-set it; a small
+number of Vehicles (world-found items, or ones from a Source too niche to
+be worth its own tracked category, like Aircraft Hangar/Home Base/Base
+Ship/Beach/Crane Railway Track) intentionally have no `productionSite` at
+all.
 
 ## Contributing
 

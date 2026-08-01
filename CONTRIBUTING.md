@@ -76,3 +76,7 @@ that category for the exact string - e.g. `"Vehicles"`, `"Shippables"`,
   section for what it means and how the MPF discount is actually computed
   (it's a fixed formula, not per-item data, so there's nothing to fill in
   beyond the boolean).
+- Don't hand-set `productionSite` either - same reasoning, sourced from
+  Cargo via `scripts/fetch-vehicle-production-sites.js`. If a Vehicles/
+  Aircraft Parts item is missing one, that's a script re-run, not a
+  manual edit.
