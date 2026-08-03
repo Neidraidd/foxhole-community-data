@@ -58,8 +58,8 @@
     },
     "productionSite": {
       "type": "string",
-      "enum": ["Garage", "Small Assembly Station", "Large Assembly Station", "Shipyard", "Dry Dock", "Aircraft Maintenance Factory"],
-      "description": "Which real structure a Vehicles/Aircraft Parts item is built at - these categories don't build at a plain Factory. Sourced from the wiki's own Cargo data (productionmerged3's Source field), not hand-entered - omit when unknown rather than guessing."
+      "enum": ["Garage", "Small Assembly Station", "Large Assembly Station", "Shipyard", "Dry Dock", "Aircraft Maintenance Factory", "Construction Yard"],
+      "description": "Which real structure a Vehicles/Aircraft Parts/Shippables item is built at - these categories don't build at a plain Factory. Sourced from the wiki's own Cargo data (productionmerged3's Source field), not hand-entered - omit when unknown rather than guessing."
     },
     "needsContribution": {
       "type": "boolean"
