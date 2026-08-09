@@ -12,5 +12,6 @@
   ],
   "source": "game-data",
   "wikiTitle": null,
-  "wikiConfidence": null
+  "wikiConfidence": null,
+  "factoryTimeSeconds": 60
 }

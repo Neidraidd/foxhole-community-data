@@ -84,6 +84,25 @@ wiki's Cargo data (`IsMPFable`) via `scripts/fetch-mpf-eligibility.js` -
 don't hand-set it in a PR; if an item's MPF-eligibility looks wrong,
 that's a wiki data question, re-run the fetch script instead.
 
+**Build time** works the same way. `factoryTimeSeconds` is real per-item
+data (the wiki's Cargo table has an actual `ProductionTime` field per
+item, not a formula) sourced via `scripts/fetch-production-times.js` -
+same don't-hand-set rule. MPF's own build time is *not* a second field:
+cross-checked three real items (`.44 Mag`, `14.5mm`, `120mm`) against the
+wiki's own rendered MPF tables and confirmed MPF's base time is exactly
+**10x** the Factory time for the same item, every time - store one number,
+derive the other. MPF then speeds up further with queue depth:
+
+```
+speedMultiplier(N) = (N + 1) / 2      // N = orders already queued in that
+                                       // category slot, including this one
+mpfSeconds(N) = factoryTimeSeconds × 10 / speedMultiplier(N)
+```
+
+25 orders queued = 13x faster than MPF's own base rate. Real per-order
+bounds: 3–9 crates per order (5 for Vehicles/Structures), up to 25 orders
+queued per category. Implemented in FoxUtils' `public/bom-engine.js`.
+
 ## Production Sites: Vehicles and Aircraft Parts
 
 Unlike weapons/uniforms/etc., Vehicles and Aircraft Parts never build at

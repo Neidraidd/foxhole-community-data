@@ -52,6 +52,11 @@
       "type": ["string", "null"],
       "enum": ["exact", "search", null]
     },
+    "factoryTimeSeconds": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Real Factory build time for one crate, in seconds - sourced from the wiki's own Cargo data (productionmerged3's ProductionTime field, Source=\"Factory\"), not hand-entered. MPF's own build time isn't a separate field: it's exactly 10x this value (verified against the wiki's own MPF tables for multiple items - see README's Production Sites section), computed at read time rather than duplicated here."
+    },
     "mpfEligible": {
       "type": "boolean",
       "description": "true if this item can also be built at a Mass Production Factory (bulk-discounted, order-size-dependent cost - see README's Production Sites section for the formula). Sourced from the wiki's own Cargo data (IsMPFable), not hand-entered - omit rather than set false when unknown."

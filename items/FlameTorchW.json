@@ -17,5 +17,6 @@
   "source": "game-data",
   "wikiTitle": null,
   "wikiConfidence": null,
-  "mpfEligible": true
+  "mpfEligible": true,
+  "factoryTimeSeconds": 50
 }

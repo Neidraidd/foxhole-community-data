@@ -13,5 +13,6 @@
   "source": "wiki",
   "wikiTitle": "Maintenance Supplies",
   "wikiConfidence": "exact",
-  "mpfEligible": true
+  "mpfEligible": true,
+  "factoryTimeSeconds": 125
 }
