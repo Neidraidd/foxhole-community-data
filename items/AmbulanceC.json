@@ -13,5 +13,6 @@
   "source": "wiki",
   "wikiTitle": "R-12 - “Salus” Ambulance",
   "wikiConfidence": "exact",
-  "productionSite": "Garage"
+  "productionSite": "Garage",
+  "techId": "UnlockAmbulance"
 }

@@ -25,5 +25,6 @@
   "source": "wiki",
   "wikiTitle": "Devitt Ironhide Mk. IV",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockFacilityTier2"
 }

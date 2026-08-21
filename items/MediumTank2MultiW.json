@@ -25,5 +25,6 @@
   "source": "wiki",
   "wikiTitle": "Gallagher Highwayman Mk. III",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockFacilityTier2"
 }

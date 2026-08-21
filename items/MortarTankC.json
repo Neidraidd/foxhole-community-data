@@ -21,5 +21,6 @@
   "source": "wiki",
   "wikiTitle": "HC-7 “Ballista”",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockFacilityTier2"
 }

@@ -17,5 +17,6 @@
   "source": "wiki",
   "wikiTitle": "40-45 “Smelter”",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockFieldCannonDamage"
 }

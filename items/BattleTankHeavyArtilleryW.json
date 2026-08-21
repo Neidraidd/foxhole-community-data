@@ -25,5 +25,6 @@
   "source": "wiki",
   "wikiTitle": "Flood Mk. IX Stain",
   "wikiConfidence": "exact",
-  "productionSite": "Large Assembly Station"
+  "productionSite": "Large Assembly Station",
+  "techId": "UnlockBattleTank"
 }

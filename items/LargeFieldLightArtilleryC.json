@@ -13,5 +13,6 @@
   "source": "wiki",
   "wikiTitle": "120-68 “Koronides” Field Gun",
   "wikiConfidence": "exact",
-  "productionSite": "Garage"
+  "productionSite": "Garage",
+  "techId": "UnlockFieldArtillery"
 }

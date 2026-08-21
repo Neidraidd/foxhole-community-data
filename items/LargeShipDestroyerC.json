@@ -17,5 +17,6 @@
   "source": "wiki",
   "wikiTitle": "Conqueror",
   "wikiConfidence": "exact",
-  "productionSite": "Dry Dock"
+  "productionSite": "Dry Dock",
+  "techId": "UnlockLargeShipDestroyer"
 }

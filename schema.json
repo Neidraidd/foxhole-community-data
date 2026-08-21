@@ -69,6 +69,11 @@
     "needsContribution": {
       "type": "boolean"
     },
+    "techId": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Present only when this item is gated behind a faction Technology-tree research unlock (not available from war start) - the wiki's own internal tech-unlock id (e.g. \"UnlockBinoculars\"), not a display name. Absent (not false/null) for anything available by default. Sourced from the wiki's own Cargo data (vehicles/itemdata tables' TechID field) via scripts/fetch-tech-locks.js, not hand-entered - the wiki's per-page \"Research\" infobox row is unreliable (missing on plenty of genuinely-gated pages), so this comes from the underlying structured field instead."
+    },
     "notes": {
       "type": "string"
     }

@@ -29,5 +29,6 @@
   "source": "wiki",
   "wikiTitle": "Gallagher Thornfall Mk. VI",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockFacilityTier3"
 }

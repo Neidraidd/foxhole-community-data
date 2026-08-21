@@ -14,5 +14,6 @@
   "wikiTitle": "O'Brien V.190 Knave",
   "wikiConfidence": "search",
   "mpfEligible": true,
-  "productionSite": "Garage"
+  "productionSite": "Garage",
+  "techId": "UnlockArmoredCarTwin"
 }

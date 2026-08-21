@@ -13,5 +13,6 @@
   "source": "wiki",
   "wikiTitle": "UV-05a “Argonaut”",
   "wikiConfidence": "exact",
-  "productionSite": "Garage"
+  "productionSite": "Garage",
+  "techId": "UnlockScoutVehicleMobility"
 }

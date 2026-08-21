@@ -13,5 +13,6 @@
   "source": "wiki",
   "wikiTitle": "AU-A150 Taurine Rigger",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockFacilityTier2"
 }

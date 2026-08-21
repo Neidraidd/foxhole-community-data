@@ -18,5 +18,6 @@
   "wikiTitle": null,
   "wikiConfidence": null,
   "mpfEligible": true,
-  "factoryTimeSeconds": 125
+  "factoryTimeSeconds": 125,
+  "techId": "UnlockGrenadeLauncherT"
 }

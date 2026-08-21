@@ -17,5 +17,6 @@
   "source": "wiki",
   "wikiTitle": "BMS - Bluefin",
   "wikiConfidence": "exact",
-  "productionSite": "Dry Dock"
+  "productionSite": "Dry Dock",
+  "techId": "UnlockLargeShipStorageShip"
 }

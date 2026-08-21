@@ -13,5 +13,6 @@
   "source": "wiki",
   "wikiTitle": "74b-1 Ronan Gunship",
   "wikiConfidence": "exact",
-  "productionSite": "Shipyard"
+  "productionSite": "Shipyard",
+  "techId": "UnlockGunboat"
 }

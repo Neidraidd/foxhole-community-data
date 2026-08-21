@@ -25,5 +25,6 @@
   "source": "wiki",
   "wikiTitle": "Balfour Stockade 75mm",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockFacilityTier3"
 }

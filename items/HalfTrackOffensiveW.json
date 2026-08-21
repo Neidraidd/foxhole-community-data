@@ -25,5 +25,6 @@
   "source": "wiki",
   "wikiTitle": "Niska Mk. II Blinder",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockHalfTrackOffensive"
 }

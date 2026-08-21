@@ -21,5 +21,6 @@
   "source": "wiki",
   "wikiTitle": "Balfour Rampart 68mm",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockFieldATDamageGun"
 }

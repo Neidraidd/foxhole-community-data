@@ -29,5 +29,6 @@
   "source": "wiki",
   "wikiTitle": "BMS Bloodtender",
   "wikiConfidence": "exact",
-  "productionSite": "Large Assembly Station"
+  "productionSite": "Large Assembly Station",
+  "techId": "UnlockFacilityTier3"
 }

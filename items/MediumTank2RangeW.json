@@ -25,5 +25,6 @@
   "source": "wiki",
   "wikiTitle": "Gallagher Outlaw Mk. II",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockFacilityTier2"
 }

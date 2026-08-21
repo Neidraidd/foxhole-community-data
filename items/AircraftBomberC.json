@@ -29,5 +29,6 @@
   "source": "wiki",
   "wikiTitle": "V-1 Tzykalia",
   "wikiConfidence": "exact",
-  "productionSite": "Large Assembly Station"
+  "productionSite": "Large Assembly Station",
+  "techId": "UnlockAircraftBomber"
 }

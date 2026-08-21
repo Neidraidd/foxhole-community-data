@@ -18,5 +18,6 @@
   "wikiTitle": null,
   "wikiConfidence": null,
   "mpfEligible": true,
-  "factoryTimeSeconds": 250
+  "factoryTimeSeconds": 250,
+  "techId": "UnlockATRPGT"
 }

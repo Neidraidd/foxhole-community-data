@@ -13,5 +13,6 @@
   "source": "game-data",
   "wikiTitle": null,
   "wikiConfidence": null,
-  "factoryTimeSeconds": 75
+  "factoryTimeSeconds": 75,
+  "techId": "UnlockRadioBackpack"
 }

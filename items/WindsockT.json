@@ -13,5 +13,6 @@
   "source": "game-data",
   "wikiTitle": null,
   "wikiConfidence": null,
-  "factoryTimeSeconds": 60
+  "factoryTimeSeconds": 60,
+  "techId": "UnlockWindsockT"
 }

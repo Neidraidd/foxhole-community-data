@@ -29,5 +29,6 @@
   "source": "wiki",
   "wikiTitle": "Tulka P4 Welkinrive",
   "wikiConfidence": "exact",
-  "productionSite": "Large Assembly Station"
+  "productionSite": "Large Assembly Station",
+  "techId": "UnlockAircraftBomber"
 }

@@ -21,5 +21,6 @@
   "source": "wiki",
   "wikiTitle": "Aegis Steelbreaker K5a",
   "wikiConfidence": "exact",
-  "productionSite": "Large Assembly Station"
+  "productionSite": "Large Assembly Station",
+  "techId": "UnlockFacilityTier3"
 }

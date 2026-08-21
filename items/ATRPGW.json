@@ -18,5 +18,6 @@
   "wikiTitle": null,
   "wikiConfidence": null,
   "mpfEligible": true,
-  "factoryTimeSeconds": 50
+  "factoryTimeSeconds": 50,
+  "techId": "UnlockATRPG"
 }

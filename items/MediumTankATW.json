@@ -25,5 +25,6 @@
   "source": "wiki",
   "wikiTitle": "Silverhand Lordscar - Mk. X",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockFacilityTier3"
 }

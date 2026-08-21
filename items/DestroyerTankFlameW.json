@@ -25,5 +25,6 @@
   "source": "wiki",
   "wikiTitle": "Noble Firebrand Mk. XVII",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockDestroyerTankFlame"
 }

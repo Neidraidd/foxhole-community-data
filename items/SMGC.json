@@ -14,5 +14,6 @@
   "wikiTitle": null,
   "wikiConfidence": null,
   "mpfEligible": true,
-  "factoryTimeSeconds": 80
+  "factoryTimeSeconds": 80,
+  "techId": "UnlockSMG"
 }

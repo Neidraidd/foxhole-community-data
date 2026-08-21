@@ -14,5 +14,6 @@
   "wikiTitle": null,
   "wikiConfidence": null,
   "mpfEligible": true,
-  "factoryTimeSeconds": 60
+  "factoryTimeSeconds": 60,
+  "techId": "UnlockRifleShort"
 }

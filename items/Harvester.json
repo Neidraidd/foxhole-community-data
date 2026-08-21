@@ -17,5 +17,6 @@
   "source": "wiki",
   "wikiTitle": "BMS - Scrap Hauler",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockHarvester"
 }

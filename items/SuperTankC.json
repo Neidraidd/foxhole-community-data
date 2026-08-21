@@ -29,5 +29,6 @@
   "source": "wiki",
   "wikiTitle": "O-75b “Ares”",
   "wikiConfidence": "exact",
-  "productionSite": "Large Assembly Station"
+  "productionSite": "Large Assembly Station",
+  "techId": "UnlockSuperTank"
 }

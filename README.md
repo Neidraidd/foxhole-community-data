@@ -53,6 +53,7 @@ Each file in `items/` is named `<codeName>.json` and looks like this:
 | `wikiTitle` / `wikiConfidence` | Only set when `source: "wiki"` - which wiki page this came from, and whether the title match was `exact` or a fuzzy `search` fallback worth double-checking. |
 | `mpfEligible` | Only present (`true`) on items that can also be built at a Mass Production Factory - see [Production Sites](#production-sites-factory-vs-mpf) below. Absent (not `false`) everywhere else. |
 | `productionSite` | `Vehicles`/`Aircraft Parts` items only - which real structure builds this (`Garage`, `Small Assembly Station`, `Large Assembly Station`, `Shipyard`, `Dry Dock`, or `Aircraft Maintenance Factory`; these categories never build at a plain Factory). Absent on other categories, and on a handful of Vehicles too niche to have gotten dedicated tracking yet. |
+| `techId` | Only present on items gated behind a faction Technology-tree research unlock (not available from war start) - see [Technology Locks](#technology-locks) below. Absent on everything available by default. |
 | `needsContribution` | Only present (`true`) on items still missing real data - see below. |
 | `notes` | Normally paired with `needsContribution: true`, explaining what's missing. Occasionally present on an otherwise-resolved item too, to flag a real nuance worth knowing before using the data as-is (e.g. `RelicAPC`'s cost is a husk-reconstruction price, not an initial build cost). |
 
@@ -117,6 +118,30 @@ number of Vehicles (world-found items, or ones from a Source too niche to
 be worth its own tracked category, like Aircraft Hangar/Home Base/Base
 Ship/Beach/Crane Railway Track) intentionally have no `productionSite` at
 all.
+
+## Technology Locks
+
+Some items aren't available the instant a war starts - a faction has to
+research them first, via the in-game [Technology](https://foxhole.wiki.gg/wiki/Technology)
+tree (faction-wide, not per-regiment, and reset at the start of every
+war, though a war can start with some things already pre-unlocked).
+`techId` marks which items are gated this way - present (a real wiki
+tech-unlock id, e.g. `"UnlockBinoculars"`) only when the item requires
+research; absent for anything available by default (e.g. Blood Plasma).
+
+Sourced from the wiki's own Cargo data (`vehicles`/`itemdata` tables'
+`TechID` field) via `scripts/fetch-tech-locks.js` - don't hand-set it.
+Deliberately *not* sourced from each page's rendered "Research" infobox
+row: that row is filled in by hand per-page and is missing on plenty of
+items that are genuinely gated (e.g. BMS Mineseeker's own wiki page has
+no Research row at all), so scraping it as text would silently miss
+real locks. `TechID` is the underlying structured field that row is
+generated from when someone remembers to fill it in - querying it
+directly catches every gated item, not just the annotated ones.
+
+Coverage gap: Shippables have no `techId` data at all - their wiki data
+lives in the `structures` Cargo table, which carries no `TechID` field
+of its own.
 
 ## Contributing
 

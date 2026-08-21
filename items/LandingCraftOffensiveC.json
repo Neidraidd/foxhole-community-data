@@ -21,5 +21,6 @@
   "source": "wiki",
   "wikiTitle": "AB-11 “Doru”",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockFacilityTier2"
 }

@@ -25,5 +25,6 @@
   "source": "wiki",
   "wikiTitle": "R-17 “Retiarius” Skirmisher",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockTruckMulti"
 }

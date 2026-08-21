@@ -13,5 +13,6 @@
   "source": "wiki",
   "wikiTitle": "Silverhand - Mk. IV",
   "wikiConfidence": "exact",
-  "productionSite": "Garage"
+  "productionSite": "Garage",
+  "techId": "UnlockMediumTank"
 }

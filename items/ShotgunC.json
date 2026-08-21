@@ -14,5 +14,6 @@
   "wikiTitle": null,
   "wikiConfidence": null,
   "mpfEligible": true,
-  "factoryTimeSeconds": 150
+  "factoryTimeSeconds": 150,
+  "techId": "UnlockShotgun"
 }

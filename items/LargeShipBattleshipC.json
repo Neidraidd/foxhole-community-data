@@ -21,5 +21,6 @@
   "source": "wiki",
   "wikiTitle": "Titan",
   "wikiConfidence": "exact",
-  "productionSite": "Dry Dock"
+  "productionSite": "Dry Dock",
+  "techId": "UnlockLargeShipBattleship"
 }

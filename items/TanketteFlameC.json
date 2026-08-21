@@ -21,5 +21,6 @@
   "source": "wiki",
   "wikiTitle": "T14 “Vesta” Tankette",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockFacilityTier2"
 }

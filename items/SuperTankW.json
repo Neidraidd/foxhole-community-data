@@ -29,5 +29,6 @@
   "source": "wiki",
   "wikiTitle": "Cullen Predator Mk. III",
   "wikiConfidence": "exact",
-  "productionSite": "Large Assembly Station"
+  "productionSite": "Large Assembly Station",
+  "techId": "UnlockSuperTank"
 }

@@ -29,5 +29,6 @@
   "source": "wiki",
   "wikiTitle": "M925 Austringer Man-O-War",
   "wikiConfidence": "exact",
-  "productionSite": "Large Assembly Station"
+  "productionSite": "Large Assembly Station",
+  "techId": "UnlockAircraftTorpedo"
 }

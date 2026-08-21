@@ -21,5 +21,6 @@
   "source": "wiki",
   "wikiTitle": "BMS Rockhold",
   "wikiConfidence": "exact",
-  "productionSite": "Large Assembly Station"
+  "productionSite": "Large Assembly Station",
+  "techId": "UnlockTrainEngine"
 }

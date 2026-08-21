@@ -21,5 +21,6 @@
   "source": "wiki",
   "wikiTitle": "Niska Mk. III Scar Twin",
   "wikiConfidence": "exact",
-  "productionSite": "Small Assembly Station"
+  "productionSite": "Small Assembly Station",
+  "techId": "UnlockFacilityTier2"
 }
