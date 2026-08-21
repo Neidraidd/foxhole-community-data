@@ -167,14 +167,6 @@ for the shape.
 Please don't bulk-reformat or reorder existing files in the same PR as a
 data change - keeps diffs reviewable.
 
-## Used by
-
-- [FoxUtils](https://github.com/Neidraidd/foxutils) (foxutils.app) -
-  pulls this repo in as a git submodule and builds it into its own
-  `item-catalog.json`/`item-recipes.json` at release time, so an update
-  here doesn't ship automatically - see that repo's
-  `scripts/sync-community-data.js`.
-
 ## License
 
 This dataset is licensed under
