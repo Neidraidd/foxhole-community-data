@@ -10,7 +10,12 @@
   ],
   "maxHealth": 250,
   "repairCost": 5,
-  "footprint": null,
+  "footprint": {
+    "width": 40,
+    "height": 14
+  },
   "production": [],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "power_pole.webp",
+  "visualSource": "foxhole-facility-planner"
 }

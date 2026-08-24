@@ -10,7 +10,12 @@
   ],
   "maxHealth": 150,
   "repairCost": 100,
-  "footprint": null,
+  "footprint": {
+    "width": 620,
+    "height": 141
+  },
   "production": [],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "catwalk_stairs.webp",
+  "visualSource": "foxhole-facility-planner"
 }

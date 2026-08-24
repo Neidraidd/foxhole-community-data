@@ -10,7 +10,12 @@
   ],
   "maxHealth": 1000,
   "repairCost": 100,
-  "footprint": null,
+  "footprint": {
+    "width": 1495,
+    "height": 224
+  },
   "production": [],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "bms_foreman_stacker.webp",
+  "visualSource": "foxhole-facility-planner"
 }

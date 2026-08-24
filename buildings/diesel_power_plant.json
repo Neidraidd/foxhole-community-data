@@ -10,7 +10,10 @@
   ],
   "maxHealth": 1500,
   "repairCost": 100,
-  "footprint": null,
+  "footprint": {
+    "width": 422,
+    "height": 405
+  },
   "production": [
     {
       "input": [
@@ -61,5 +64,7 @@
       "power": null
     }
   ],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "diesel_power_plant.webp",
+  "visualSource": "foxhole-facility-planner"
 }

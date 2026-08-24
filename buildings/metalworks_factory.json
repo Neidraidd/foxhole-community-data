@@ -10,7 +10,10 @@
   ],
   "maxHealth": 3000,
   "repairCost": 150,
-  "footprint": null,
+  "footprint": {
+    "width": 543,
+    "height": 639
+  },
   "production": [
     {
       "input": [
@@ -281,5 +284,7 @@
       "power": 8
     }
   ],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "metalworks_factory.webp",
+  "visualSource": "foxhole-facility-planner"
 }

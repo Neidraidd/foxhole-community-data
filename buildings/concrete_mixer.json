@@ -5,7 +5,10 @@
   "cost": [],
   "maxHealth": 1200,
   "repairCost": 75,
-  "footprint": null,
+  "footprint": {
+    "width": 262,
+    "height": 111
+  },
   "production": [
     {
       "input": [
@@ -56,5 +59,7 @@
       "power": null
     }
   ],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "concrete_mixer.webp",
+  "visualSource": "foxhole-facility-planner"
 }

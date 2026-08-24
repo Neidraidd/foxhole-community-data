@@ -5,7 +5,12 @@
   "cost": [],
   "maxHealth": null,
   "repairCost": null,
-  "footprint": null,
+  "footprint": {
+    "width": 3,
+    "height": 3
+  },
   "production": [],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "power_line.webp",
+  "visualSource": "foxhole-facility-planner"
 }

@@ -178,7 +178,7 @@ Facility-construction scope).
   "cost": [{ "resourceKey": "construction_materials", "quantity": 50 }],
   "maxHealth": 3000,
   "repairCost": 150,
-  "footprint": null,
+  "footprint": { "width": 220, "height": 553 },
   "production": [
     {
       "input": [{ "resourceKey": "oil", "quantity": 40 }, { "resourceKey": "water", "quantity": 10 }],
@@ -187,7 +187,9 @@ Facility-construction scope).
       "power": 1
     }
   ],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "oil_refinery.webp",
+  "visualSource": "foxhole-facility-planner"
 }
 ```
 
@@ -197,6 +199,24 @@ Heavy Oil - shortened above for the example.) A building's own top-level
 `power` is usually `null` - the real mechanic is almost always per-recipe
 (each `production[]` entry's own `power`, drawn while that recipe runs),
 not one flat resting number.
+
+`footprint`/`image` are a second real source layered on top - the wiki
+has neither. [`assets/buildings/`](./assets/buildings) has a real image
+per building where one exists (27 of 33 - the wiki-only additions
+without a match in that source, like Infantry Kit Factory or Rocket
+Site, simply have `image: null`, not a placeholder). Both come from
+[brandon-ray/foxhole-facility-planner](https://github.com/brandon-ray/foxhole-facility-planner)
+(MIT licensed) via `scripts/fetch-building-visuals.js` - **worth being
+precise about what that license actually covers**: it's that repo's own
+code, not the extracted Foxhole game textures bundled inside it
+(`assets/game/Textures/Structures/*.webp` - real ripped game art, not
+original artwork that repo's author created). That repo's own README
+credits Siege Camp directly for "allowing us to continue working on
+this project" - real, better than nothing, but personal tolerance of
+*that* project isn't a license this repo can rely on by extension. Same
+accepted-risk category the wiki icons would have been in, and every
+other Foxhole fan tool already operates in for extracted game assets -
+a deliberate, informed call, not an oversight.
 
 Sourced from [foxhole.wiki.gg](https://foxhole.wiki.gg)'s Cargo API
 (`structures` + `Production` tables) via `scripts/fetch-building-stats.js`

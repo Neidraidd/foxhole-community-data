@@ -10,7 +10,12 @@
   ],
   "maxHealth": 2200,
   "repairCost": 100,
-  "footprint": null,
+  "footprint": {
+    "width": 345,
+    "height": 654
+  },
   "production": [],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "material_transfer_station.webp",
+  "visualSource": "foxhole-facility-planner"
 }

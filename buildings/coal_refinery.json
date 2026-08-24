@@ -10,7 +10,10 @@
   ],
   "maxHealth": 3000,
   "repairCost": 150,
-  "footprint": null,
+  "footprint": {
+    "width": 279,
+    "height": 611
+  },
   "production": [
     {
       "input": [
@@ -129,5 +132,7 @@
       "power": 6
     }
   ],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "coal_refinery.webp",
+  "visualSource": "foxhole-facility-planner"
 }

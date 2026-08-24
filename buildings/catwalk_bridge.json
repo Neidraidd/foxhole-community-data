@@ -10,7 +10,12 @@
   ],
   "maxHealth": 150,
   "repairCost": 100,
-  "footprint": null,
+  "footprint": {
+    "width": 136,
+    "height": 136
+  },
   "production": [],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "catwalk_bridge.webp",
+  "visualSource": "foxhole-facility-planner"
 }

@@ -10,7 +10,12 @@
   ],
   "maxHealth": 2200,
   "repairCost": 100,
-  "footprint": null,
+  "footprint": {
+    "width": 345,
+    "height": 513
+  },
   "production": [],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "resource_transfer_station.webp",
+  "visualSource": "foxhole-facility-planner"
 }

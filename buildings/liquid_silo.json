@@ -10,7 +10,12 @@
   ],
   "maxHealth": 900,
   "repairCost": 100,
-  "footprint": null,
+  "footprint": {
+    "width": 96,
+    "height": 132
+  },
   "production": [],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "liquid_silo.webp",
+  "visualSource": "foxhole-facility-planner"
 }

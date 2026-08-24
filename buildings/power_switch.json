@@ -10,7 +10,12 @@
   ],
   "maxHealth": 500,
   "repairCost": 5,
-  "footprint": null,
+  "footprint": {
+    "width": 119,
+    "height": 42
+  },
   "production": [],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "power_switch.webp",
+  "visualSource": "foxhole-facility-planner"
 }

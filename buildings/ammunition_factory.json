@@ -10,7 +10,10 @@
   ],
   "maxHealth": 3000,
   "repairCost": 100,
-  "footprint": null,
+  "footprint": {
+    "width": 379,
+    "height": 655
+  },
   "production": [
     {
       "input": [
@@ -689,5 +692,7 @@
       "power": 6
     }
   ],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "ammunition_factory.webp",
+  "visualSource": "foxhole-facility-planner"
 }

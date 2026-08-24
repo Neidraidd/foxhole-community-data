@@ -10,7 +10,12 @@
   ],
   "maxHealth": 150,
   "repairCost": 100,
-  "footprint": null,
+  "footprint": {
+    "width": 139,
+    "height": 139
+  },
   "production": [],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "catwalk_platform.webp",
+  "visualSource": "foxhole-facility-planner"
 }

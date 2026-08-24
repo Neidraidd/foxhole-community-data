@@ -10,7 +10,12 @@
   ],
   "maxHealth": 3000,
   "repairCost": 100,
-  "footprint": null,
+  "footprint": {
+    "width": 191,
+    "height": 191
+  },
   "production": [],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "maintenance_tunnel.webp",
+  "visualSource": "foxhole-facility-planner"
 }

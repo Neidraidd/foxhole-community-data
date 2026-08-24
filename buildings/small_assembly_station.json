@@ -10,7 +10,10 @@
   ],
   "maxHealth": 3600,
   "repairCost": 150,
-  "footprint": null,
+  "footprint": {
+    "width": 438,
+    "height": 738
+  },
   "production": [
     {
       "input": [
@@ -1813,5 +1816,7 @@
       "power": 2
     }
   ],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "small_assembly_station.webp",
+  "visualSource": "foxhole-facility-planner"
 }

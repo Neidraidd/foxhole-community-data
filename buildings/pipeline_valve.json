@@ -10,7 +10,12 @@
   ],
   "maxHealth": 350,
   "repairCost": 15,
-  "footprint": null,
+  "footprint": {
+    "width": 94,
+    "height": 51
+  },
   "production": [],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "pipeline_valve.webp",
+  "visualSource": "foxhole-facility-planner"
 }

@@ -10,7 +10,12 @@
   ],
   "maxHealth": 750,
   "repairCost": 50,
-  "footprint": null,
+  "footprint": {
+    "width": 472,
+    "height": 472
+  },
   "production": [],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "provisional_road.webp",
+  "visualSource": "foxhole-facility-planner"
 }

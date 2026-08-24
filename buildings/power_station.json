@@ -10,7 +10,10 @@
   ],
   "maxHealth": 2400,
   "repairCost": 100,
-  "footprint": null,
+  "footprint": {
+    "width": 748,
+    "height": 719
+  },
   "production": [
     {
       "input": [
@@ -93,5 +96,7 @@
       "power": null
     }
   ],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "power_station.webp",
+  "visualSource": "foxhole-facility-planner"
 }

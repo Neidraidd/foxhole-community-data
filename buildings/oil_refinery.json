@@ -10,7 +10,10 @@
   ],
   "maxHealth": 3000,
   "repairCost": 150,
-  "footprint": null,
+  "footprint": {
+    "width": 220,
+    "height": 553
+  },
   "production": [
     {
       "input": [
@@ -85,5 +88,7 @@
       "power": 6
     }
   ],
-  "source": "wiki"
+  "source": "wiki",
+  "image": "oil_refinery.webp",
+  "visualSource": "foxhole-facility-planner"
 }
