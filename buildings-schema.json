@@ -1,0 +1,67 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Foxhole Facility construction building record",
+  "description": "One free-placement Facility construction building's real cost/power/production stats. See README.md's Buildings section for the full field-by-field explanation.",
+  "type": "object",
+  "required": ["key", "name", "cost", "production"],
+  "additionalProperties": false,
+  "properties": {
+    "key": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Must match the file name (minus .json)."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "power": {
+      "type": ["number", "null"],
+      "description": "Net MW at rest - positive generates, negative draws, null if this building has no fixed power figure of its own (e.g. a pipe segment)."
+    },
+    "cost": {
+      "type": "array",
+      "description": "Real one-time construction cost. Empty array for a building with no listed cost in the source.",
+      "items": {
+        "type": "object",
+        "required": ["resourceKey", "quantity"],
+        "additionalProperties": false,
+        "properties": {
+          "resourceKey": { "type": "string", "minLength": 1 },
+          "quantity": { "type": "number", "exclusiveMinimum": 0 }
+        }
+      }
+    },
+    "maxHealth": { "type": ["integer", "null"] },
+    "repairCost": { "type": ["integer", "null"] },
+    "footprint": {
+      "type": ["object", "null"],
+      "description": "Real relative footprint size (source texture dimensions, not real-world meters) - a size hint for a layout canvas, not precise geometry.",
+      "additionalProperties": false,
+      "properties": {
+        "width": { "type": "number" },
+        "height": { "type": "number" }
+      }
+    },
+    "production": {
+      "type": "array",
+      "description": "Every real recipe this building can run. Empty array for a building with no production of its own (e.g. a storage silo, a pipe segment).",
+      "items": {
+        "type": "object",
+        "required": ["input", "output"],
+        "additionalProperties": false,
+        "properties": {
+          "input": { "type": "array", "items": { "type": "object", "required": ["resourceKey", "quantity"], "properties": { "resourceKey": { "type": "string" }, "quantity": { "type": "number" } } } },
+          "output": { "type": "array", "items": { "type": "object", "required": ["resourceKey", "quantity"], "properties": { "resourceKey": { "type": "string" }, "quantity": { "type": "number" } } } },
+          "time": { "type": ["integer", "null"], "description": "Real cycle time in seconds, null if not applicable." },
+          "power": { "type": ["number", "null"], "description": "Extra MW this specific recipe draws/generates, on top of the building's own resting `power` figure above - null when the recipe has none." }
+        }
+      }
+    },
+    "source": {
+      "type": "string",
+      "enum": ["foxhole-facility-planner", "wiki", "game-data", "inferred"],
+      "description": "\"foxhole-facility-planner\" = imported from github.com/brandon-ray/foxhole-facility-planner (MIT licensed) - the initial import for every file in this folder. Change to \"wiki\" or \"game-data\" once a fix has been personally verified against foxhole.wiki.gg or the live in-game build menu."
+    }
+  }
+}

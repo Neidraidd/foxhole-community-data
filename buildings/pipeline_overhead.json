@@ -1,0 +1,19 @@
+{
+  "key": "pipeline_overhead",
+  "name": "Pipeline (Overhead)",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "pipematerials",
+      "quantity": 2
+    }
+  ],
+  "maxHealth": 350,
+  "repairCost": 15,
+  "footprint": {
+    "width": 43,
+    "height": 43
+  },
+  "production": [],
+  "source": "foxhole-facility-planner"
+}

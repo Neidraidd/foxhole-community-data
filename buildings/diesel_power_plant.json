@@ -1,0 +1,31 @@
+{
+  "key": "diesel_power_plant",
+  "name": "Diesel Power Plant",
+  "power": 5,
+  "cost": [
+    {
+      "resourceKey": "cloth",
+      "quantity": 150
+    }
+  ],
+  "maxHealth": 1500,
+  "repairCost": 100,
+  "footprint": {
+    "width": 422,
+    "height": 405
+  },
+  "production": [
+    {
+      "input": [
+        {
+          "resourceKey": "diesel",
+          "quantity": 25
+        }
+      ],
+      "output": [],
+      "time": 45,
+      "power": null
+    }
+  ],
+  "source": "foxhole-facility-planner"
+}

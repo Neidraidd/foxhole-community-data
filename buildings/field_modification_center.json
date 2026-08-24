@@ -1,0 +1,19 @@
+{
+  "key": "field_modification_center",
+  "name": "Field Modification Center",
+  "power": -8,
+  "cost": [
+    {
+      "resourceKey": "facilitymaterials2",
+      "quantity": 250
+    }
+  ],
+  "maxHealth": 2000,
+  "repairCost": 100,
+  "footprint": {
+    "width": 500,
+    "height": 775
+  },
+  "production": [],
+  "source": "foxhole-facility-planner"
+}

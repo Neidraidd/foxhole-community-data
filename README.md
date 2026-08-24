@@ -143,6 +143,55 @@ Coverage gap: Shippables have no `techId` data at all - their wiki data
 lives in the `structures` Cargo table, which carries no `TechID` field
 of its own.
 
+## Buildings
+
+Real cost/power/production stats for Foxhole's free-placement Facility
+construction buildings (Oil Refinery, Assembly Stations, Materials/
+Metalworks/Ammunition Factory, power infrastructure, pipes, storage) -
+the buildings a player actually lays out with a hammer. One JSON file per
+building in [`buildings/`](./buildings), validated against
+[`buildings-schema.json`](./buildings-schema.json), same shape/spirit as
+`items/` above. [`resources.json`](./resources.json) is the shared lookup
+every building's `cost`/`production` entries reference by `resourceKey`.
+
+Town-tier structures (MPF, Garage, Shipyard, Construction Yard, Infantry
+Kit Factory, Rocket Site) are deliberately NOT covered here - they're
+built through a completely different in-game mechanic (regional Town
+upgrades) with no player-chosen footprint at all, so there's no real
+per-building stat sheet to track for them the way there is for a
+construction-placed building.
+
+```json
+{
+  "key": "oil_refinery",
+  "name": "Oil Refinery",
+  "power": -1,
+  "cost": [{ "resourceKey": "facilitymaterials1", "quantity": 50 }],
+  "maxHealth": 3000,
+  "repairCost": 150,
+  "footprint": { "width": 220, "height": 553 },
+  "production": [
+    {
+      "input": [{ "resourceKey": "oil", "quantity": 150 }],
+      "output": [{ "resourceKey": "petrol", "quantity": 150 }],
+      "time": 150,
+      "power": null
+    }
+  ],
+  "source": "foxhole-facility-planner"
+}
+```
+
+Every file here was seeded in one pass from
+[brandon-ray/foxhole-facility-planner](https://github.com/brandon-ray/foxhole-facility-planner)
+(MIT licensed - see that repo's own LICENSE), via
+`scripts/fetch-facility-construction-data.js` - real per-building stats
+compiled from the game itself, not fabricated. `source: "foxhole-facility-planner"`
+marks a file as still that original import; change it to `"wiki"` or
+`"game-data"` once a fix has been personally verified against
+[foxhole.wiki.gg](https://foxhole.wiki.gg) or the live in-game build
+menu, same honesty convention `items/` already uses.
+
 ## Contributing
 
 Found an item with wrong or missing data? Pull requests welcome.
@@ -167,6 +216,10 @@ for the shape.
 Please don't bulk-reformat or reorder existing files in the same PR as a
 data change - keeps diffs reviewable.
 
+Fixing a building in `buildings/`? Same process - real number, source it
+honestly, PR it - see the [Buildings](#buildings) section above for the
+file shape and where the initial data came from.
+
 ## License
 
 This dataset is licensed under
@@ -174,8 +227,13 @@ This dataset is licensed under
 see [LICENSE](./LICENSE). Much of it is sourced from
 [foxhole.wiki.gg](https://foxhole.wiki.gg), used under the same license
 per the [Foxhole Wiki's own copyright terms](https://foxhole.wiki.gg/wiki/Foxhole_Wiki:Copyrights) -
-attribution required, non-commercial use only, share-alike. If you use
-this data, please credit both this repo and the Foxhole Wiki.
+attribution required, non-commercial use only, share-alike. `buildings/`
+and `resources.json` were seeded from
+[brandon-ray/foxhole-facility-planner](https://github.com/brandon-ray/foxhole-facility-planner)
+(MIT licensed), whose permissive terms allow relicensing here under the
+same CC BY-NC-SA terms as the rest of this repo. If you use this data,
+please credit this repo, the Foxhole Wiki, and (for anything under
+`buildings/`) the foxhole-facility-planner project.
 
 Foxhole is a trademark of Siege Camp. This project isn't affiliated with
 or endorsed by Siege Camp.

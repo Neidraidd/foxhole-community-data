@@ -1,0 +1,19 @@
+{
+  "key": "fuel_silo",
+  "name": "Fuel Silo",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "facilitymaterials1",
+      "quantity": 15
+    }
+  ],
+  "maxHealth": 900,
+  "repairCost": 100,
+  "footprint": {
+    "width": 96,
+    "height": 132
+  },
+  "production": [],
+  "source": "foxhole-facility-planner"
+}

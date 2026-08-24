@@ -1,0 +1,19 @@
+{
+  "key": "power_line",
+  "name": "Power Line",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "cloth",
+      "quantity": 1
+    }
+  ],
+  "maxHealth": null,
+  "repairCost": null,
+  "footprint": {
+    "width": 3,
+    "height": 3
+  },
+  "production": [],
+  "source": "foxhole-facility-planner"
+}

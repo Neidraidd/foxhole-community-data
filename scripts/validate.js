@@ -6,6 +6,10 @@
 //   2. Matches schema.json (required fields, types, enums).
 //   3. codeName matches the file name.
 //   4. Every ingredients[].codeName refers to a real file in items/.
+// And per buildings/<key>.json:
+//   1-3. Same three checks against buildings-schema.json + resourceKey.
+//   4. Every cost[]/production[].input[]/output[].resourceKey refers to a
+//      real entry in resources.json.
 //
 // Run: node scripts/validate.js
 const fs = require('fs');
@@ -13,7 +17,10 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const ITEMS_DIR = path.join(ROOT, 'items');
+const BUILDINGS_DIR = path.join(ROOT, 'buildings');
 const schema = JSON.parse(fs.readFileSync(path.join(ROOT, 'schema.json'), 'utf8'));
+const buildingsSchema = JSON.parse(fs.readFileSync(path.join(ROOT, 'buildings-schema.json'), 'utf8'));
+const resources = JSON.parse(fs.readFileSync(path.join(ROOT, 'resources.json'), 'utf8'));
 
 function typeOf(value) {
     if (value === null) return 'null';
@@ -96,6 +103,42 @@ function main() {
 
     console.log(`Checked ${files.length} item files.`);
     console.log(`${needsContributionCount} still flagged needsContribution.`);
+
+    if (fs.existsSync(BUILDINGS_DIR)) {
+        const buildingFiles = fs.readdirSync(BUILDINGS_DIR).filter(f => f.endsWith('.json'));
+        const resourceKeys = new Set(Object.keys(resources));
+
+        for (const file of buildingFiles) {
+            const filePath = path.join(BUILDINGS_DIR, file);
+            const expectedKey = file.replace(/\.json$/, '');
+            let obj;
+            try {
+                obj = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+            } catch (e) {
+                errors.push(`buildings/${file}: invalid JSON - ${e.message}`);
+                continue;
+            }
+
+            validateAgainstSchema(obj, buildingsSchema, errors, `buildings/${file}`);
+
+            if (obj.key !== expectedKey) {
+                errors.push(`buildings/${file}: key "${obj.key}" doesn't match file name (expected "${expectedKey}")`);
+            }
+            const checkResourceRefs = (entries, label) => {
+                for (const e of entries || []) {
+                    if (e.resourceKey && !resourceKeys.has(e.resourceKey)) {
+                        errors.push(`buildings/${file}: ${label} resourceKey "${e.resourceKey}" has no matching entry in resources.json`);
+                    }
+                }
+            };
+            checkResourceRefs(obj.cost, 'cost[]');
+            (obj.production || []).forEach((p, i) => {
+                checkResourceRefs(p.input, `production[${i}].input[]`);
+                checkResourceRefs(p.output, `production[${i}].output[]`);
+            });
+        }
+        console.log(`Checked ${buildingFiles.length} building files.`);
+    }
 
     if (errors.length) {
         console.log(`\n${errors.length} problem(s) found:\n`);

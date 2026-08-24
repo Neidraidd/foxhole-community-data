@@ -1,0 +1,19 @@
+{
+  "key": "power_pole",
+  "name": "Power Pole",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "cloth",
+      "quantity": 20
+    }
+  ],
+  "maxHealth": 250,
+  "repairCost": 5,
+  "footprint": {
+    "width": 40,
+    "height": 14
+  },
+  "production": [],
+  "source": "foxhole-facility-planner"
+}

@@ -1,0 +1,52 @@
+{
+  "key": "materials_factory",
+  "name": "Materials Factory",
+  "power": -2,
+  "cost": [
+    {
+      "resourceKey": "cloth",
+      "quantity": 200
+    }
+  ],
+  "maxHealth": 3000,
+  "repairCost": 150,
+  "footprint": {
+    "width": 381,
+    "height": 675
+  },
+  "production": [
+    {
+      "input": [
+        {
+          "resourceKey": "metal",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "metal",
+          "quantity": 100
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "maintenancesupplies",
+          "quantity": 20
+        }
+      ],
+      "time": 25,
+      "power": -3
+    }
+  ],
+  "source": "foxhole-facility-planner"
+}

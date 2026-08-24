@@ -1,0 +1,16 @@
+{
+  "key": "pipeline_underground",
+  "name": "Pipeline (Underground)",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "pipematerials",
+      "quantity": 6
+    }
+  ],
+  "maxHealth": 350,
+  "repairCost": 15,
+  "footprint": null,
+  "production": [],
+  "source": "foxhole-facility-planner"
+}

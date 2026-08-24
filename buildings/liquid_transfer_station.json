@@ -1,0 +1,19 @@
+{
+  "key": "liquid_transfer_station",
+  "name": "Liquid Transfer Station",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "facilitymaterials1",
+      "quantity": 35
+    }
+  ],
+  "maxHealth": 2200,
+  "repairCost": 100,
+  "footprint": {
+    "width": 345,
+    "height": 472
+  },
+  "production": [],
+  "source": "foxhole-facility-planner"
+}

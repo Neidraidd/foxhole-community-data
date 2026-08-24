@@ -1,0 +1,19 @@
+{
+  "key": "catwalk_bridge",
+  "name": "Catwalk Bridge",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "facilitymaterials2",
+      "quantity": 10
+    }
+  ],
+  "maxHealth": 150,
+  "repairCost": 100,
+  "footprint": {
+    "width": 136,
+    "height": 136
+  },
+  "production": [],
+  "source": "foxhole-facility-planner"
+}

@@ -1,0 +1,60 @@
+{
+  "key": "ammunition_factory",
+  "name": "Ammunition Factory",
+  "power": -4,
+  "cost": [
+    {
+      "resourceKey": "facilitymaterials2",
+      "quantity": 25
+    }
+  ],
+  "maxHealth": 3000,
+  "repairCost": 100,
+  "footprint": {
+    "width": 379,
+    "height": 655
+  },
+  "production": [
+    {
+      "input": [
+        {
+          "resourceKey": "heavyexplosive",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "flameammo",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "heavyexplosive",
+          "quantity": 6
+        },
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "mortartankammo",
+          "quantity": 1
+        }
+      ],
+      "time": 30,
+      "power": null
+    }
+  ],
+  "source": "foxhole-facility-planner"
+}

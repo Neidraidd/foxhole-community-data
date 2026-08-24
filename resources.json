@@ -1,0 +1,174 @@
+{
+  "facilitymaterials1": {
+    "name": "Construction Materials",
+    "isLiquid": false
+  },
+  "oil": {
+    "name": "Oil",
+    "isLiquid": true
+  },
+  "petrol": {
+    "name": "Petrol",
+    "isLiquid": true
+  },
+  "coal": {
+    "name": "Coal",
+    "isLiquid": false
+  },
+  "facilitycoal1": {
+    "name": "Coke",
+    "isLiquid": false
+  },
+  "cloth": {
+    "name": "Basic Materials",
+    "isLiquid": false
+  },
+  "metal": {
+    "name": "Salvage",
+    "isLiquid": false
+  },
+  "maintenancesupplies": {
+    "name": "Maintenance Supplies",
+    "isLiquid": false
+  },
+  "components": {
+    "name": "Components",
+    "isLiquid": false
+  },
+  "facilitymaterials2": {
+    "name": "Processed Construction Materials",
+    "isLiquid": false
+  },
+  "pipematerials": {
+    "name": "Pipe",
+    "isLiquid": false
+  },
+  "heavyexplosive": {
+    "name": "Heavy Explosive Materials",
+    "isLiquid": false
+  },
+  "flameammo": {
+    "name": "Flame Ammo",
+    "isLiquid": false
+  },
+  "mortartankammo": {
+    "name": "250mm",
+    "isLiquid": false
+  },
+  "facilitymaterials4": {
+    "name": "Assembly Materials I",
+    "isLiquid": false
+  },
+  "facilitymaterials7": {
+    "name": "Assembly Materials IV",
+    "isLiquid": false
+  },
+  "trainengine": {
+    "name": "BMS Black Bolt",
+    "isLiquid": false
+  },
+  "facilitymaterials5": {
+    "name": "Assembly Materials II",
+    "isLiquid": false
+  },
+  "facilitymaterials6": {
+    "name": "Assembly Materials III",
+    "isLiquid": false
+  },
+  "traincoal": {
+    "name": "BMS Rockhold",
+    "isLiquid": false
+  },
+  "traininfantry": {
+    "name": "BMS Holdout",
+    "isLiquid": false
+  },
+  "trainflatbed": {
+    "name": "BMS Longrider",
+    "isLiquid": false
+  },
+  "traincaboose": {
+    "name": "BMS Roadhouse",
+    "isLiquid": false
+  },
+  "materialplatform": {
+    "name": "Material Pallet",
+    "isLiquid": false
+  },
+  "motorcyclec": {
+    "name": "03MM “Caster”",
+    "isLiquid": false
+  },
+  "motorcycleoffensivec": {
+    "name": "00MS “Stinger”",
+    "isLiquid": false
+  },
+  "truckc": {
+    "name": "R-1 Hauler",
+    "isLiquid": false
+  },
+  "truckmobilityc": {
+    "name": "R-5b “Sisyphus” Hauler",
+    "isLiquid": false
+  },
+  "truckoffensivec": {
+    "name": "R-9 “Speartip” Escort",
+    "isLiquid": false
+  },
+  "truckw": {
+    "name": "Dunne Transport",
+    "isLiquid": false
+  },
+  "truckdefensivew": {
+    "name": "Dunne Leatherback 2a",
+    "isLiquid": false
+  },
+  "truckmobilityw": {
+    "name": "Dunne Landrunner 12c",
+    "isLiquid": false
+  },
+  "smalltrainengine": {
+    "name": "BMS Mineseeker",
+    "isLiquid": false
+  },
+  "smalltraindump": {
+    "name": "BMS Railtruck",
+    "isLiquid": false
+  },
+  "smalltrainresourceplatform": {
+    "name": "BMS Linerunner",
+    "isLiquid": false
+  },
+  "ambulancec": {
+    "name": "R-12 - “Salus” Ambulance",
+    "isLiquid": false
+  },
+  "ambulanceflamec": {
+    "name": "R-12b - “Salva” Flame Truck",
+    "isLiquid": false
+  },
+  "ambulancew": {
+    "name": "Dunne Responder 3e",
+    "isLiquid": false
+  },
+  "ambulanceflamew": {
+    "name": "Dunne Dousing Engine 3r",
+    "isLiquid": false
+  },
+  "smalltrainfuelcontainer": {
+    "name": "BMS Tinderbox",
+    "isLiquid": false
+  },
+  "water": {
+    "name": "Water",
+    "isLiquid": true
+  },
+  "diesel": {
+    "name": "Diesel",
+    "isLiquid": true
+  },
+  "facilitymaterials3": {
+    "name": "Steel Construction Materials",
+    "isLiquid": false
+  }
+}

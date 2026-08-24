@@ -1,0 +1,36 @@
+{
+  "key": "oil_refinery",
+  "name": "Oil Refinery",
+  "power": -1,
+  "cost": [
+    {
+      "resourceKey": "facilitymaterials1",
+      "quantity": 50
+    }
+  ],
+  "maxHealth": 3000,
+  "repairCost": 150,
+  "footprint": {
+    "width": 220,
+    "height": 553
+  },
+  "production": [
+    {
+      "input": [
+        {
+          "resourceKey": "oil",
+          "quantity": 150
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "petrol",
+          "quantity": 150
+        }
+      ],
+      "time": 150,
+      "power": null
+    }
+  ],
+  "source": "foxhole-facility-planner"
+}

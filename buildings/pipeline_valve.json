@@ -1,0 +1,19 @@
+{
+  "key": "pipeline_valve",
+  "name": "Pipeline Valve",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "pipematerials",
+      "quantity": 2
+    }
+  ],
+  "maxHealth": 350,
+  "repairCost": 15,
+  "footprint": {
+    "width": 94,
+    "height": 51
+  },
+  "production": [],
+  "source": "foxhole-facility-planner"
+}

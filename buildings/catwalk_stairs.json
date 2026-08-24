@@ -1,0 +1,19 @@
+{
+  "key": "catwalk_stairs",
+  "name": "Catwalk Stairs",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "facilitymaterials2",
+      "quantity": 10
+    }
+  ],
+  "maxHealth": 150,
+  "repairCost": 100,
+  "footprint": {
+    "width": 620,
+    "height": 141
+  },
+  "production": [],
+  "source": "foxhole-facility-planner"
+}

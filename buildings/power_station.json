@@ -1,0 +1,46 @@
+{
+  "key": "power_station",
+  "name": "Power Station",
+  "power": 15,
+  "cost": [
+    {
+      "resourceKey": "facilitymaterials2",
+      "quantity": 25
+    }
+  ],
+  "maxHealth": 2400,
+  "repairCost": 100,
+  "footprint": {
+    "width": 748,
+    "height": 719
+  },
+  "production": [
+    {
+      "input": [
+        {
+          "resourceKey": "oil",
+          "quantity": 50
+        }
+      ],
+      "output": [],
+      "time": 90,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "coal",
+          "quantity": 30
+        },
+        {
+          "resourceKey": "water",
+          "quantity": 1
+        }
+      ],
+      "output": [],
+      "time": 90,
+      "power": 10
+    }
+  ],
+  "source": "foxhole-facility-planner"
+}

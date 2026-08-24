@@ -1,0 +1,19 @@
+{
+  "key": "catwalk_platform",
+  "name": "Catwalk Platform",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "facilitymaterials2",
+      "quantity": 10
+    }
+  ],
+  "maxHealth": 150,
+  "repairCost": 100,
+  "footprint": {
+    "width": 139,
+    "height": 139
+  },
+  "production": [],
+  "source": "foxhole-facility-planner"
+}

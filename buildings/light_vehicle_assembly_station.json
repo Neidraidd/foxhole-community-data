@@ -1,0 +1,280 @@
+{
+  "key": "light_vehicle_assembly_station",
+  "name": "Small Assembly Station",
+  "power": -2,
+  "cost": [
+    {
+      "resourceKey": "facilitymaterials1",
+      "quantity": 75
+    }
+  ],
+  "maxHealth": 3600,
+  "repairCost": 150,
+  "footprint": {
+    "width": 438,
+    "height": 738
+  },
+  "production": [
+    {
+      "input": [
+        {
+          "resourceKey": "cloth",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "materialplatform",
+          "quantity": 1
+        }
+      ],
+      "time": 5,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "motorcyclec",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "motorcycleoffensivec",
+          "quantity": 1
+        }
+      ],
+      "time": 180,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "truckc",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "truckmobilityc",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "truckc",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "truckoffensivec",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "truckw",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "truckdefensivew",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "truckw",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "truckmobilityw",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 125
+        },
+        {
+          "resourceKey": "facilitymaterials4",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "facilitymaterials5",
+          "quantity": 20
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "smalltrainengine",
+          "quantity": 1
+        }
+      ],
+      "time": 900,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 35
+        },
+        {
+          "resourceKey": "facilitymaterials4",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "facilitymaterials5",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "smalltraindump",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 35
+        },
+        {
+          "resourceKey": "facilitymaterials4",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "facilitymaterials5",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "smalltrainresourceplatform",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "ambulancec",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "facilitymaterials5",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "ambulanceflamec",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "ambulancew",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "facilitymaterials5",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "ambulanceflamew",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 35
+        },
+        {
+          "resourceKey": "facilitymaterials4",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "facilitymaterials5",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "smalltrainfuelcontainer",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": null
+    }
+  ],
+  "source": "foxhole-facility-planner"
+}

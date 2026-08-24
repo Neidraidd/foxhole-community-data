@@ -1,0 +1,36 @@
+{
+  "key": "coal_refinery",
+  "name": "Coal Refinery",
+  "power": -3,
+  "cost": [
+    {
+      "resourceKey": "facilitymaterials1",
+      "quantity": 50
+    }
+  ],
+  "maxHealth": 3000,
+  "repairCost": 150,
+  "footprint": {
+    "width": 279,
+    "height": 611
+  },
+  "production": [
+    {
+      "input": [
+        {
+          "resourceKey": "coal",
+          "quantity": 200
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "facilitycoal1",
+          "quantity": 180
+        }
+      ],
+      "time": 270,
+      "power": null
+    }
+  ],
+  "source": "foxhole-facility-planner"
+}

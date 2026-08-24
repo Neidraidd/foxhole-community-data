@@ -1,0 +1,56 @@
+{
+  "key": "metalworks_factory",
+  "name": "Metalworks Factory",
+  "power": -5,
+  "cost": [
+    {
+      "resourceKey": "facilitymaterials1",
+      "quantity": 125
+    }
+  ],
+  "maxHealth": 3000,
+  "repairCost": 150,
+  "footprint": {
+    "width": 543,
+    "height": 639
+  },
+  "production": [
+    {
+      "input": [
+        {
+          "resourceKey": "facilitymaterials1",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "components",
+          "quantity": 20
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "facilitymaterials2",
+          "quantity": 1
+        }
+      ],
+      "time": 60,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "facilitymaterials2",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "pipematerials",
+          "quantity": 1
+        }
+      ],
+      "time": 120,
+      "power": null
+    }
+  ],
+  "source": "foxhole-facility-planner"
+}
