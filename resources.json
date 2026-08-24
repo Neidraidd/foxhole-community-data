@@ -1,174 +1,1014 @@
 {
-  "facilitymaterials1": {
-    "name": "Construction Materials",
+  "00ms_stinger": {
+    "name": "00MS “Stinger”",
     "isLiquid": false
   },
-  "oil": {
-    "name": "Oil",
-    "isLiquid": true
+  "120mm": {
+    "name": "120mm",
+    "isLiquid": false
   },
-  "petrol": {
-    "name": "Petrol",
-    "isLiquid": true
+  "14_5mm": {
+    "name": "14.5mm",
+    "isLiquid": false
+  },
+  "150mm": {
+    "name": "150mm",
+    "isLiquid": false
+  },
+  "20mm": {
+    "name": "20mm",
+    "isLiquid": false
+  },
+  "228_satterley_heavy_storm_rifle": {
+    "name": "228 Satterley Heavy Storm Rifle",
+    "isLiquid": false
+  },
+  "250mm_fury_shell": {
+    "name": "250mm “Fury” Shell",
+    "isLiquid": false
+  },
+  "250mm_purity_shell": {
+    "name": "250mm “Purity” Shell",
+    "isLiquid": false
+  },
+  "300mm": {
+    "name": "300mm",
+    "isLiquid": false
+  },
+  "30mm": {
+    "name": "30mm",
+    "isLiquid": false
+  },
+  "3c_high_explosive_rocket": {
+    "name": "3C-High Explosive Rocket",
+    "isLiquid": false
+  },
+  "40_250_alekto_heavy_cannon": {
+    "name": "40-250 “Alekto” Heavy Cannon",
+    "isLiquid": false
+  },
+  "40_45_smelter": {
+    "name": "40-45 “Smelter”",
+    "isLiquid": false
+  },
+  "40mm": {
+    "name": "40mm",
+    "isLiquid": false
+  },
+  "4c_fire_rocket": {
+    "name": "4C-Fire Rocket",
+    "isLiquid": false
+  },
+  "68mm": {
+    "name": "68mm",
+    "isLiquid": false
+  },
+  "75mm": {
+    "name": "75mm",
+    "isLiquid": false
+  },
+  "85k_a_spatha": {
+    "name": "85K-a “Spatha”",
+    "isLiquid": false
+  },
+  "85v_g_talos": {
+    "name": "85V-g “Talos”",
+    "isLiquid": false
+  },
+  "86k_c_ranseur": {
+    "name": "86K-c “Ranseur”",
+    "isLiquid": false
+  },
+  "912_shrike_rounds": {
+    "name": "912 Shrike Rounds",
+    "isLiquid": false
+  },
+  "945g_stygian_bolt": {
+    "name": "945g “Stygian Bolt”",
+    "isLiquid": false
+  },
+  "94_5mm": {
+    "name": "94.5mm",
+    "isLiquid": false
+  },
+  "950_70b_anti_aircraft_shell": {
+    "name": "950-70b Anti-Aircraft Shell",
+    "isLiquid": false
+  },
+  "a0e_9_rocket": {
+    "name": "A0E-9 Rocket",
+    "isLiquid": false
+  },
+  "a0e_9_rocket_body": {
+    "name": "A0E-9 Rocket Body",
+    "isLiquid": false
+  },
+  "a0e_9_rocket_booster": {
+    "name": "A0E-9 Rocket Booster",
+    "isLiquid": false
+  },
+  "a0e_9_rocket_warhead": {
+    "name": "A0E-9 Rocket Warhead",
+    "isLiquid": false
+  },
+  "ab_11_doru": {
+    "name": "AB-11 “Doru”",
+    "isLiquid": false
+  },
+  "abisme_at_99": {
+    "name": "Abisme AT-99",
+    "isLiquid": false
+  },
+  "ac_b_trident": {
+    "name": "AC-b “Trident”",
+    "isLiquid": false
+  },
+  "aegis_steelbreaker_k5a": {
+    "name": "Aegis Steelbreaker K5a",
+    "isLiquid": false
+  },
+  "anti_tank_sticky_bomb": {
+    "name": "Anti-Tank Sticky Bomb",
+    "isLiquid": false
+  },
+  "ap_rpg": {
+    "name": "AP⧸RPG",
+    "isLiquid": false
+  },
+  "arc_rpg": {
+    "name": "ARC⧸RPG",
+    "isLiquid": false
+  },
+  "assembly_materials_i": {
+    "name": "Assembly Materials I",
+    "isLiquid": false
+  },
+  "assembly_materials_ii": {
+    "name": "Assembly Materials II",
+    "isLiquid": false
+  },
+  "assembly_materials_iii": {
+    "name": "Assembly Materials III",
+    "isLiquid": false
+  },
+  "assembly_materials_iv": {
+    "name": "Assembly Materials IV",
+    "isLiquid": false
+  },
+  "assembly_materials_v": {
+    "name": "Assembly Materials V",
+    "isLiquid": false
+  },
+  "au_a150_taurine_rigger": {
+    "name": "AU-A150 Taurine Rigger",
+    "isLiquid": false
+  },
+  "auster_s_harness": {
+    "name": "Auster's Harness",
+    "isLiquid": false
+  },
+  "aviator_s_raiment": {
+    "name": "Aviator's Raiment",
+    "isLiquid": false
+  },
+  "b2_varsi_anti_tank_grenade": {
+    "name": "B2 Varsi Anti-Tank Grenade",
+    "isLiquid": false
+  },
+  "balfour_rampart_68mm": {
+    "name": "Balfour Rampart 68mm",
+    "isLiquid": false
+  },
+  "balfour_stockade_75mm": {
+    "name": "Balfour Stockade 75mm",
+    "isLiquid": false
+  },
+  "barbed_wire": {
+    "name": "Barbed Wire",
+    "isLiquid": false
+  },
+  "basic_materials": {
+    "name": "Basic Materials",
+    "isLiquid": false
+  },
+  "bf5_white_ash_flask_grenade": {
+    "name": "BF5 White Ash Flask Grenade",
+    "isLiquid": false
+  },
+  "blacksteele": {
+    "name": "Blacksteele",
+    "isLiquid": false
+  },
+  "bms_black_bolt": {
+    "name": "BMS Black Bolt",
+    "isLiquid": false
+  },
+  "bms_bloodtender": {
+    "name": "BMS Bloodtender",
+    "isLiquid": false
+  },
+  "bms_bluefin": {
+    "name": "BMS - Bluefin",
+    "isLiquid": false
+  },
+  "bms_bowhead": {
+    "name": "BMS - Bowhead",
+    "isLiquid": false
+  },
+  "bms_fabricator": {
+    "name": "BMS - Fabricator",
+    "isLiquid": false
+  },
+  "bms_holdout": {
+    "name": "BMS Holdout",
+    "isLiquid": false
+  },
+  "bms_linerunner": {
+    "name": "BMS Linerunner",
+    "isLiquid": false
+  },
+  "bms_longhook": {
+    "name": "BMS - Longhook",
+    "isLiquid": false
+  },
+  "bms_longrider": {
+    "name": "BMS Longrider",
+    "isLiquid": false
+  },
+  "bms_mineseeker": {
+    "name": "BMS Mineseeker",
+    "isLiquid": false
+  },
+  "bms_railtruck": {
+    "name": "BMS Railtruck",
+    "isLiquid": false
+  },
+  "bms_roadhouse": {
+    "name": "BMS Roadhouse",
+    "isLiquid": false
+  },
+  "bms_rockhold": {
+    "name": "BMS Rockhold",
+    "isLiquid": false
+  },
+  "bms_scrap_hauler": {
+    "name": "BMS - Scrap Hauler",
+    "isLiquid": false
+  },
+  "bms_stowheel": {
+    "name": "BMS Stowheel",
+    "isLiquid": false
+  },
+  "bms_tinderbox": {
+    "name": "BMS Tinderbox",
+    "isLiquid": false
+  },
+  "booker_greyhound_model_910": {
+    "name": "Booker Greyhound Model 910",
+    "isLiquid": false
+  },
+  "callahan": {
+    "name": "Callahan",
+    "isLiquid": false
+  },
+  "caoivish_parka": {
+    "name": "Caoivish Parka",
+    "isLiquid": false
+  },
+  "clancy_raca_m4": {
+    "name": "Clancy-Raca M4",
+    "isLiquid": false
+  },
+  "cloudrunner_s_vesture": {
+    "name": "Cloudrunner's Vesture",
+    "isLiquid": false
+  },
+  "cnute_cliffwrest": {
+    "name": "Cnute Cliffwrest",
+    "isLiquid": false
   },
   "coal": {
     "name": "Coal",
     "isLiquid": false
   },
-  "facilitycoal1": {
+  "coke": {
     "name": "Coke",
     "isLiquid": false
   },
-  "cloth": {
-    "name": "Basic Materials",
+  "colonial_aircraft_engine_large": {
+    "name": "Colonial Aircraft Engine (Large)",
     "isLiquid": false
   },
-  "metal": {
-    "name": "Salvage",
+  "colonial_aircraft_engine_small": {
+    "name": "Colonial Aircraft Engine (Small)",
     "isLiquid": false
   },
-  "maintenancesupplies": {
-    "name": "Maintenance Supplies",
+  "colonial_aircraft_mechanical_parts_large": {
+    "name": "Colonial Aircraft Mechanical Parts (Large)",
+    "isLiquid": false
+  },
+  "colonial_aircraft_mechanical_parts_small": {
+    "name": "Colonial Aircraft Mechanical Parts (Small)",
     "isLiquid": false
   },
   "components": {
     "name": "Components",
     "isLiquid": false
   },
-  "facilitymaterials2": {
-    "name": "Processed Construction Materials",
+  "concrete_materials": {
+    "name": "Concrete Materials",
     "isLiquid": false
   },
-  "pipematerials": {
-    "name": "Pipe",
+  "conqueror": {
+    "name": "Conqueror",
     "isLiquid": false
   },
-  "heavyexplosive": {
-    "name": "Heavy Explosive Materials",
+  "construction_materials": {
+    "name": "Construction Materials",
     "isLiquid": false
   },
-  "flameammo": {
-    "name": "Flame Ammo",
+  "construction_parts": {
+    "name": "Construction Parts",
     "isLiquid": false
   },
-  "mortartankammo": {
-    "name": "250mm",
+  "crow_s_foot_mine": {
+    "name": "Crow's Foot Mine",
     "isLiquid": false
   },
-  "facilitymaterials4": {
-    "name": "Assembly Materials I",
+  "cullen_predator_mk_iii": {
+    "name": "Cullen Predator Mk. III",
     "isLiquid": false
   },
-  "facilitymaterials7": {
-    "name": "Assembly Materials IV",
+  "cutler_foebreaker": {
+    "name": "Cutler Foebreaker",
     "isLiquid": false
   },
-  "trainengine": {
-    "name": "BMS Black Bolt",
+  "dae_2a_1_ruptura": {
+    "name": "DAE 2a-1 “Ruptura”",
     "isLiquid": false
   },
-  "facilitymaterials5": {
-    "name": "Assembly Materials II",
+  "dae_3b_2_hades_net": {
+    "name": "DAE 3b-2 “Hades' Net”",
     "isLiquid": false
   },
-  "facilitymaterials6": {
-    "name": "Assembly Materials III",
+  "dae_5b_zeal": {
+    "name": "DAE 5b “Zeal”",
     "isLiquid": false
   },
-  "traincoal": {
-    "name": "BMS Rockhold",
+  "damaged_colonial_aircraft_engine_large": {
+    "name": "Damaged Colonial Aircraft Engine (Large)",
     "isLiquid": false
   },
-  "traininfantry": {
-    "name": "BMS Holdout",
+  "damaged_colonial_aircraft_engine_small": {
+    "name": "Damaged Colonial Aircraft Engine (Small)",
     "isLiquid": false
   },
-  "trainflatbed": {
-    "name": "BMS Longrider",
+  "damaged_colonial_aircraft_mechanical_parts_large": {
+    "name": "Damaged Colonial Aircraft Mechanical Parts (Large)",
     "isLiquid": false
   },
-  "traincaboose": {
-    "name": "BMS Roadhouse",
+  "damaged_colonial_aircraft_mechanical_parts_small": {
+    "name": "Damaged Colonial Aircraft Mechanical Parts (Small)",
     "isLiquid": false
   },
-  "materialplatform": {
-    "name": "Material Pallet",
+  "damaged_components": {
+    "name": "Damaged Components",
     "isLiquid": false
   },
-  "motorcyclec": {
-    "name": "03MM “Caster”",
+  "damaged_warden_aircraft_engine_large": {
+    "name": "Damaged Warden Aircraft Engine (Large)",
     "isLiquid": false
   },
-  "motorcycleoffensivec": {
-    "name": "00MS “Stinger”",
+  "damaged_warden_aircraft_engine_small": {
+    "name": "Damaged Warden Aircraft Engine (Small)",
     "isLiquid": false
   },
-  "truckc": {
-    "name": "R-1 Hauler",
+  "damaged_warden_aircraft_mechanical_parts_large": {
+    "name": "Damaged Warden Aircraft Mechanical Parts (Large)",
     "isLiquid": false
   },
-  "truckmobilityc": {
-    "name": "R-5b “Sisyphus” Hauler",
+  "damaged_warden_aircraft_mechanical_parts_small": {
+    "name": "Damaged Warden Aircraft Mechanical Parts (Small)",
     "isLiquid": false
   },
-  "truckoffensivec": {
-    "name": "R-9 “Speartip” Escort",
+  "daucus_isg_iii": {
+    "name": "Daucus isg.III",
     "isLiquid": false
   },
-  "truckw": {
-    "name": "Dunne Transport",
+  "dawn_ve_ii": {
+    "name": "“Dawn” Ve.II",
     "isLiquid": false
   },
-  "truckdefensivew": {
-    "name": "Dunne Leatherback 2a",
+  "devitt_caine_mk_iv_mmr": {
+    "name": "Devitt-Caine Mk. IV MMR",
     "isLiquid": false
   },
-  "truckmobilityw": {
-    "name": "Dunne Landrunner 12c",
+  "devitt_ironhide_mk_iv": {
+    "name": "Devitt Ironhide Mk. IV",
     "isLiquid": false
   },
-  "smalltrainengine": {
-    "name": "BMS Mineseeker",
+  "diamon_ak_5_harpy": {
+    "name": "Diamon aK-5 “Harpy”",
     "isLiquid": false
   },
-  "smalltraindump": {
-    "name": "BMS Railtruck",
+  "diesel": {
+    "name": "Diesel",
     "isLiquid": false
   },
-  "smalltrainresourceplatform": {
-    "name": "BMS Linerunner",
+  "drummond_loscann_55c": {
+    "name": "Drummond Loscann 55c",
     "isLiquid": false
   },
-  "ambulancec": {
-    "name": "R-12 - “Salus” Ambulance",
+  "drummond_spitfire_100d": {
+    "name": "Drummond Spitfire 100d",
     "isLiquid": false
   },
-  "ambulanceflamec": {
-    "name": "R-12b - “Salva” Flame Truck",
+  "duncan_s_coin_14_5mm": {
+    "name": "Duncan's Coin 14.5mm",
     "isLiquid": false
   },
-  "ambulancew": {
-    "name": "Dunne Responder 3e",
-    "isLiquid": false
-  },
-  "ambulanceflamew": {
+  "dunne_dousing_engine_3r": {
     "name": "Dunne Dousing Engine 3r",
     "isLiquid": false
   },
-  "smalltrainfuelcontainer": {
-    "name": "BMS Tinderbox",
+  "dunne_landrunner_12c": {
+    "name": "Dunne Landrunner 12c",
+    "isLiquid": false
+  },
+  "dunne_leatherback_2a": {
+    "name": "Dunne Leatherback 2a",
+    "isLiquid": false
+  },
+  "e680_s_rudder_lock": {
+    "name": "E680-S Rudder Lock",
+    "isLiquid": false
+  },
+  "e681_b_hullbreaker_mine": {
+    "name": "E681-B Hullbreaker Mine",
+    "isLiquid": false
+  },
+  "enriched_oil": {
+    "name": "Enriched Oil",
+    "isLiquid": false
+  },
+  "explosive_powder": {
+    "name": "Explosive Powder",
+    "isLiquid": false
+  },
+  "fabri_rucksack": {
+    "name": "Fabri Rucksack",
+    "isLiquid": false
+  },
+  "facility_power": {
+    "name": "Facility Power",
+    "isLiquid": false
+  },
+  "flame_ammo": {
+    "name": "Flame Ammo",
+    "isLiquid": false
+  },
+  "flare_mortar_shell": {
+    "name": "Flare Mortar Shell",
+    "isLiquid": false
+  },
+  "flood_juggernaut_mk_vii": {
+    "name": "Flood Juggernaut Mk. VII",
+    "isLiquid": false
+  },
+  "flood_mk_i": {
+    "name": "Flood Mk. I",
+    "isLiquid": false
+  },
+  "flood_mk_ix_stain": {
+    "name": "Flood Mk. IX Stain",
+    "isLiquid": false
+  },
+  "ga6_cestus": {
+    "name": "GA6 “Cestus”",
+    "isLiquid": false
+  },
+  "gallagher_highwayman_mk_iii": {
+    "name": "Gallagher Highwayman Mk. III",
+    "isLiquid": false
+  },
+  "gallagher_outlaw_mk_ii": {
+    "name": "Gallagher Outlaw Mk. II",
+    "isLiquid": false
+  },
+  "gallagher_thornfall_mk_vi": {
+    "name": "Gallagher Thornfall Mk. VI",
+    "isLiquid": false
+  },
+  "gentleman_s_peacoat": {
+    "name": "Gentleman's Peacoat",
+    "isLiquid": false
+  },
+  "gravel": {
+    "name": "Gravel",
+    "isLiquid": false
+  },
+  "grenadier_s_baldric": {
+    "name": "Grenadier's Baldric",
+    "isLiquid": false
+  },
+  "gunner_s_breastplate": {
+    "name": "Gunner's Breastplate",
+    "isLiquid": false
+  },
+  "h_10_pelekys": {
+    "name": "H-10 “Pelekys”",
+    "isLiquid": false
+  },
+  "h_19_vulcan": {
+    "name": "H-19 “Vulcan”",
+    "isLiquid": false
+  },
+  "h_8_kranesca": {
+    "name": "H-8 “Kranesca”",
+    "isLiquid": false
+  },
+  "hc_7_ballista": {
+    "name": "HC-7 “Ballista”",
+    "isLiquid": false
+  },
+  "heavy_explosive_powder": {
+    "name": "Heavy Explosive Powder",
+    "isLiquid": false
+  },
+  "heavy_oil": {
+    "name": "Heavy Oil",
+    "isLiquid": false
+  },
+  "heavy_topcoat": {
+    "name": "Heavy Topcoat",
+    "isLiquid": false
+  },
+  "hh_b_hoplite": {
+    "name": "HH-b “Hoplite”",
+    "isLiquid": false
+  },
+  "hh_d_peltast": {
+    "name": "HH-d “Peltast”",
+    "isLiquid": false
+  },
+  "huber_starbreaker_94_5mm": {
+    "name": "Huber Starbreaker 94.5mm",
+    "isLiquid": false
+  },
+  "ignifist_30": {
+    "name": "Ignifist 30",
+    "isLiquid": false
+  },
+  "incendiary_mortar_shell": {
+    "name": "Incendiary Mortar Shell",
+    "isLiquid": false
+  },
+  "intelligence_center_parts": {
+    "name": "Intelligence Center Parts",
+    "isLiquid": false
+  },
+  "king_gallant_mk_ii": {
+    "name": "King Gallant Mk. II",
+    "isLiquid": false
+  },
+  "king_jester_mk_i_1": {
+    "name": "King Jester Mk. I-1",
+    "isLiquid": false
+  },
+  "krr3_792_auger": {
+    "name": "KRR3-792 Auger",
+    "isLiquid": false
+  },
+  "lamentum_mm_iv": {
+    "name": "Lamentum mm.IV",
+    "isLiquid": false
+  },
+  "lance_25_hasta": {
+    "name": "Lance-25 “Hasta”",
+    "isLiquid": false
+  },
+  "lance_36": {
+    "name": "Lance-36",
+    "isLiquid": false
+  },
+  "lance_46_sarissa": {
+    "name": "Lance-46 “Sarissa”",
+    "isLiquid": false
+  },
+  "leary_aa_70_bolas": {
+    "name": "Leary AA-70 Bolas",
+    "isLiquid": false
+  },
+  "legion_vexillum": {
+    "name": "Legion Vexillum",
+    "isLiquid": false
+  },
+  "legionary_s_oilcoat": {
+    "name": "Legionary's Oilcoat",
+    "isLiquid": false
+  },
+  "lodesman_s_lorica": {
+    "name": "Lodesman's Lorica",
+    "isLiquid": false
+  },
+  "luminary_mk_ii_harbinger": {
+    "name": "Luminary Mk. II Harbinger",
+    "isLiquid": false
+  },
+  "m925_austringer_man_o_war": {
+    "name": "M925 Austringer Man-O-War",
+    "isLiquid": false
+  },
+  "maintenance_supplies": {
+    "name": "Maintenance Supplies",
+    "isLiquid": false
+  },
+  "malone_ratcatcher_mk_1": {
+    "name": "Malone Ratcatcher MK.1",
+    "isLiquid": false
+  },
+  "mark_ii_raidbreaker": {
+    "name": "Mark II Raidbreaker",
+    "isLiquid": false
+  },
+  "material_pallet": {
+    "name": "Material Pallet",
+    "isLiquid": false
+  },
+  "medic_fatigues": {
+    "name": "Medic Fatigues",
+    "isLiquid": false
+  },
+  "mercy": {
+    "name": "Mercy",
+    "isLiquid": false
+  },
+  "mergo_4_myrmidon": {
+    "name": "Mergo-4 “Myrmidon”",
+    "isLiquid": false
+  },
+  "metal_beam": {
+    "name": "Metal Beam",
+    "isLiquid": false
+  },
+  "model_7_evie": {
+    "name": "Model-7 “Evie”",
+    "isLiquid": false
+  },
+  "moray_torpedo": {
+    "name": "Moray Torpedo",
+    "isLiquid": false
+  },
+  "mortar_shell": {
+    "name": "Mortar Shell",
+    "isLiquid": false
+  },
+  "mounted_bonesaw_mk_3": {
+    "name": "Mounted Bonesaw MK.3",
+    "isLiquid": false
+  },
+  "mounted_fissura_gd_i": {
+    "name": "Mounted Fissura gd.I",
+    "isLiquid": false
+  },
+  "nakki": {
+    "name": "Nakki",
+    "isLiquid": false
+  },
+  "naval_buoy": {
+    "name": "Naval Buoy",
+    "isLiquid": false
+  },
+  "naval_hull_segments": {
+    "name": "Naval Hull Segments",
+    "isLiquid": false
+  },
+  "naval_shell_plating": {
+    "name": "Naval Shell Plating",
+    "isLiquid": false
+  },
+  "naval_turbine_components": {
+    "name": "Naval Turbine Components",
+    "isLiquid": false
+  },
+  "niska_mk_ii_blinder": {
+    "name": "Niska Mk. II Blinder",
+    "isLiquid": false
+  },
+  "niska_mk_iii_scar_twin": {
+    "name": "Niska Mk. III Scar Twin",
+    "isLiquid": false
+  },
+  "niska_rycker_mk_ix_skycaller": {
+    "name": "Niska-Rycker Mk. IX Skycaller",
+    "isLiquid": false
+  },
+  "noble_firebrand_mk_xvii": {
+    "name": "Noble Firebrand Mk. XVII",
+    "isLiquid": false
+  },
+  "o_75b_ares": {
+    "name": "O-75b “Ares”",
+    "isLiquid": false
+  },
+  "o_brien_v_101_freeman": {
+    "name": "O'Brien V.101 Freeman",
+    "isLiquid": false
+  },
+  "o_brien_v_113_gravekeeper": {
+    "name": "O'Brien V.113 Gravekeeper",
+    "isLiquid": false
+  },
+  "o_brien_v_121_highlander": {
+    "name": "O'Brien V.121 Highlander",
+    "isLiquid": false
+  },
+  "o_brien_v_130_wild_jack": {
+    "name": "O'Brien V.130 Wild Jack",
+    "isLiquid": false
+  },
+  "o_brien_v_200_squire": {
+    "name": "O'Brien V.200 Squire",
+    "isLiquid": false
+  },
+  "o_brien_warsmith_v_215": {
+    "name": "O'Brien Warsmith v.215",
+    "isLiquid": false
+  },
+  "officer_s_regalia": {
+    "name": "Officer's Regalia",
+    "isLiquid": false
+  },
+  "officialis_attire": {
+    "name": "Officialis' Attire",
+    "isLiquid": false
+  },
+  "oil": {
+    "name": "Oil",
+    "isLiquid": false
+  },
+  "outrider_s_mantle": {
+    "name": "Outrider's Mantle",
+    "isLiquid": false
+  },
+  "padded_boiler_suit": {
+    "name": "Padded Boiler Suit",
+    "isLiquid": false
+  },
+  "paratrooper_s_ruck": {
+    "name": "Paratrooper's Ruck",
+    "isLiquid": false
+  },
+  "petrol": {
+    "name": "Petrol",
+    "isLiquid": false
+  },
+  "physician_s_jacket": {
+    "name": "Physician's Jacket",
+    "isLiquid": false
+  },
+  "pipe": {
+    "name": "Pipe",
+    "isLiquid": false
+  },
+  "poseidon": {
+    "name": "Poseidon",
+    "isLiquid": false
+  },
+  "processed_construction_materials": {
+    "name": "Processed Construction Materials",
+    "isLiquid": false
+  },
+  "pt_815_smoke_grenade": {
+    "name": "PT-815 Smoke Grenade",
+    "isLiquid": false
+  },
+  "quickhatch_rt_i": {
+    "name": "“Quickhatch” Rt.I",
+    "isLiquid": false
+  },
+  "quillback_torpedo": {
+    "name": "Quillback Torpedo",
+    "isLiquid": false
+  },
+  "r_12b_salva_flame_truck": {
+    "name": "R-12b - “Salva” Flame Truck",
+    "isLiquid": false
+  },
+  "r_17_retiarius_skirmisher": {
+    "name": "R-17 “Retiarius” Skirmisher",
+    "isLiquid": false
+  },
+  "r_5b_sisyphus_hauler": {
+    "name": "R-5b “Sisyphus” Hauler",
+    "isLiquid": false
+  },
+  "r_9_speartip_escort": {
+    "name": "R-9 “Speartip” Escort",
+    "isLiquid": false
+  },
+  "rare_alloys": {
+    "name": "Rare Alloys",
+    "isLiquid": false
+  },
+  "rare_materials": {
+    "name": "Rare Materials",
+    "isLiquid": false
+  },
+  "rare_metal": {
+    "name": "Rare Metal",
+    "isLiquid": false
+  },
+  "recon_camo": {
+    "name": "Recon Camo",
+    "isLiquid": false
+  },
+  "remex_garb": {
+    "name": "Remex Garb",
+    "isLiquid": false
+  },
+  "rinnspeir_mk_i_zealot": {
+    "name": "Rinnspeir Mk. I Zealot",
+    "isLiquid": false
+  },
+  "rpg": {
+    "name": "RPG",
+    "isLiquid": false
+  },
+  "rycker_4_3_f_wasp_nest": {
+    "name": "Rycker 4/3-F Wasp Nest",
+    "isLiquid": false
+  },
+  "salvage": {
+    "name": "Salvage",
+    "isLiquid": false
+  },
+  "sandbag": {
+    "name": "Sandbag",
+    "isLiquid": false
+  },
+  "sapper_gear": {
+    "name": "Sapper Gear",
+    "isLiquid": false
+  },
+  "sc_3_aerial_interceptor_array_parts": {
+    "name": "SC-3 Aerial Interceptor Array Parts",
+    "isLiquid": false
+  },
+  "shatter_missile": {
+    "name": "Shatter Missile",
+    "isLiquid": false
+  },
+  "shrapnel_mortar_shell": {
+    "name": "Shrapnel Mortar Shell",
+    "isLiquid": false
+  },
+  "silverhand_chieftain_mk_vi": {
+    "name": "Silverhand Chieftain - Mk. VI",
+    "isLiquid": false
+  },
+  "silverhand_lordscar_mk_x": {
+    "name": "Silverhand Lordscar - Mk. X",
+    "isLiquid": false
+  },
+  "specialist_s_overcoat": {
+    "name": "Specialist's Overcoat",
+    "isLiquid": false
+  },
+  "steel_construction_materials": {
+    "name": "Steel Construction Materials",
+    "isLiquid": false
+  },
+  "storm_cannon_parts": {
+    "name": "Storm Cannon Parts",
+    "isLiquid": false
+  },
+  "structure_parts": {
+    "name": "Structure Parts",
+    "isLiquid": false
+  },
+  "sulfur": {
+    "name": "Sulfur",
+    "isLiquid": false
+  },
+  "t13_deioneus_rocket_battery": {
+    "name": "T13 “Deioneus” Rocket Battery",
+    "isLiquid": false
+  },
+  "t14_vesta_tankette": {
+    "name": "T14 “Vesta” Tankette",
+    "isLiquid": false
+  },
+  "t20_ixion_tankette": {
+    "name": "T20 “Ixion” Tankette",
+    "isLiquid": false
+  },
+  "t5_percutio": {
+    "name": "T5 “Percutio”",
+    "isLiquid": false
+  },
+  "t8_gemini": {
+    "name": "T8 “Gemini”",
+    "isLiquid": false
+  },
+  "tankman_s_coveralls": {
+    "name": "Tankman's Coveralls",
+    "isLiquid": false
+  },
+  "tempest_cannon_ra_2": {
+    "name": "Tempest Cannon RA-2",
+    "isLiquid": false
+  },
+  "tenta_torpedo": {
+    "name": "Tenta Torpedo",
+    "isLiquid": false
+  },
+  "thermal_shielding": {
+    "name": "Thermal Shielding",
+    "isLiquid": false
+  },
+  "titan": {
+    "name": "Titan",
+    "isLiquid": false
+  },
+  "toxot_902_blind_silver": {
+    "name": "Toxot-902 “Blind Silver”",
+    "isLiquid": false
+  },
+  "tremola_grenade_gpb_1": {
+    "name": "Tremola Grenade GPb-1",
+    "isLiquid": false
+  },
+  "tripod": {
+    "name": "Tripod",
+    "isLiquid": false
+  },
+  "tulka_i1_9_white_raven": {
+    "name": "Tulka I1.9 White Raven",
+    "isLiquid": false
+  },
+  "tulka_p4_welkinrive": {
+    "name": "Tulka P4 Welkinrive",
+    "isLiquid": false
+  },
+  "typhon_ra_xii": {
+    "name": "“Typhon” ra.XII",
+    "isLiquid": false
+  },
+  "underground_fortress_parts": {
+    "name": "Underground Fortress Parts",
+    "isLiquid": false
+  },
+  "unstable_substances": {
+    "name": "Unstable Substances",
+    "isLiquid": false
+  },
+  "uv_24_icarus": {
+    "name": "UV-24 “Icarus”",
+    "isLiquid": false
+  },
+  "uv_5c_odyssey": {
+    "name": "UV-5c “Odyssey”",
+    "isLiquid": false
+  },
+  "v_1_tzykalia": {
+    "name": "V-1 Tzykalia",
+    "isLiquid": false
+  },
+  "v_5b_pegasus": {
+    "name": "V-5b Pegasus",
+    "isLiquid": false
+  },
+  "velian_flak_vest": {
+    "name": "Velian Flak Vest",
+    "isLiquid": false
+  },
+  "war_ensign": {
+    "name": "War Ensign",
+    "isLiquid": false
+  },
+  "warden_aircraft_engine_large": {
+    "name": "Warden Aircraft Engine (Large)",
+    "isLiquid": false
+  },
+  "warden_aircraft_engine_small": {
+    "name": "Warden Aircraft Engine (Small)",
+    "isLiquid": false
+  },
+  "warden_aircraft_mechanical_parts_large": {
+    "name": "Warden Aircraft Mechanical Parts (Large)",
+    "isLiquid": false
+  },
+  "warden_aircraft_mechanical_parts_small": {
+    "name": "Warden Aircraft Mechanical Parts (Small)",
     "isLiquid": false
   },
   "water": {
     "name": "Water",
-    "isLiquid": true
+    "isLiquid": false
   },
-  "diesel": {
-    "name": "Diesel",
-    "isLiquid": true
-  },
-  "facilitymaterials3": {
-    "name": "Steel Construction Materials",
+  "weather_station_parts": {
+    "name": "Weather Station Parts",
     "isLiquid": false
   }
 }

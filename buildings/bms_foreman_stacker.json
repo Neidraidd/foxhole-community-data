@@ -1,19 +1,16 @@
 {
   "key": "bms_foreman_stacker",
   "name": "BMS Foreman Stacker",
-  "power": -0.5,
+  "power": null,
   "cost": [
     {
-      "resourceKey": "facilitymaterials2",
+      "resourceKey": "processed_construction_materials",
       "quantity": 10
     }
   ],
   "maxHealth": 1000,
   "repairCost": 100,
-  "footprint": {
-    "width": 1495,
-    "height": 224
-  },
+  "footprint": null,
   "production": [],
-  "source": "foxhole-facility-planner"
+  "source": "wiki"
 }

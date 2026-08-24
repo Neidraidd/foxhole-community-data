@@ -1,24 +1,21 @@
 {
   "key": "metalworks_factory",
   "name": "Metalworks Factory",
-  "power": -5,
+  "power": null,
   "cost": [
     {
-      "resourceKey": "facilitymaterials1",
+      "resourceKey": "construction_materials",
       "quantity": 125
     }
   ],
   "maxHealth": 3000,
   "repairCost": 150,
-  "footprint": {
-    "width": 543,
-    "height": 639
-  },
+  "footprint": null,
   "production": [
     {
       "input": [
         {
-          "resourceKey": "facilitymaterials1",
+          "resourceKey": "construction_materials",
           "quantity": 3
         },
         {
@@ -28,29 +25,261 @@
       ],
       "output": [
         {
-          "resourceKey": "facilitymaterials2",
+          "resourceKey": "processed_construction_materials",
           "quantity": 1
         }
       ],
       "time": 60,
-      "power": null
+      "power": 5
     },
     {
       "input": [
         {
-          "resourceKey": "facilitymaterials2",
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "components",
+          "quantity": 55
+        },
+        {
+          "resourceKey": "heavy_oil",
+          "quantity": 6
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 3
+        }
+      ],
+      "time": 60,
+      "power": 8
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "sulfur",
+          "quantity": 20
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 1
+        }
+      ],
+      "time": 120,
+      "power": 5
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "metal_beam",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "heavy_oil",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 1
+        }
+      ],
+      "time": 90,
+      "power": 8
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "damaged_components",
+          "quantity": 75
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "components",
+          "quantity": 5
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "heavy_oil",
+          "quantity": 66
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 1
+        }
+      ],
+      "time": 120,
+      "power": 5
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
           "quantity": 3
         }
       ],
       "output": [
         {
-          "resourceKey": "pipematerials",
+          "resourceKey": "pipe",
           "quantity": 1
         }
       ],
       "time": 120,
-      "power": null
+      "power": 5
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "coke",
+          "quantity": 200
+        },
+        {
+          "resourceKey": "sulfur",
+          "quantity": 65
+        },
+        {
+          "resourceKey": "heavy_oil",
+          "quantity": 35
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 1
+        }
+      ],
+      "time": 90,
+      "power": 9
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 9
+        },
+        {
+          "resourceKey": "coke",
+          "quantity": 375
+        },
+        {
+          "resourceKey": "enriched_oil",
+          "quantity": 90
+        },
+        {
+          "resourceKey": "water",
+          "quantity": 100
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 3
+        }
+      ],
+      "time": 90,
+      "power": 12
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "rare_metal",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "rare_materials",
+          "quantity": 1
+        }
+      ],
+      "time": 180,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "rare_metal",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "coke",
+          "quantity": 60
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "rare_alloys",
+          "quantity": 1
+        }
+      ],
+      "time": 180,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "coke",
+          "quantity": 245
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "assembly_materials_v",
+          "quantity": 1
+        }
+      ],
+      "time": 120,
+      "power": 8
     }
   ],
-  "source": "foxhole-facility-planner"
+  "source": "wiki"
 }

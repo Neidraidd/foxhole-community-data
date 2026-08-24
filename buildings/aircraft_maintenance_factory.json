@@ -1,0 +1,337 @@
+{
+  "key": "aircraft_maintenance_factory",
+  "name": "Aircraft Maintenance Factory",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "processed_construction_materials",
+      "quantity": 250
+    }
+  ],
+  "maxHealth": 3000,
+  "repairCost": 150,
+  "footprint": null,
+  "production": [
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 35
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "warden_aircraft_mechanical_parts_small",
+          "quantity": 1
+        }
+      ],
+      "time": 1200,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 35
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "colonial_aircraft_mechanical_parts_small",
+          "quantity": 1
+        }
+      ],
+      "time": 1200,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 95
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "warden_aircraft_engine_small",
+          "quantity": 1
+        }
+      ],
+      "time": 1200,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 95
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "colonial_aircraft_engine_small",
+          "quantity": 1
+        }
+      ],
+      "time": 1200,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "warden_aircraft_mechanical_parts_large",
+          "quantity": 1
+        }
+      ],
+      "time": 1200,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "colonial_aircraft_mechanical_parts_large",
+          "quantity": 1
+        }
+      ],
+      "time": 1200,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "warden_aircraft_engine_large",
+          "quantity": 1
+        }
+      ],
+      "time": 1200,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "colonial_aircraft_engine_large",
+          "quantity": 1
+        }
+      ],
+      "time": 1200,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "damaged_colonial_aircraft_mechanical_parts_small",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "colonial_aircraft_mechanical_parts_small",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "damaged_warden_aircraft_mechanical_parts_small",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "warden_aircraft_mechanical_parts_small",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "damaged_colonial_aircraft_engine_small",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "colonial_aircraft_engine_small",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "damaged_colonial_aircraft_mechanical_parts_large",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "colonial_aircraft_mechanical_parts_large",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "damaged_warden_aircraft_engine_small",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "warden_aircraft_engine_small",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "damaged_warden_aircraft_mechanical_parts_large",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "warden_aircraft_mechanical_parts_large",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "damaged_colonial_aircraft_engine_large",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "colonial_aircraft_engine_large",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "damaged_warden_aircraft_engine_large",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "warden_aircraft_engine_large",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 4
+    }
+  ],
+  "source": "wiki"
+}

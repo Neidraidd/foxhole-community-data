@@ -1,0 +1,41 @@
+{
+  "key": "rocket_site",
+  "name": "A0E-9 Rocket Platform",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "rare_alloys",
+      "quantity": 100
+    }
+  ],
+  "maxHealth": 5000,
+  "repairCost": 500,
+  "footprint": null,
+  "production": [
+    {
+      "input": [
+        {
+          "resourceKey": "a0e_9_rocket_warhead",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "a0e_9_rocket_body",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "a0e_9_rocket_booster",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "a0e_9_rocket",
+          "quantity": 1
+        }
+      ],
+      "time": 0,
+      "power": null
+    }
+  ],
+  "source": "wiki"
+}

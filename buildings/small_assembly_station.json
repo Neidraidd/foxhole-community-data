@@ -1,0 +1,1817 @@
+{
+  "key": "small_assembly_station",
+  "name": "Small Assembly Station",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "construction_materials",
+      "quantity": 75
+    }
+  ],
+  "maxHealth": 3600,
+  "repairCost": 150,
+  "footprint": null,
+  "production": [
+    {
+      "input": [
+        {
+          "resourceKey": "assembly_materials_v",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "rare_alloys",
+          "quantity": 20
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "naval_turbine_components",
+          "quantity": 1
+        }
+      ],
+      "time": 43200,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "basic_materials",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "material_pallet",
+          "quantity": 1
+        }
+      ],
+      "time": 15,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "naval_shell_plating",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "uv_5c_odyssey",
+          "quantity": 1
+        }
+      ],
+      "time": 180,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "drummond_loscann_55c",
+          "quantity": 1
+        }
+      ],
+      "time": 180,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "drummond_spitfire_100d",
+          "quantity": 1
+        }
+      ],
+      "time": 180,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "uv_24_icarus",
+          "quantity": 1
+        }
+      ],
+      "time": 180,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "00ms_stinger",
+          "quantity": 1
+        }
+      ],
+      "time": 180,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "o_brien_v_121_highlander",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "r_5b_sisyphus_hauler",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "r_9_speartip_escort",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "dunne_leatherback_2a",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "dunne_landrunner_12c",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "o_brien_v_130_wild_jack",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "t5_percutio",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "t8_gemini",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "t20_ixion_tankette",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "o_brien_v_101_freeman",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "r_12b_salva_flame_truck",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "dunne_dousing_engine_3r",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 30
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 20
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "duncan_s_coin_14_5mm",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 30
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 20
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "ga6_cestus",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 35
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "bms_stowheel",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 35
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "bms_tinderbox",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 35
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "bms_railtruck",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 35
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "bms_linerunner",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 125
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 20
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "bms_mineseeker",
+          "quantity": 1
+        }
+      ],
+      "time": 900,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "devitt_caine_mk_iv_mmr",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "hh_b_hoplite",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 8
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "silverhand_chieftain_mk_vi",
+          "quantity": 1
+        }
+      ],
+      "time": 420,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "h_8_kranesca",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "hh_d_peltast",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "niska_mk_ii_blinder",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "gallagher_highwayman_mk_iii",
+          "quantity": 1
+        }
+      ],
+      "time": 420,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "ab_11_doru",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "king_gallant_mk_ii",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "balfour_rampart_68mm",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "40_45_smelter",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "niska_mk_iii_scar_twin",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 8
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "h_10_pelekys",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 8
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "devitt_ironhide_mk_iv",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 8
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "h_19_vulcan",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "bms_fabricator",
+          "quantity": 1
+        }
+      ],
+      "time": 900,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "o_brien_v_113_gravekeeper",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 8
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "niska_rycker_mk_ix_skycaller",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "gallagher_outlaw_mk_ii",
+          "quantity": 1
+        }
+      ],
+      "time": 420,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "t14_vesta_tankette",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "86k_c_ranseur",
+          "quantity": 1
+        }
+      ],
+      "time": 420,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "noble_firebrand_mk_xvii",
+          "quantity": 1
+        }
+      ],
+      "time": 420,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 12
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 8
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "85k_a_spatha",
+          "quantity": 1
+        }
+      ],
+      "time": 420,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "hc_7_ballista",
+          "quantity": 1
+        }
+      ],
+      "time": 180,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "t13_deioneus_rocket_battery",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "rycker_4_3_f_wasp_nest",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "dae_3b_2_hades_net",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 30
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 20
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "dae_5b_zeal",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 30
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 20
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "leary_aa_70_bolas",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 35
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 8
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "o_brien_v_200_squire",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 40
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "au_a150_taurine_rigger",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 40
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "cnute_cliffwrest",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 50
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 40
+        },
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "structure_parts",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 50
+        },
+        {
+          "resourceKey": "rare_alloys",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "sc_3_aerial_interceptor_array_parts",
+          "quantity": 1
+        }
+      ],
+      "time": 1500,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 50
+        },
+        {
+          "resourceKey": "rare_alloys",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "intelligence_center_parts",
+          "quantity": 1
+        }
+      ],
+      "time": 1500,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 60
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "rare_alloys",
+          "quantity": 4
+        },
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 4
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "naval_hull_segments",
+          "quantity": 1
+        }
+      ],
+      "time": 1500,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 60
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "gallagher_thornfall_mk_vi",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 70
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 8
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "r_17_retiarius_skirmisher",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 90
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "bms_scrap_hauler",
+          "quantity": 1
+        }
+      ],
+      "time": 900,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 135
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "huber_starbreaker_94_5mm",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 135
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "dae_2a_1_ruptura",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 150
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 150
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 150
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "weather_station_parts",
+          "quantity": 1
+        }
+      ],
+      "time": 1500,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 200
+        },
+        {
+          "resourceKey": "rare_alloys",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 35
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "underground_fortress_parts",
+          "quantity": 1
+        }
+      ],
+      "time": 1500,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 250
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 225
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 225
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "construction_parts",
+          "quantity": 1
+        }
+      ],
+      "time": 300,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 300
+        },
+        {
+          "resourceKey": "rare_alloys",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 45
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "storm_cannon_parts",
+          "quantity": 1
+        }
+      ],
+      "time": 1500,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "rare_alloys",
+          "quantity": 75
+        },
+        {
+          "resourceKey": "unstable_substances",
+          "quantity": 165
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 45
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "a0e_9_rocket_warhead",
+          "quantity": 1
+        }
+      ],
+      "time": 86400,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "king_jester_mk_i_1",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "85v_g_talos",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "40_250_alekto_heavy_cannon",
+          "quantity": 1
+        }
+      ],
+      "time": 420,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "945g_stygian_bolt",
+          "quantity": 1
+        }
+      ],
+      "time": 420,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "balfour_stockade_75mm",
+          "quantity": 1
+        }
+      ],
+      "time": 420,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 25
+        },
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "silverhand_lordscar_mk_x",
+          "quantity": 1
+        }
+      ],
+      "time": 600,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 75
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 65
+        },
+        {
+          "resourceKey": "rare_alloys",
+          "quantity": 125
+        },
+        {
+          "resourceKey": "assembly_materials_v",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "a0e_9_rocket_body",
+          "quantity": 1
+        }
+      ],
+      "time": 86400,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 75
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 55
+        },
+        {
+          "resourceKey": "rare_alloys",
+          "quantity": 150
+        },
+        {
+          "resourceKey": "assembly_materials_v",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "a0e_9_rocket_booster",
+          "quantity": 1
+        }
+      ],
+      "time": 86400,
+      "power": 2
+    }
+  ],
+  "source": "wiki"
+}

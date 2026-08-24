@@ -1,0 +1,16 @@
+{
+  "key": "liquid_silo",
+  "name": "Liquid Silo",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "pipe",
+      "quantity": 5
+    }
+  ],
+  "maxHealth": 900,
+  "repairCost": 100,
+  "footprint": null,
+  "production": [],
+  "source": "wiki"
+}

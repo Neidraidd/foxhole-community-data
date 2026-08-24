@@ -147,50 +147,64 @@ of its own.
 
 Real cost/power/production stats for Foxhole's free-placement Facility
 construction buildings (Oil Refinery, Assembly Stations, Materials/
-Metalworks/Ammunition Factory, power infrastructure, pipes, storage) -
+Metalworks/Ammunition Factory, Infantry Kit Factory, Dry Dock, Aircraft
+Maintenance Factory, Rocket Site, power infrastructure, pipes, storage) -
 the buildings a player actually lays out with a hammer. One JSON file per
 building in [`buildings/`](./buildings), validated against
 [`buildings-schema.json`](./buildings-schema.json), same shape/spirit as
 `items/` above. [`resources.json`](./resources.json) is the shared lookup
 every building's `cost`/`production` entries reference by `resourceKey`.
 
-Town-tier structures (MPF, Garage, Shipyard, Construction Yard, Infantry
-Kit Factory, Rocket Site) are deliberately NOT covered here - they're
-built through a completely different in-game mechanic (regional Town
-upgrades) with no player-chosen footprint at all, so there's no real
-per-building stat sheet to track for them the way there is for a
-construction-placed building.
+The building *list* itself is sourced from the wiki too (`structures`
+Cargo table, `facility` field IN a fixed set of real placeable
+categories - see `scripts/fetch-building-stats.js`), not hand-picked -
+a building the wiki adds under one of those categories in the future
+gets picked up automatically next time the script runs. What's
+deliberately NOT covered: the handful of Town-tier structures (MPF,
+Garage, Shipyard, Construction Yard, Seaport, Storage Depot) built
+through a completely different in-game mechanic (regional Town
+upgrades, no player-chosen footprint or per-building stat sheet at all -
+confirmed by their own wiki entries carrying only a generic, identical
+"Basic Materials ×400" Town-upgrade cost, not a real distinct one), and
+resource-harvesting/rail-track structures (Oil Well, Stationary
+Harvesters, Water Pump, rail track pieces - out of this repo's
+Facility-construction scope).
 
 ```json
 {
   "key": "oil_refinery",
   "name": "Oil Refinery",
-  "power": -1,
-  "cost": [{ "resourceKey": "facilitymaterials1", "quantity": 50 }],
+  "power": null,
+  "cost": [{ "resourceKey": "construction_materials", "quantity": 50 }],
   "maxHealth": 3000,
   "repairCost": 150,
-  "footprint": { "width": 220, "height": 553 },
+  "footprint": null,
   "production": [
     {
-      "input": [{ "resourceKey": "oil", "quantity": 150 }],
-      "output": [{ "resourceKey": "petrol", "quantity": 150 }],
-      "time": 150,
-      "power": null
+      "input": [{ "resourceKey": "oil", "quantity": 40 }, { "resourceKey": "water", "quantity": 10 }],
+      "output": [{ "resourceKey": "petrol", "quantity": 50 }],
+      "time": 50,
+      "power": 1
     }
   ],
-  "source": "foxhole-facility-planner"
+  "source": "wiki"
 }
 ```
 
-Every file here was seeded in one pass from
-[brandon-ray/foxhole-facility-planner](https://github.com/brandon-ray/foxhole-facility-planner)
-(MIT licensed - see that repo's own LICENSE), via
-`scripts/fetch-facility-construction-data.js` - real per-building stats
-compiled from the game itself, not fabricated. `source: "foxhole-facility-planner"`
-marks a file as still that original import; change it to `"wiki"` or
-`"game-data"` once a fix has been personally verified against
-[foxhole.wiki.gg](https://foxhole.wiki.gg) or the live in-game build
-menu, same honesty convention `items/` already uses.
+(Oil Refinery has 4 real recipes in practice - Petrol from Oil+Water,
+Petrol from Oil alone, Heavy Oil from Oil, and Enriched Oil from Sulfur+
+Heavy Oil - shortened above for the example.) A building's own top-level
+`power` is usually `null` - the real mechanic is almost always per-recipe
+(each `production[]` entry's own `power`, drawn while that recipe runs),
+not one flat resting number.
+
+Sourced from [foxhole.wiki.gg](https://foxhole.wiki.gg)'s Cargo API
+(`structures` + `Production` tables) via `scripts/fetch-building-stats.js`
+- re-runnable any time the wiki updates, same trust level as every other
+`source: "wiki"` entry in `items/`. (The very first version of this
+folder was seeded from a third-party repo before this wiki source was
+found - see `scripts/fetch-facility-construction-data.js`'s own header
+for that history; every file now says `source: "wiki"`.)
 
 ## Contributing
 

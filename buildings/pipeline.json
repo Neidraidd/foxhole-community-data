@@ -4,16 +4,13 @@
   "power": null,
   "cost": [
     {
-      "resourceKey": "pipematerials",
+      "resourceKey": "pipe",
       "quantity": 1
     }
   ],
   "maxHealth": 350,
   "repairCost": 15,
-  "footprint": {
-    "width": 43,
-    "height": 43
-  },
+  "footprint": null,
   "production": [],
-  "source": "foxhole-facility-planner"
+  "source": "wiki"
 }

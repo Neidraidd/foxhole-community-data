@@ -1,0 +1,16 @@
+{
+  "key": "crate_transfer_station",
+  "name": "Crate Transfer Station",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "construction_materials",
+      "quantity": 35
+    }
+  ],
+  "maxHealth": 2200,
+  "repairCost": 100,
+  "footprint": null,
+  "production": [],
+  "source": "wiki"
+}

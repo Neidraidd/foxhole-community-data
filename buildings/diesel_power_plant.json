@@ -1,20 +1,33 @@
 {
   "key": "diesel_power_plant",
   "name": "Diesel Power Plant",
-  "power": 5,
+  "power": null,
   "cost": [
     {
-      "resourceKey": "cloth",
+      "resourceKey": "basic_materials",
       "quantity": 150
     }
   ],
   "maxHealth": 1500,
   "repairCost": 100,
-  "footprint": {
-    "width": 422,
-    "height": 405
-  },
+  "footprint": null,
   "production": [
+    {
+      "input": [
+        {
+          "resourceKey": "coal",
+          "quantity": 60
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "facility_power",
+          "quantity": 5
+        }
+      ],
+      "time": 90,
+      "power": null
+    },
     {
       "input": [
         {
@@ -22,10 +35,31 @@
           "quantity": 25
         }
       ],
-      "output": [],
+      "output": [
+        {
+          "resourceKey": "facility_power",
+          "quantity": 5
+        }
+      ],
       "time": 45,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "petrol",
+          "quantity": 50
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "facility_power",
+          "quantity": 12
+        }
+      ],
+      "time": 90,
       "power": null
     }
   ],
-  "source": "foxhole-facility-planner"
+  "source": "wiki"
 }

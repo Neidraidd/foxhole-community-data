@@ -4,16 +4,13 @@
   "power": null,
   "cost": [
     {
-      "resourceKey": "facilitymaterials1",
+      "resourceKey": "construction_materials",
       "quantity": 35
     }
   ],
   "maxHealth": 2200,
   "repairCost": 100,
-  "footprint": {
-    "width": 345,
-    "height": 654
-  },
+  "footprint": null,
   "production": [],
-  "source": "foxhole-facility-planner"
+  "source": "wiki"
 }

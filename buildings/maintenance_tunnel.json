@@ -1,0 +1,16 @@
+{
+  "key": "maintenance_tunnel",
+  "name": "Maintenance Tunnel",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "basic_materials",
+      "quantity": 50
+    }
+  ],
+  "maxHealth": 3000,
+  "repairCost": 100,
+  "footprint": null,
+  "production": [],
+  "source": "wiki"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "provisional_road",
+  "name": "Provisional Road",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "gravel",
+      "quantity": 150
+    }
+  ],
+  "maxHealth": 750,
+  "repairCost": 50,
+  "footprint": null,
+  "production": [],
+  "source": "wiki"
+}

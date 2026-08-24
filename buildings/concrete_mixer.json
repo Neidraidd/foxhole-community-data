@@ -1,0 +1,60 @@
+{
+  "key": "concrete_mixer",
+  "name": "Concrete Mixer",
+  "power": null,
+  "cost": [],
+  "maxHealth": 1200,
+  "repairCost": 75,
+  "footprint": null,
+  "production": [
+    {
+      "input": [
+        {
+          "resourceKey": "coal",
+          "quantity": 100
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "gravel",
+          "quantity": 20
+        }
+      ],
+      "time": 40,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "components",
+          "quantity": 20
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "concrete_materials",
+          "quantity": 1
+        }
+      ],
+      "time": 20,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "salvage",
+          "quantity": 120
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "gravel",
+          "quantity": 20
+        }
+      ],
+      "time": 90,
+      "power": null
+    }
+  ],
+  "source": "wiki"
+}

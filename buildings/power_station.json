@@ -1,31 +1,17 @@
 {
   "key": "power_station",
   "name": "Power Station",
-  "power": 15,
+  "power": null,
   "cost": [
     {
-      "resourceKey": "facilitymaterials2",
+      "resourceKey": "processed_construction_materials",
       "quantity": 25
     }
   ],
   "maxHealth": 2400,
   "repairCost": 100,
-  "footprint": {
-    "width": 748,
-    "height": 719
-  },
+  "footprint": null,
   "production": [
-    {
-      "input": [
-        {
-          "resourceKey": "oil",
-          "quantity": 50
-        }
-      ],
-      "output": [],
-      "time": 90,
-      "power": 10
-    },
     {
       "input": [
         {
@@ -37,10 +23,75 @@
           "quantity": 1
         }
       ],
-      "output": [],
+      "output": [
+        {
+          "resourceKey": "facility_power",
+          "quantity": 10
+        }
+      ],
       "time": 90,
-      "power": 10
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "coke",
+          "quantity": 30
+        },
+        {
+          "resourceKey": "water",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "facility_power",
+          "quantity": 16
+        },
+        {
+          "resourceKey": "sulfur",
+          "quantity": 5
+        }
+      ],
+      "time": 120,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "heavy_oil",
+          "quantity": 50
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "facility_power",
+          "quantity": 16
+        },
+        {
+          "resourceKey": "sulfur",
+          "quantity": 5
+        }
+      ],
+      "time": 120,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "oil",
+          "quantity": 50
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "facility_power",
+          "quantity": 10
+        }
+      ],
+      "time": 90,
+      "power": null
     }
   ],
-  "source": "foxhole-facility-planner"
+  "source": "wiki"
 }

@@ -1,52 +1,189 @@
 {
   "key": "materials_factory",
   "name": "Materials Factory",
-  "power": -2,
+  "power": null,
   "cost": [
     {
-      "resourceKey": "cloth",
+      "resourceKey": "basic_materials",
       "quantity": 200
     }
   ],
   "maxHealth": 3000,
   "repairCost": 150,
-  "footprint": {
-    "width": 381,
-    "height": 675
-  },
+  "footprint": null,
   "production": [
     {
       "input": [
         {
-          "resourceKey": "metal",
+          "resourceKey": "salvage",
           "quantity": 10
         }
       ],
       "output": [
         {
-          "resourceKey": "facilitymaterials1",
+          "resourceKey": "construction_materials",
           "quantity": 1
         }
       ],
       "time": 25,
-      "power": null
+      "power": 2
     },
     {
       "input": [
         {
-          "resourceKey": "metal",
-          "quantity": 100
+          "resourceKey": "salvage",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "coke",
+          "quantity": 25
         }
       ],
       "output": [
         {
-          "resourceKey": "maintenancesupplies",
-          "quantity": 20
+          "resourceKey": "construction_materials",
+          "quantity": 3
         }
       ],
       "time": 25,
-      "power": -3
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "salvage",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "coke",
+          "quantity": 75
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 1
+        }
+      ],
+      "time": 60,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "salvage",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "petrol",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "salvage",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "petrol",
+          "quantity": 50
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 1
+        }
+      ],
+      "time": 60,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "salvage",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "sandbag",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "salvage",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "barbed_wire",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "salvage",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "metal_beam",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "salvage",
+          "quantity": 150
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "maintenance_supplies",
+          "quantity": 20
+        }
+      ],
+      "time": 40,
+      "power": 3
     }
   ],
-  "source": "foxhole-facility-planner"
+  "source": "wiki"
 }

@@ -4,16 +4,13 @@
   "power": null,
   "cost": [
     {
-      "resourceKey": "cloth",
+      "resourceKey": "basic_materials",
       "quantity": 20
     }
   ],
   "maxHealth": 250,
   "repairCost": 5,
-  "footprint": {
-    "width": 40,
-    "height": 14
-  },
+  "footprint": null,
   "production": [],
-  "source": "foxhole-facility-planner"
+  "source": "wiki"
 }

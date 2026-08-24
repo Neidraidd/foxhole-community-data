@@ -1,19 +1,16 @@
 {
   "key": "coal_refinery",
   "name": "Coal Refinery",
-  "power": -3,
+  "power": null,
   "cost": [
     {
-      "resourceKey": "facilitymaterials1",
+      "resourceKey": "construction_materials",
       "quantity": 50
     }
   ],
   "maxHealth": 3000,
   "repairCost": 150,
-  "footprint": {
-    "width": 279,
-    "height": 611
-  },
+  "footprint": null,
   "production": [
     {
       "input": [
@@ -24,13 +21,113 @@
       ],
       "output": [
         {
-          "resourceKey": "facilitycoal1",
+          "resourceKey": "coke",
+          "quantity": 165
+        },
+        {
+          "resourceKey": "sulfur",
+          "quantity": 15
+        }
+      ],
+      "time": 270,
+      "power": 3
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "coal",
+          "quantity": 200
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "coke",
           "quantity": 180
         }
       ],
       "time": 270,
-      "power": null
+      "power": 3
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "coal",
+          "quantity": 300
+        },
+        {
+          "resourceKey": "water",
+          "quantity": 50
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "concrete_materials",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "sulfur",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "oil",
+          "quantity": 50
+        }
+      ],
+      "time": 270,
+      "power": 6
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "coal",
+          "quantity": 300
+        },
+        {
+          "resourceKey": "water",
+          "quantity": 100
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "coke",
+          "quantity": 260
+        },
+        {
+          "resourceKey": "heavy_oil",
+          "quantity": 60
+        }
+      ],
+      "time": 405,
+      "power": 6
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "coal",
+          "quantity": 300
+        },
+        {
+          "resourceKey": "water",
+          "quantity": 100
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "concrete_materials",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "sulfur",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "oil",
+          "quantity": 100
+        }
+      ],
+      "time": 270,
+      "power": 6
     }
   ],
-  "source": "foxhole-facility-planner"
+  "source": "wiki"
 }

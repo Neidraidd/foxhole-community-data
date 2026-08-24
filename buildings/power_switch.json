@@ -1,0 +1,16 @@
+{
+  "key": "power_switch",
+  "name": "Power Switch",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "construction_materials",
+      "quantity": 25
+    }
+  ],
+  "maxHealth": 500,
+  "repairCost": 5,
+  "footprint": null,
+  "production": [],
+  "source": "wiki"
+}

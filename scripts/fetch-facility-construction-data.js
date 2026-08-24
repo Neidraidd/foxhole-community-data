@@ -1,23 +1,27 @@
-// One-time seed: real stats for Foxhole's free-placement Facility
-// construction buildings (Oil Refinery, Assembly Stations, Materials/
-// Metalworks/Ammunition Factory, power infrastructure, pipes, storage) -
-// the buildings a player actually lays out with a hammer, as opposed to
-// Town-tier structures (MPF/Garage/Shipyard/Construction Yard/Infantry
-// Kit Factory/Rocket Site), which are built through a completely
-// different in-game mechanic (regional Town upgrades, no player-chosen
-// footprint at all) and aren't part of this repo's scope.
+// SUPERSEDED (2026-08-25) by scripts/fetch-building-stats.js - the wiki's
+// own Cargo API turned out to have this same data (real cost/power/
+// production), richer and more complete than this one-time third-party
+// import, and it's the same canonical source every other fetch-*.js
+// script here already trusts. Use that script for any refresh; this one
+// is kept only for historical provenance (it's what originally seeded
+// buildings/*.json before the wiki-sourced data replaced it) and in case
+// that upstream repo's own data ever needs re-diffing for some reason.
+//
+// Original one-time seed: real stats for Foxhole's free-placement
+// Facility construction buildings (Oil Refinery, Assembly Stations,
+// Materials/Metalworks/Ammunition Factory, power infrastructure, pipes,
+// storage) - the buildings a player actually lays out with a hammer, as
+// opposed to Town-tier structures (MPF/Garage/Shipyard/Construction
+// Yard/Rocket Site), which are built through a completely different
+// in-game mechanic (regional Town upgrades, no player-chosen footprint
+// at all) and aren't part of this repo's scope.
 //
 // Source: github.com/brandon-ray/foxhole-facility-planner (MIT licensed),
 // public/games/foxhole/data.js - real per-building stats compiled from
-// the game itself. This script is what did the ONE-TIME import into
-// buildings/*.json + resources.json; it already ran once (that's where
-// the files in this repo came from) - re-running it would overwrite any
-// hand-verified corrections already made there, so don't run it again
-// casually. It's kept here for provenance and in case that upstream
-// source ever needs re-diffing against a future update.
+// the game itself.
 //
-// Not part of any build - run manually if ever needed:
-//   node scripts/fetch-facility-construction-data.js
+// Not part of any build - superseded, don't run this one:
+//   node scripts/fetch-building-stats.js
 const fs = require('fs');
 const path = require('path');
 

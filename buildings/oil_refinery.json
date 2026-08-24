@@ -1,36 +1,89 @@
 {
   "key": "oil_refinery",
   "name": "Oil Refinery",
-  "power": -1,
+  "power": null,
   "cost": [
     {
-      "resourceKey": "facilitymaterials1",
+      "resourceKey": "construction_materials",
       "quantity": 50
     }
   ],
   "maxHealth": 3000,
   "repairCost": 150,
-  "footprint": {
-    "width": 220,
-    "height": 553
-  },
+  "footprint": null,
   "production": [
     {
       "input": [
         {
           "resourceKey": "oil",
-          "quantity": 150
+          "quantity": 40
+        },
+        {
+          "resourceKey": "water",
+          "quantity": 10
         }
       ],
       "output": [
         {
           "resourceKey": "petrol",
-          "quantity": 150
+          "quantity": 50
         }
       ],
-      "time": 150,
-      "power": null
+      "time": 50,
+      "power": 1
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "oil",
+          "quantity": 50
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "heavy_oil",
+          "quantity": 30
+        }
+      ],
+      "time": 55,
+      "power": 1.5
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "oil",
+          "quantity": 50
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "petrol",
+          "quantity": 50
+        }
+      ],
+      "time": 50,
+      "power": 1
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "sulfur",
+          "quantity": 60
+        },
+        {
+          "resourceKey": "heavy_oil",
+          "quantity": 30
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "enriched_oil",
+          "quantity": 30
+        }
+      ],
+      "time": 200,
+      "power": 6
     }
   ],
-  "source": "foxhole-facility-planner"
+  "source": "wiki"
 }
