@@ -13,22 +13,6 @@
     {
       "input": [
         {
-          "resourceKey": "coal",
-          "quantity": 100
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "gravel",
-          "quantity": 20
-        }
-      ],
-      "time": 40,
-      "power": null
-    },
-    {
-      "input": [
-        {
           "resourceKey": "components",
           "quantity": 20
         }
@@ -40,6 +24,22 @@
         }
       ],
       "time": 20,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "coal",
+          "quantity": 100
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "gravel",
+          "quantity": 20
+        }
+      ],
+      "time": 40,
       "power": null
     },
     {

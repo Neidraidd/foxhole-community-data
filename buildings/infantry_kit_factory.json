@@ -16,37 +16,37 @@
       "input": [
         {
           "resourceKey": "construction_materials",
-          "quantity": 5
-        },
-        {
-          "resourceKey": "flame_ammo",
-          "quantity": 1
+          "quantity": 110
         }
       ],
       "output": [
         {
-          "resourceKey": "incendiary_mortar_shell",
-          "quantity": 1
+          "resourceKey": "14_5mm",
+          "quantity": 10
         }
       ],
-      "time": 75,
-      "power": 2
+      "time": 9000,
+      "power": 12
     },
     {
       "input": [
         {
-          "resourceKey": "construction_materials",
-          "quantity": 20
+          "resourceKey": "processed_construction_materials",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 5
         }
       ],
       "output": [
         {
-          "resourceKey": "paratrooper_s_ruck",
+          "resourceKey": "228_satterley_heavy_storm_rifle",
           "quantity": 1
         }
       ],
-      "time": 60,
-      "power": 2
+      "time": 75,
+      "power": 4
     },
     {
       "input": [
@@ -72,41 +72,61 @@
       "input": [
         {
           "resourceKey": "construction_materials",
-          "quantity": 50
+          "quantity": 175
         },
         {
-          "resourceKey": "processed_construction_materials",
-          "quantity": 40
+          "resourceKey": "explosive_powder",
+          "quantity": 1320
         }
       ],
       "output": [
         {
-          "resourceKey": "clancy_raca_m4",
-          "quantity": 1
+          "resourceKey": "40mm",
+          "quantity": 10
         }
       ],
-      "time": 100,
-      "power": 2
+      "time": 18000,
+      "power": 24
     },
     {
       "input": [
         {
           "resourceKey": "construction_materials",
-          "quantity": 50
+          "quantity": 130
         },
         {
-          "resourceKey": "processed_construction_materials",
-          "quantity": 40
+          "resourceKey": "explosive_powder",
+          "quantity": 1320
         }
       ],
       "output": [
         {
-          "resourceKey": "krr3_792_auger",
-          "quantity": 1
+          "resourceKey": "68mm",
+          "quantity": 10
         }
       ],
-      "time": 100,
-      "power": 2
+      "time": 18000,
+      "power": 24
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "explosive_powder",
+          "quantity": 550
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 55
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "anti_tank_sticky_bomb",
+          "quantity": 10
+        }
+      ],
+      "time": 6900,
+      "power": 12
     },
     {
       "input": [
@@ -116,12 +136,12 @@
         },
         {
           "resourceKey": "explosive_powder",
-          "quantity": 495
+          "quantity": 825
         }
       ],
       "output": [
         {
-          "resourceKey": "rpg",
+          "resourceKey": "ap_rpg",
           "quantity": 10
         }
       ],
@@ -151,42 +171,34 @@
     {
       "input": [
         {
-          "resourceKey": "construction_materials",
-          "quantity": 65
-        },
-        {
-          "resourceKey": "explosive_powder",
-          "quantity": 825
+          "resourceKey": "processed_construction_materials",
+          "quantity": 10
         }
       ],
       "output": [
         {
-          "resourceKey": "ap_rpg",
-          "quantity": 10
+          "resourceKey": "auster_s_harness",
+          "quantity": 1
         }
       ],
-      "time": 9000,
-      "power": 24
+      "time": 120,
+      "power": 4
     },
     {
       "input": [
         {
-          "resourceKey": "construction_materials",
-          "quantity": 80
-        },
-        {
-          "resourceKey": "explosive_powder",
-          "quantity": 550
+          "resourceKey": "rare_materials",
+          "quantity": 2
         }
       ],
       "output": [
         {
-          "resourceKey": "tremola_grenade_gpb_1",
-          "quantity": 10
+          "resourceKey": "aviator_s_raiment",
+          "quantity": 1
         }
       ],
-      "time": 7200,
-      "power": 24
+      "time": 120,
+      "power": 4
     },
     {
       "input": [
@@ -211,6 +223,170 @@
     {
       "input": [
         {
+          "resourceKey": "explosive_powder",
+          "quantity": 440
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 110
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "bf5_white_ash_flask_grenade",
+          "quantity": 10
+        }
+      ],
+      "time": 6900,
+      "power": 12
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "booker_greyhound_model_910",
+          "quantity": 1
+        }
+      ],
+      "time": 75,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 110
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "caoivish_parka",
+          "quantity": 10
+        }
+      ],
+      "time": 8100,
+      "power": 12
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 50
+        },
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 40
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "clancy_raca_m4",
+          "quantity": 1
+        }
+      ],
+      "time": 100,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "cloudrunner_s_vesture",
+          "quantity": 1
+        }
+      ],
+      "time": 120,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "dawn_ve_ii",
+          "quantity": 1
+        }
+      ],
+      "time": 75,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 110
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "fabri_rucksack",
+          "quantity": 10
+        }
+      ],
+      "time": 8100,
+      "power": 12
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "explosive_powder",
+          "quantity": 80
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 65
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "flare_mortar_shell",
+          "quantity": 10
+        }
+      ],
+      "time": 9000,
+      "power": 12
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 110
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "gentleman_s_peacoat",
+          "quantity": 10
+        }
+      ],
+      "time": 8100,
+      "power": 12
+    },
+    {
+      "input": [
+        {
           "resourceKey": "construction_materials",
           "quantity": 110
         }
@@ -222,6 +398,166 @@
         }
       ],
       "time": 8100,
+      "power": 12
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 220
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "gunner_s_breastplate",
+          "quantity": 10
+        }
+      ],
+      "time": 8100,
+      "power": 12
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 110
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "heavy_topcoat",
+          "quantity": 10
+        }
+      ],
+      "time": 8100,
+      "power": 12
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "explosive_powder",
+          "quantity": 385
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 95
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "ignifist_30",
+          "quantity": 10
+        }
+      ],
+      "time": 6900,
+      "power": 12
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "flame_ammo",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "incendiary_mortar_shell",
+          "quantity": 1
+        }
+      ],
+      "time": 75,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 50
+        },
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 40
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "krr3_792_auger",
+          "quantity": 1
+        }
+      ],
+      "time": 100,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 110
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "legionary_s_oilcoat",
+          "quantity": 10
+        }
+      ],
+      "time": 8100,
+      "power": 12
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "rare_materials",
+          "quantity": 2
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "lodesman_s_lorica",
+          "quantity": 1
+        }
+      ],
+      "time": 120,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 110
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "medic_fatigues",
+          "quantity": 10
+        }
+      ],
+      "time": 8100,
+      "power": 12
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "explosive_powder",
+          "quantity": 385
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 65
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "mortar_shell",
+          "quantity": 10
+        }
+      ],
+      "time": 9000,
       "power": 12
     },
     {
@@ -265,23 +601,7 @@
       ],
       "output": [
         {
-          "resourceKey": "heavy_topcoat",
-          "quantity": 10
-        }
-      ],
-      "time": 8100,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 110
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "caoivish_parka",
+          "resourceKey": "outrider_s_mantle",
           "quantity": 10
         }
       ],
@@ -308,6 +628,74 @@
       "input": [
         {
           "resourceKey": "construction_materials",
+          "quantity": 20
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "paratrooper_s_ruck",
+          "quantity": 1
+        }
+      ],
+      "time": 60,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 110
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "physician_s_jacket",
+          "quantity": 10
+        }
+      ],
+      "time": 8100,
+      "power": 12
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 135
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "pt_815_smoke_grenade",
+          "quantity": 10
+        }
+      ],
+      "time": 6900,
+      "power": 12
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 25
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "quickhatch_rt_i",
+          "quantity": 1
+        }
+      ],
+      "time": 120,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
           "quantity": 110
         }
       ],
@@ -329,12 +717,32 @@
       ],
       "output": [
         {
-          "resourceKey": "14_5mm",
+          "resourceKey": "remex_garb",
+          "quantity": 10
+        }
+      ],
+      "time": 8100,
+      "power": 12
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 65
+        },
+        {
+          "resourceKey": "explosive_powder",
+          "quantity": 495
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "rpg",
           "quantity": 10
         }
       ],
       "time": 9000,
-      "power": 12
+      "power": 24
     },
     {
       "input": [
@@ -345,7 +753,7 @@
       ],
       "output": [
         {
-          "resourceKey": "outrider_s_mantle",
+          "resourceKey": "sapper_gear",
           "quantity": 10
         }
       ],
@@ -355,33 +763,21 @@
     {
       "input": [
         {
-          "resourceKey": "construction_materials",
+          "resourceKey": "explosive_powder",
           "quantity": 110
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 65
         }
       ],
       "output": [
         {
-          "resourceKey": "legionary_s_oilcoat",
+          "resourceKey": "shrapnel_mortar_shell",
           "quantity": 10
         }
       ],
-      "time": 8100,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 110
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "physician_s_jacket",
-          "quantity": 10
-        }
-      ],
-      "time": 8100,
+      "time": 9000,
       "power": 12
     },
     {
@@ -409,54 +805,6 @@
       ],
       "output": [
         {
-          "resourceKey": "medic_fatigues",
-          "quantity": 10
-        }
-      ],
-      "time": 8100,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 110
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "sapper_gear",
-          "quantity": 10
-        }
-      ],
-      "time": 8100,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 110
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "fabri_rucksack",
-          "quantity": 10
-        }
-      ],
-      "time": 8100,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 110
-        }
-      ],
-      "output": [
-        {
           "resourceKey": "tankman_s_coveralls",
           "quantity": 10
         }
@@ -468,88 +816,20 @@
       "input": [
         {
           "resourceKey": "construction_materials",
-          "quantity": 110
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "gentleman_s_peacoat",
-          "quantity": 10
-        }
-      ],
-      "time": 8100,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 110
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "remex_garb",
-          "quantity": 10
-        }
-      ],
-      "time": 8100,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 130
+          "quantity": 80
         },
         {
           "resourceKey": "explosive_powder",
-          "quantity": 1320
+          "quantity": 550
         }
       ],
       "output": [
         {
-          "resourceKey": "68mm",
+          "resourceKey": "tremola_grenade_gpb_1",
           "quantity": 10
         }
       ],
-      "time": 18000,
-      "power": 24
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 135
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "pt_815_smoke_grenade",
-          "quantity": 10
-        }
-      ],
-      "time": 6900,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 175
-        },
-        {
-          "resourceKey": "explosive_powder",
-          "quantity": 1320
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "40mm",
-          "quantity": 10
-        }
-      ],
-      "time": 18000,
+      "time": 7200,
       "power": 24
     },
     {
@@ -567,286 +847,6 @@
       ],
       "time": 8100,
       "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 220
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "gunner_s_breastplate",
-          "quantity": 10
-        }
-      ],
-      "time": 8100,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "explosive_powder",
-          "quantity": 80
-        },
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 65
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "flare_mortar_shell",
-          "quantity": 10
-        }
-      ],
-      "time": 9000,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "explosive_powder",
-          "quantity": 110
-        },
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 65
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "shrapnel_mortar_shell",
-          "quantity": 10
-        }
-      ],
-      "time": 9000,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "explosive_powder",
-          "quantity": 385
-        },
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 65
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "mortar_shell",
-          "quantity": 10
-        }
-      ],
-      "time": 9000,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "explosive_powder",
-          "quantity": 385
-        },
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 95
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "ignifist_30",
-          "quantity": 10
-        }
-      ],
-      "time": 6900,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "explosive_powder",
-          "quantity": 440
-        },
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 110
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "bf5_white_ash_flask_grenade",
-          "quantity": 10
-        }
-      ],
-      "time": 6900,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "explosive_powder",
-          "quantity": 550
-        },
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 55
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "anti_tank_sticky_bomb",
-          "quantity": 10
-        }
-      ],
-      "time": 6900,
-      "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "processed_construction_materials",
-          "quantity": 3
-        },
-        {
-          "resourceKey": "assembly_materials_i",
-          "quantity": 5
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "booker_greyhound_model_910",
-          "quantity": 1
-        }
-      ],
-      "time": 75,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "processed_construction_materials",
-          "quantity": 3
-        },
-        {
-          "resourceKey": "assembly_materials_ii",
-          "quantity": 5
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "228_satterley_heavy_storm_rifle",
-          "quantity": 1
-        }
-      ],
-      "time": 75,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "processed_construction_materials",
-          "quantity": 3
-        },
-        {
-          "resourceKey": "assembly_materials_ii",
-          "quantity": 5
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "dawn_ve_ii",
-          "quantity": 1
-        }
-      ],
-      "time": 75,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "processed_construction_materials",
-          "quantity": 10
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "auster_s_harness",
-          "quantity": 1
-        }
-      ],
-      "time": 120,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "processed_construction_materials",
-          "quantity": 10
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "cloudrunner_s_vesture",
-          "quantity": 1
-        }
-      ],
-      "time": 120,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "processed_construction_materials",
-          "quantity": 25
-        },
-        {
-          "resourceKey": "assembly_materials_i",
-          "quantity": 5
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "quickhatch_rt_i",
-          "quantity": 1
-        }
-      ],
-      "time": 120,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "rare_materials",
-          "quantity": 2
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "aviator_s_raiment",
-          "quantity": 1
-        }
-      ],
-      "time": 120,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "rare_materials",
-          "quantity": 2
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "lodesman_s_lorica",
-          "quantity": 1
-        }
-      ],
-      "time": 120,
-      "power": 4
     }
   ],
   "source": "wiki"

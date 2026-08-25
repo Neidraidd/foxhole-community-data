@@ -1,0 +1,21 @@
+{
+  "key": "foundation_1x2",
+  "name": "Foundation (1x2)",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "gravel",
+      "quantity": 115
+    }
+  ],
+  "maxHealth": 2000,
+  "repairCost": 100,
+  "footprint": {
+    "width": 264,
+    "height": 528
+  },
+  "production": [],
+  "source": "wiki",
+  "image": "foundation_1x2.webp",
+  "visualSource": "foxhole-facility-planner"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "concrete_foundation_corner_1x1",
+  "name": "Concrete Foundation Corner (1x1)",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "concrete_materials",
+      "quantity": 5
+    }
+  ],
+  "maxHealth": 4000,
+  "repairCost": 100,
+  "footprint": null,
+  "production": [],
+  "source": "wiki"
+}

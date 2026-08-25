@@ -18,6 +18,42 @@
     {
       "input": [
         {
+          "resourceKey": "sulfur",
+          "quantity": 60
+        },
+        {
+          "resourceKey": "heavy_oil",
+          "quantity": 30
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "enriched_oil",
+          "quantity": 30
+        }
+      ],
+      "time": 200,
+      "power": 6
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "oil",
+          "quantity": 50
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "heavy_oil",
+          "quantity": 30
+        }
+      ],
+      "time": 55,
+      "power": 1.5
+    },
+    {
+      "input": [
+        {
           "resourceKey": "oil",
           "quantity": 40
         },
@@ -44,48 +80,12 @@
       ],
       "output": [
         {
-          "resourceKey": "heavy_oil",
-          "quantity": 30
-        }
-      ],
-      "time": 55,
-      "power": 1.5
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "oil",
-          "quantity": 50
-        }
-      ],
-      "output": [
-        {
           "resourceKey": "petrol",
           "quantity": 50
         }
       ],
       "time": 50,
       "power": 1
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "sulfur",
-          "quantity": 60
-        },
-        {
-          "resourceKey": "heavy_oil",
-          "quantity": 30
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "enriched_oil",
-          "quantity": 30
-        }
-      ],
-      "time": 200,
-      "power": 6
     }
   ],
   "source": "wiki",

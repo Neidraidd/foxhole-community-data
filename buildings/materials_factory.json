@@ -19,6 +19,66 @@
       "input": [
         {
           "resourceKey": "salvage",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "coke",
+          "quantity": 75
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 1
+        }
+      ],
+      "time": 60,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "salvage",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "petrol",
+          "quantity": 50
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 1
+        }
+      ],
+      "time": 60,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "salvage",
+          "quantity": 25
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "barbed_wire",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 2
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "salvage",
           "quantity": 10
         }
       ],
@@ -58,26 +118,6 @@
           "quantity": 15
         },
         {
-          "resourceKey": "coke",
-          "quantity": 75
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "assembly_materials_i",
-          "quantity": 1
-        }
-      ],
-      "time": 60,
-      "power": 2
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "salvage",
-          "quantity": 15
-        },
-        {
           "resourceKey": "petrol",
           "quantity": 25
         }
@@ -95,61 +135,17 @@
       "input": [
         {
           "resourceKey": "salvage",
-          "quantity": 15
-        },
-        {
-          "resourceKey": "petrol",
-          "quantity": 50
+          "quantity": 150
         }
       ],
       "output": [
         {
-          "resourceKey": "assembly_materials_ii",
-          "quantity": 1
+          "resourceKey": "maintenance_supplies",
+          "quantity": 20
         }
       ],
-      "time": 60,
-      "power": 2
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "salvage",
-          "quantity": 25
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "sandbag",
-          "quantity": 5
-        },
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 2
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "salvage",
-          "quantity": 25
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "barbed_wire",
-          "quantity": 5
-        },
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 2
+      "time": 40,
+      "power": 3
     },
     {
       "input": [
@@ -175,17 +171,21 @@
       "input": [
         {
           "resourceKey": "salvage",
-          "quantity": 150
+          "quantity": 25
         }
       ],
       "output": [
         {
-          "resourceKey": "maintenance_supplies",
-          "quantity": 20
+          "resourceKey": "sandbag",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 1
         }
       ],
-      "time": 40,
-      "power": 3
+      "time": 25,
+      "power": 2
     }
   ],
   "source": "wiki",

@@ -1,0 +1,16 @@
+{
+  "key": "concrete_foundation_2x2",
+  "name": "Concrete Foundation (2x2)",
+  "power": null,
+  "cost": [
+    {
+      "resourceKey": "concrete_materials",
+      "quantity": 15
+    }
+  ],
+  "maxHealth": 4000,
+  "repairCost": 100,
+  "footprint": null,
+  "production": [],
+  "source": "wiki"
+}

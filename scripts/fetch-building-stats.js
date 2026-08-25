@@ -29,10 +29,19 @@
 // wiki adds under one of these categories in the future is picked up
 // automatically on the next run. Gathering/resource-harvesting
 // structures (Oil Well, Stationary Harvesters, Water Pump - facility:
-// "resource production") and vehicle/rail infrastructure (facility:
-// "foundation"/"crane track"/"large track"/"small track") are
-// deliberately excluded - out of this repo's Facility-construction scope,
-// matching FoxUtils' own "Production's own facility types only" decision.
+// "resource production") and rail/track infrastructure (facility:
+// "crane track"/"large track"/"small track") are deliberately excluded -
+// out of this repo's Facility-construction scope, matching FoxUtils' own
+// "Production's own facility types only" decision.
+//
+// Real correction (2026-08-25): "foundation" used to be excluded in that
+// same "not really Facility construction" bucket - wrong call. It's the
+// literal prerequisite most Facility buildings need placed under them
+// first (real feedback: "I can't find the foundations to put them
+// down" - the option was simply missing). Included now; this pulls both
+// real material tiers the wiki lists (Gravel base build, Concrete
+// upgrade) as separate entries, same no-hand-curation rule as everything
+// else this script fetches.
 //
 // Run: node scripts/fetch-building-stats.js
 const fs = require('fs');
@@ -45,7 +54,7 @@ const RESOURCES_FILE = path.join(__dirname, '..', 'resources.json');
 
 const TARGET_FACILITY_CATEGORIES = [
     'production', 'large production', 'power production', 'power transfer',
-    'pipeline', 'catwalk', 'storage', 'utility'
+    'pipeline', 'catwalk', 'storage', 'utility', 'foundation'
 ];
 
 // Only the one real name too awkward to slugify cleanly - every other key
@@ -134,7 +143,14 @@ async function main() {
             ? [{ resourceKey: slugify(s.buildMaterial), quantity: num(s.buildAmount) }]
             : [];
         cost.forEach(e => { resourceNameByKey[e.resourceKey] = s.buildMaterial; });
-        const production = recipesBySource.get(s.name) || [];
+        // Cargo doesn't guarantee row order for a given Source across
+        // queries (confirmed: re-running this got the same real recipes
+        // back in a different order, e.g. faction-variant pairs swapped) -
+        // sort by real output resourceKey so a re-run's diff only ever
+        // shows an actual data change, not shuffled rows.
+        const production = (recipesBySource.get(s.name) || [])
+            .slice()
+            .sort((a, b) => (a.output[0]?.resourceKey || '').localeCompare(b.output[0]?.resourceKey || ''));
 
         const out = {
             key, name: s.name, power: null, cost,

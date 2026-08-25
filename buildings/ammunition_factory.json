@@ -19,138 +19,6 @@
       "input": [
         {
           "resourceKey": "construction_materials",
-          "quantity": 1
-        },
-        {
-          "resourceKey": "assembly_materials_i",
-          "quantity": 1
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "legion_vexillum",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 1
-        },
-        {
-          "resourceKey": "assembly_materials_i",
-          "quantity": 1
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "war_ensign",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 1
-        },
-        {
-          "resourceKey": "heavy_explosive_powder",
-          "quantity": 4
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "flame_ammo",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 1
-        },
-        {
-          "resourceKey": "heavy_explosive_powder",
-          "quantity": 8
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "e680_s_rudder_lock",
-          "quantity": 1
-        }
-      ],
-      "time": 90,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 2
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "naval_buoy",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 2
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "tripod",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 2
-        },
-        {
-          "resourceKey": "assembly_materials_iv",
-          "quantity": 5
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "thermal_shielding",
-          "quantity": 1
-        }
-      ],
-      "time": 1500,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
           "quantity": 2
         },
         {
@@ -161,218 +29,6 @@
       "output": [
         {
           "resourceKey": "120mm",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 2
-        },
-        {
-          "resourceKey": "heavy_explosive_powder",
-          "quantity": 4
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "4c_fire_rocket",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 2
-        },
-        {
-          "resourceKey": "heavy_explosive_powder",
-          "quantity": 4
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "3c_high_explosive_rocket",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 2
-        },
-        {
-          "resourceKey": "heavy_explosive_powder",
-          "quantity": 8
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "75mm",
-          "quantity": 1
-        }
-      ],
-      "time": 60,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 2
-        },
-        {
-          "resourceKey": "heavy_explosive_powder",
-          "quantity": 8
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "model_7_evie",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 2
-        },
-        {
-          "resourceKey": "heavy_explosive_powder",
-          "quantity": 8
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "94_5mm",
-          "quantity": 1
-        }
-      ],
-      "time": 60,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 3
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "typhon_ra_xii",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 3
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "cutler_foebreaker",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 3
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "mounted_bonesaw_mk_3",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 3
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "lamentum_mm_iv",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 3
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "daucus_isg_iii",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 3
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "malone_ratcatcher_mk_1",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 3
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "mounted_fissura_gd_i",
           "quantity": 1
         }
       ],
@@ -419,6 +75,30 @@
       "input": [
         {
           "resourceKey": "construction_materials",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "heavy_explosive_powder",
+          "quantity": 24
+        },
+        {
+          "resourceKey": "250mm_purity_shell",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "250mm_fury_shell",
+          "quantity": 1
+        }
+      ],
+      "time": 30,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
           "quantity": 5
         },
         {
@@ -438,6 +118,238 @@
     {
       "input": [
         {
+          "resourceKey": "unstable_substances",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "300mm",
+          "quantity": 1
+        }
+      ],
+      "time": 120,
+      "power": 6
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "heavy_explosive_powder",
+          "quantity": 4
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "3c_high_explosive_rocket",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "heavy_explosive_powder",
+          "quantity": 4
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "4c_fire_rocket",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "heavy_explosive_powder",
+          "quantity": 8
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "75mm",
+          "quantity": 1
+        }
+      ],
+      "time": 60,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "heavy_explosive_powder",
+          "quantity": 12
+        },
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "912_shrike_rounds",
+          "quantity": 1
+        }
+      ],
+      "time": 90,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "heavy_explosive_powder",
+          "quantity": 8
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "94_5mm",
+          "quantity": 1
+        }
+      ],
+      "time": 60,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "heavy_explosive_powder",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 2
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "950_70b_anti_aircraft_shell",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": null
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "heavy_explosive_powder",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 2
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "abisme_at_99",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "explosive_powder",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 2
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "crow_s_foot_mine",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "cutler_foebreaker",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "daucus_isg_iii",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "heavy_explosive_powder",
+          "quantity": 8
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "e680_s_rudder_lock",
+          "quantity": 1
+        }
+      ],
+      "time": 90,
+      "power": 4
+    },
+    {
+      "input": [
+        {
           "resourceKey": "construction_materials",
           "quantity": 8
         }
@@ -445,6 +357,186 @@
       "output": [
         {
           "resourceKey": "e681_b_hullbreaker_mine",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "heavy_explosive_powder",
+          "quantity": 4
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "flame_ammo",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "lamentum_mm_iv",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "legion_vexillum",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "malone_ratcatcher_mk_1",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "heavy_explosive_powder",
+          "quantity": 16
+        },
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 1
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "mark_ii_raidbreaker",
+          "quantity": 1
+        }
+      ],
+      "time": 120,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "heavy_explosive_powder",
+          "quantity": 8
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "model_7_evie",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 2
+        },
+        {
+          "resourceKey": "heavy_explosive_powder",
+          "quantity": 16
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "moray_torpedo",
+          "quantity": 1
+        }
+      ],
+      "time": 240,
+      "power": 6
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "mounted_bonesaw_mk_3",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "mounted_fissura_gd_i",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 2
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "naval_buoy",
           "quantity": 1
         }
       ],
@@ -475,30 +567,6 @@
         },
         {
           "resourceKey": "heavy_explosive_powder",
-          "quantity": 24
-        },
-        {
-          "resourceKey": "250mm_purity_shell",
-          "quantity": 1
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "250mm_fury_shell",
-          "quantity": 1
-        }
-      ],
-      "time": 30,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 15
-        },
-        {
-          "resourceKey": "heavy_explosive_powder",
           "quantity": 28
         }
       ],
@@ -514,9 +582,45 @@
     {
       "input": [
         {
-          "resourceKey": "explosive_powder",
+          "resourceKey": "heavy_explosive_powder",
+          "quantity": 14
+        },
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 2
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "tenta_torpedo",
+          "quantity": 1
+        }
+      ],
+      "time": 240,
+      "power": 6
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
           "quantity": 2
         },
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 5
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "thermal_shielding",
+          "quantity": 1
+        }
+      ],
+      "time": 1500,
+      "power": 4
+    },
+    {
+      "input": [
         {
           "resourceKey": "construction_materials",
           "quantity": 2
@@ -524,7 +628,23 @@
       ],
       "output": [
         {
-          "resourceKey": "crow_s_foot_mine",
+          "resourceKey": "tripod",
+          "quantity": 1
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "typhon_ra_xii",
           "quantity": 1
         }
       ],
@@ -554,142 +674,22 @@
     {
       "input": [
         {
-          "resourceKey": "heavy_explosive_powder",
-          "quantity": 2
+          "resourceKey": "construction_materials",
+          "quantity": 1
         },
         {
-          "resourceKey": "construction_materials",
-          "quantity": 2
+          "resourceKey": "assembly_materials_i",
+          "quantity": 1
         }
       ],
       "output": [
         {
-          "resourceKey": "abisme_at_99",
+          "resourceKey": "war_ensign",
           "quantity": 1
         }
       ],
       "time": 25,
       "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "heavy_explosive_powder",
-          "quantity": 3
-        },
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 2
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "950_70b_anti_aircraft_shell",
-          "quantity": 1
-        }
-      ],
-      "time": 25,
-      "power": null
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "heavy_explosive_powder",
-          "quantity": 12
-        },
-        {
-          "resourceKey": "processed_construction_materials",
-          "quantity": 1
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "912_shrike_rounds",
-          "quantity": 1
-        }
-      ],
-      "time": 90,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "heavy_explosive_powder",
-          "quantity": 14
-        },
-        {
-          "resourceKey": "processed_construction_materials",
-          "quantity": 2
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "tenta_torpedo",
-          "quantity": 1
-        }
-      ],
-      "time": 240,
-      "power": 6
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "heavy_explosive_powder",
-          "quantity": 16
-        },
-        {
-          "resourceKey": "processed_construction_materials",
-          "quantity": 1
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "mark_ii_raidbreaker",
-          "quantity": 1
-        }
-      ],
-      "time": 120,
-      "power": 4
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "processed_construction_materials",
-          "quantity": 2
-        },
-        {
-          "resourceKey": "heavy_explosive_powder",
-          "quantity": 16
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "moray_torpedo",
-          "quantity": 1
-        }
-      ],
-      "time": 240,
-      "power": 6
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "unstable_substances",
-          "quantity": 2
-        },
-        {
-          "resourceKey": "assembly_materials_iv",
-          "quantity": 10
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "300mm",
-          "quantity": 1
-        }
-      ],
-      "time": 120,
-      "power": 6
     }
   ],
   "source": "wiki",

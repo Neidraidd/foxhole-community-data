@@ -16,7 +16,7 @@
       "input": [
         {
           "resourceKey": "naval_hull_segments",
-          "quantity": 8
+          "quantity": 15
         },
         {
           "resourceKey": "naval_shell_plating",
@@ -25,47 +25,7 @@
       ],
       "output": [
         {
-          "resourceKey": "bms_longhook",
-          "quantity": 1
-        }
-      ],
-      "time": 14400,
-      "power": 10
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "naval_hull_segments",
-          "quantity": 8
-        },
-        {
-          "resourceKey": "naval_shell_plating",
-          "quantity": 15
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "bms_bowhead",
-          "quantity": 1
-        }
-      ],
-      "time": 14400,
-      "power": 10
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "naval_hull_segments",
-          "quantity": 12
-        },
-        {
-          "resourceKey": "naval_shell_plating",
-          "quantity": 12
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "conqueror",
+          "resourceKey": "ac_b_trident",
           "quantity": 1
         }
       ],
@@ -96,27 +56,27 @@
       "input": [
         {
           "resourceKey": "naval_hull_segments",
-          "quantity": 15
+          "quantity": 25
         },
         {
           "resourceKey": "naval_shell_plating",
-          "quantity": 15
+          "quantity": 25
         }
       ],
       "output": [
         {
-          "resourceKey": "ac_b_trident",
+          "resourceKey": "bms_bluefin",
           "quantity": 1
         }
       ],
-      "time": 21600,
+      "time": 28800,
       "power": 10
     },
     {
       "input": [
         {
           "resourceKey": "naval_hull_segments",
-          "quantity": 15
+          "quantity": 8
         },
         {
           "resourceKey": "naval_shell_plating",
@@ -125,7 +85,71 @@
       ],
       "output": [
         {
-          "resourceKey": "nakki",
+          "resourceKey": "bms_bowhead",
+          "quantity": 1
+        }
+      ],
+      "time": 14400,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "naval_hull_segments",
+          "quantity": 8
+        },
+        {
+          "resourceKey": "naval_shell_plating",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "bms_longhook",
+          "quantity": 1
+        }
+      ],
+      "time": 14400,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "naval_hull_segments",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "naval_shell_plating",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "naval_turbine_components",
+          "quantity": 4
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "callahan",
+          "quantity": 1
+        }
+      ],
+      "time": 36000,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "naval_hull_segments",
+          "quantity": 12
+        },
+        {
+          "resourceKey": "naval_shell_plating",
+          "quantity": 12
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "conqueror",
           "quantity": 1
         }
       ],
@@ -150,6 +174,26 @@
         }
       ],
       "time": 36000,
+      "power": 10
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "naval_hull_segments",
+          "quantity": 15
+        },
+        {
+          "resourceKey": "naval_shell_plating",
+          "quantity": 15
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "nakki",
+          "quantity": 1
+        }
+      ],
+      "time": 21600,
       "power": 10
     },
     {
@@ -194,50 +238,6 @@
         }
       ],
       "time": 36000,
-      "power": 10
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "naval_hull_segments",
-          "quantity": 20
-        },
-        {
-          "resourceKey": "naval_shell_plating",
-          "quantity": 20
-        },
-        {
-          "resourceKey": "naval_turbine_components",
-          "quantity": 4
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "callahan",
-          "quantity": 1
-        }
-      ],
-      "time": 36000,
-      "power": 10
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "naval_hull_segments",
-          "quantity": 25
-        },
-        {
-          "resourceKey": "naval_shell_plating",
-          "quantity": 25
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "bms_bluefin",
-          "quantity": 1
-        }
-      ],
-      "time": 28800,
       "power": 10
     }
   ],

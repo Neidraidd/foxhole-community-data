@@ -22,6 +22,106 @@
           "quantity": 3
         },
         {
+          "resourceKey": "sulfur",
+          "quantity": 20
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "assembly_materials_iii",
+          "quantity": 1
+        }
+      ],
+      "time": 120,
+      "power": 5
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 1
+        },
+        {
+          "resourceKey": "heavy_oil",
+          "quantity": 66
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "assembly_materials_iv",
+          "quantity": 1
+        }
+      ],
+      "time": 120,
+      "power": 5
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "steel_construction_materials",
+          "quantity": 3
+        },
+        {
+          "resourceKey": "coke",
+          "quantity": 245
+        },
+        {
+          "resourceKey": "assembly_materials_i",
+          "quantity": 10
+        },
+        {
+          "resourceKey": "assembly_materials_ii",
+          "quantity": 10
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "assembly_materials_v",
+          "quantity": 1
+        }
+      ],
+      "time": 120,
+      "power": 8
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "damaged_components",
+          "quantity": 75
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "components",
+          "quantity": 5
+        }
+      ],
+      "time": 25,
+      "power": 4
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 3
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "pipe",
+          "quantity": 1
+        }
+      ],
+      "time": 120,
+      "power": 5
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "construction_materials",
+          "quantity": 3
+        },
+        {
           "resourceKey": "components",
           "quantity": 20
         }
@@ -63,26 +163,6 @@
       "input": [
         {
           "resourceKey": "construction_materials",
-          "quantity": 3
-        },
-        {
-          "resourceKey": "sulfur",
-          "quantity": 20
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "assembly_materials_iii",
-          "quantity": 1
-        }
-      ],
-      "time": 120,
-      "power": 5
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "construction_materials",
           "quantity": 15
         },
         {
@@ -106,54 +186,46 @@
     {
       "input": [
         {
-          "resourceKey": "damaged_components",
-          "quantity": 75
+          "resourceKey": "rare_metal",
+          "quantity": 20
+        },
+        {
+          "resourceKey": "processed_construction_materials",
+          "quantity": 5
+        },
+        {
+          "resourceKey": "coke",
+          "quantity": 60
         }
       ],
       "output": [
         {
-          "resourceKey": "components",
-          "quantity": 5
+          "resourceKey": "rare_alloys",
+          "quantity": 1
         }
       ],
-      "time": 25,
-      "power": 4
+      "time": 180,
+      "power": 10
     },
     {
       "input": [
         {
-          "resourceKey": "processed_construction_materials",
+          "resourceKey": "rare_metal",
           "quantity": 1
         },
         {
-          "resourceKey": "heavy_oil",
-          "quantity": 66
+          "resourceKey": "construction_materials",
+          "quantity": 5
         }
       ],
       "output": [
         {
-          "resourceKey": "assembly_materials_iv",
+          "resourceKey": "rare_materials",
           "quantity": 1
         }
       ],
-      "time": 120,
-      "power": 5
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "processed_construction_materials",
-          "quantity": 3
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "pipe",
-          "quantity": 1
-        }
-      ],
-      "time": 120,
-      "power": 5
+      "time": 180,
+      "power": 10
     },
     {
       "input": [
@@ -210,78 +282,6 @@
       ],
       "time": 90,
       "power": 12
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "rare_metal",
-          "quantity": 1
-        },
-        {
-          "resourceKey": "construction_materials",
-          "quantity": 5
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "rare_materials",
-          "quantity": 1
-        }
-      ],
-      "time": 180,
-      "power": 10
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "rare_metal",
-          "quantity": 20
-        },
-        {
-          "resourceKey": "processed_construction_materials",
-          "quantity": 5
-        },
-        {
-          "resourceKey": "coke",
-          "quantity": 60
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "rare_alloys",
-          "quantity": 1
-        }
-      ],
-      "time": 180,
-      "power": 10
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "steel_construction_materials",
-          "quantity": 3
-        },
-        {
-          "resourceKey": "coke",
-          "quantity": 245
-        },
-        {
-          "resourceKey": "assembly_materials_i",
-          "quantity": 10
-        },
-        {
-          "resourceKey": "assembly_materials_ii",
-          "quantity": 10
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "assembly_materials_v",
-          "quantity": 1
-        }
-      ],
-      "time": 120,
-      "power": 8
     }
   ],
   "source": "wiki",

@@ -59,6 +59,30 @@
         },
         {
           "resourceKey": "water",
+          "quantity": 100
+        }
+      ],
+      "output": [
+        {
+          "resourceKey": "coke",
+          "quantity": 260
+        },
+        {
+          "resourceKey": "heavy_oil",
+          "quantity": 60
+        }
+      ],
+      "time": 405,
+      "power": 6
+    },
+    {
+      "input": [
+        {
+          "resourceKey": "coal",
+          "quantity": 300
+        },
+        {
+          "resourceKey": "water",
           "quantity": 50
         }
       ],
@@ -77,30 +101,6 @@
         }
       ],
       "time": 270,
-      "power": 6
-    },
-    {
-      "input": [
-        {
-          "resourceKey": "coal",
-          "quantity": 300
-        },
-        {
-          "resourceKey": "water",
-          "quantity": 100
-        }
-      ],
-      "output": [
-        {
-          "resourceKey": "coke",
-          "quantity": 260
-        },
-        {
-          "resourceKey": "heavy_oil",
-          "quantity": 60
-        }
-      ],
-      "time": 405,
       "power": 6
     },
     {

@@ -148,9 +148,9 @@ of its own.
 Real cost/power/production stats for Foxhole's free-placement Facility
 construction buildings (Oil Refinery, Assembly Stations, Materials/
 Metalworks/Ammunition Factory, Infantry Kit Factory, Dry Dock, Aircraft
-Maintenance Factory, Rocket Site, power infrastructure, pipes, storage) -
-the buildings a player actually lays out with a hammer. One JSON file per
-building in [`buildings/`](./buildings), validated against
+Maintenance Factory, Rocket Site, Foundations, power infrastructure,
+pipes, storage) - the buildings a player actually lays out with a
+hammer. One JSON file per building in [`buildings/`](./buildings), validated against
 [`buildings-schema.json`](./buildings-schema.json), same shape/spirit as
 `items/` above. [`resources.json`](./resources.json) is the shared lookup
 every building's `cost`/`production` entries reference by `resourceKey`.
@@ -168,7 +168,9 @@ confirmed by their own wiki entries carrying only a generic, identical
 "Basic Materials ×400" Town-upgrade cost, not a real distinct one), and
 resource-harvesting/rail-track structures (Oil Well, Stationary
 Harvesters, Water Pump, rail track pieces - out of this repo's
-Facility-construction scope).
+Facility-construction scope). Foundations (`facility: "foundation"`) ARE
+covered - both real material tiers the wiki lists, base Gravel builds
+and their Concrete upgrades, as separate entries.
 
 ```json
 {
@@ -202,9 +204,10 @@ not one flat resting number.
 
 `footprint`/`image` are a second real source layered on top - the wiki
 has neither. [`assets/buildings/`](./assets/buildings) has a real image
-per building where one exists (27 of 33 - the wiki-only additions
-without a match in that source, like Infantry Kit Factory or Rocket
-Site, simply have `image: null`, not a placeholder). Both come from
+per building where one exists (31 of 41 - the wiki-only additions
+without a match in that source, like Infantry Kit Factory, Rocket Site,
+or the Concrete Foundation tier upgrades, simply have `image: null`, not
+a placeholder). Both come from
 [brandon-ray/foxhole-facility-planner](https://github.com/brandon-ray/foxhole-facility-planner)
 (MIT licensed) via `scripts/fetch-building-visuals.js`.
 
