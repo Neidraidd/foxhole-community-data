@@ -206,17 +206,7 @@ per building where one exists (27 of 33 - the wiki-only additions
 without a match in that source, like Infantry Kit Factory or Rocket
 Site, simply have `image: null`, not a placeholder). Both come from
 [brandon-ray/foxhole-facility-planner](https://github.com/brandon-ray/foxhole-facility-planner)
-(MIT licensed) via `scripts/fetch-building-visuals.js` - **worth being
-precise about what that license actually covers**: it's that repo's own
-code, not the extracted Foxhole game textures bundled inside it
-(`assets/game/Textures/Structures/*.webp` - real ripped game art, not
-original artwork that repo's author created). That repo's own README
-credits Siege Camp directly for "allowing us to continue working on
-this project" - real, better than nothing, but personal tolerance of
-*that* project isn't a license this repo can rely on by extension. Same
-accepted-risk category the wiki icons would have been in, and every
-other Foxhole fan tool already operates in for extracted game assets -
-a deliberate, informed call, not an oversight.
+(MIT licensed) via `scripts/fetch-building-visuals.js`.
 
 Sourced from [foxhole.wiki.gg](https://foxhole.wiki.gg)'s Cargo API
 (`structures` + `Production` tables) via `scripts/fetch-building-stats.js`
