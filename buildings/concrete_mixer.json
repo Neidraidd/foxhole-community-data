@@ -59,6 +59,7 @@
       "power": null
     }
   ],
+  "category": "production",
   "source": "wiki",
   "image": "concrete_mixer.webp",
   "visualSource": "foxhole-facility-planner"

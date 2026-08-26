@@ -12,5 +12,6 @@
   "repairCost": 15,
   "footprint": null,
   "production": [],
+  "category": "pipeline",
   "source": "wiki"
 }

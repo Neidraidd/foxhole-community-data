@@ -43,6 +43,10 @@
         "height": { "type": "number" }
       }
     },
+    "category": {
+      "type": ["string", "null"],
+      "description": "Real wiki grouping (structures.facility) - e.g. \"production\", \"pipeline\", \"foundation\". Same value TARGET_FACILITY_CATEGORIES in fetch-building-stats.js filters the building list by."
+    },
     "production": {
       "type": "array",
       "description": "Every real recipe this building can run. Empty array for a building with no production of its own (e.g. a storage silo, a pipe segment).",

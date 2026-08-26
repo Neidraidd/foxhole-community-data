@@ -96,6 +96,7 @@
       "power": null
     }
   ],
+  "category": "power production",
   "source": "wiki",
   "image": "power_station.webp",
   "visualSource": "foxhole-facility-planner"

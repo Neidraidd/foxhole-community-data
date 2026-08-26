@@ -155,7 +155,14 @@ async function main() {
         const out = {
             key, name: s.name, power: null, cost,
             maxHealth: num(s.structureHp), repairCost: num(s.repair),
-            footprint: null, production, source: 'wiki'
+            footprint: null, production,
+            // Real wiki grouping (structures.facility) - the same field
+            // this script already filters TARGET_FACILITY_CATEGORIES by,
+            // just also kept per-building now so a consumer can group/
+            // filter buildings the same way the wiki itself does, instead
+            // of re-deriving it by hand.
+            category: s.facility || null,
+            source: 'wiki'
         };
         fs.writeFileSync(path.join(BUILDINGS_DIR, `${key}.json`), JSON.stringify(out, null, 2) + '\n');
         written++;

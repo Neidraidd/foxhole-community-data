@@ -188,6 +188,7 @@
       "power": 2
     }
   ],
+  "category": "production",
   "source": "wiki",
   "image": "materials_factory.webp",
   "visualSource": "foxhole-facility-planner"

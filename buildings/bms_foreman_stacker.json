@@ -15,6 +15,7 @@
     "height": 224
   },
   "production": [],
+  "category": "utility",
   "source": "wiki",
   "image": "bms_foreman_stacker.webp",
   "visualSource": "foxhole-facility-planner"

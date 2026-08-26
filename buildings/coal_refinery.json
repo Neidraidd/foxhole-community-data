@@ -132,6 +132,7 @@
       "power": 6
     }
   ],
+  "category": "production",
   "source": "wiki",
   "image": "coal_refinery.webp",
   "visualSource": "foxhole-facility-planner"

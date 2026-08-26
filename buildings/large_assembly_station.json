@@ -796,6 +796,7 @@
       "power": 8
     }
   ],
+  "category": "large production",
   "source": "wiki",
   "image": "large_assembly_station.webp",
   "visualSource": "foxhole-facility-planner"

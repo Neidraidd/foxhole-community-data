@@ -692,6 +692,7 @@
       "power": 4
     }
   ],
+  "category": "production",
   "source": "wiki",
   "image": "ammunition_factory.webp",
   "visualSource": "foxhole-facility-planner"

@@ -15,6 +15,7 @@
     "height": 43
   },
   "production": [],
+  "category": "pipeline",
   "source": "wiki",
   "image": "pipeline.webp",
   "visualSource": "foxhole-facility-planner"

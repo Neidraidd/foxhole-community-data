@@ -284,6 +284,7 @@
       "power": 12
     }
   ],
+  "category": "production",
   "source": "wiki",
   "image": "metalworks_factory.webp",
   "visualSource": "foxhole-facility-planner"

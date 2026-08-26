@@ -12,5 +12,6 @@
   "repairCost": 100,
   "footprint": null,
   "production": [],
+  "category": "foundation",
   "source": "wiki"
 }

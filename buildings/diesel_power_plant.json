@@ -64,6 +64,7 @@
       "power": null
     }
   ],
+  "category": "power production",
   "source": "wiki",
   "image": "diesel_power_plant.webp",
   "visualSource": "foxhole-facility-planner"
